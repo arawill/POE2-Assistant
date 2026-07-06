@@ -1,0 +1,4418 @@
+[
+  {
+    "name": "Golden Caligae",
+    "canonical_name": "Golden Caligae",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": null,
+    "requirements": {
+      "level": 12,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Rough Greaves",
+    "canonical_name": "Rough Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 22,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Iron Greaves",
+    "canonical_name": "Iron Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 11,
+      "str": 17,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 57,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Bronze Greaves",
+    "canonical_name": "Bronze Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 16,
+      "str": 23,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 74,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Trimmed Greaves",
+    "canonical_name": "Trimmed Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 27,
+      "str": 38,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 112,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Stone Greaves",
+    "canonical_name": "Stone Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 33,
+      "str": 45,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 133,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Reefsteel Greaves",
+    "canonical_name": "Reefsteel Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 60,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 174,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Monument Greaves",
+    "canonical_name": "Monument Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 52,
+      "str": 69,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 199,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Totemic Greaves",
+    "canonical_name": "Totemic Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 86,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 244,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Rawhide Boots",
+    "canonical_name": "Rawhide Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 15,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Laced Boots",
+    "canonical_name": "Laced Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": 17,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 47,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Embossed Boots",
+    "canonical_name": "Embossed Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 23,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 63,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Steeltoe Boots",
+    "canonical_name": "Steeltoe Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 28,
+      "str": null,
+      "dex": 39,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 102,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Lizardscale Boots",
+    "canonical_name": "Lizardscale Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 45,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 118,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Flared Boots",
+    "canonical_name": "Flared Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 60,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 157,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Leatherplate Boots",
+    "canonical_name": "Leatherplate Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 69,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 180,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Embroidered Boots",
+    "canonical_name": "Embroidered Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 86,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 222,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Straw Sandals",
+    "canonical_name": "Straw Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 14,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Wrapped Sandals",
+    "canonical_name": "Wrapped Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": null,
+      "int": 17
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 22,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Lattice Sandals",
+    "canonical_name": "Lattice Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": null,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 27,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Silk Slippers",
+    "canonical_name": "Silk Slippers",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 27,
+      "str": null,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 36,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Feathered Sandals",
+    "canonical_name": "Feathered Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": null,
+      "int": 45
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 41,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Flax Sandals",
+    "canonical_name": "Flax Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 60
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 51,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Studded Sandals",
+    "canonical_name": "Studded Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": 69
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 57,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Elaborate Sandals",
+    "canonical_name": "Elaborate Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 86
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 68,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Mail Sabatons",
+    "canonical_name": "Mail Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 6,
+      "str": 7,
+      "dex": 7,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 22,
+      "evasion": 17,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Braced Sabatons",
+    "canonical_name": "Braced Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 16,
+      "str": 14,
+      "dex": 14,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 41,
+      "evasion": 35,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Stacked Sabatons",
+    "canonical_name": "Stacked Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 33,
+      "str": 26,
+      "dex": 26,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 73,
+      "evasion": 65,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Covered Sabatons",
+    "canonical_name": "Covered Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 45,
+      "str": 34,
+      "dex": 34,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 96,
+      "evasion": 86,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Flexile Sabatons",
+    "canonical_name": "Flexile Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 52,
+      "str": 38,
+      "dex": 38,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 109,
+      "evasion": 99,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Bold Sabatons",
+    "canonical_name": "Bold Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "dex": 47,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 134,
+      "evasion": 122,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Padded Leggings",
+    "canonical_name": "Padded Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 5,
+      "str": 7,
+      "dex": null,
+      "int": 7
+    },
+    "base_defences": {
+      "armour": 20,
+      "evasion": null,
+      "energy_shield": 10,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Secured Leggings",
+    "canonical_name": "Secured Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": 14,
+      "dex": null,
+      "int": 14
+    },
+    "base_defences": {
+      "armour": 41,
+      "evasion": null,
+      "energy_shield": 15,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Pelt Leggings",
+    "canonical_name": "Pelt Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": 26,
+      "dex": null,
+      "int": 26
+    },
+    "base_defences": {
+      "armour": 73,
+      "evasion": null,
+      "energy_shield": 22,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Weaver Leggings",
+    "canonical_name": "Weaver Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 34,
+      "dex": null,
+      "int": 34
+    },
+    "base_defences": {
+      "armour": 96,
+      "evasion": null,
+      "energy_shield": 28,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Gilt Leggings",
+    "canonical_name": "Gilt Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": 38,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": 109,
+      "evasion": null,
+      "energy_shield": 31,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Pious Leggings",
+    "canonical_name": "Pious Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "dex": null,
+      "int": 47
+    },
+    "base_defences": {
+      "armour": 134,
+      "evasion": null,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Ancient Leggings",
+    "canonical_name": "Ancient Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 56,
+      "dex": null,
+      "int": 56
+    },
+    "base_defences": {
+      "armour": 134,
+      "evasion": null,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Frayed Shoes",
+    "canonical_name": "Frayed Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 5,
+      "str": null,
+      "dex": 7,
+      "int": 7
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 15,
+      "energy_shield": 10,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Threaded Shoes",
+    "canonical_name": "Threaded Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 14,
+      "int": 14
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 35,
+      "energy_shield": 15,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Hunting Shoes",
+    "canonical_name": "Hunting Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 26,
+      "int": 26
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 65,
+      "energy_shield": 22,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Steelpoint Shoes",
+    "canonical_name": "Steelpoint Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 34,
+      "int": 34
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 86,
+      "energy_shield": 28,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Velour Shoes",
+    "canonical_name": "Velour Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 38,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 99,
+      "energy_shield": 31,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Bladed Shoes",
+    "canonical_name": "Bladed Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 47,
+      "int": 47
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 122,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Grand Cuisses",
+    "canonical_name": "Grand Cuisses",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 34,
+      "dex": 34,
+      "int": 34
+    },
+    "base_defences": {
+      "armour": 89,
+      "evasion": 81,
+      "energy_shield": 25,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Golden Greaves",
+    "canonical_name": "Golden Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Plated Greaves",
+    "canonical_name": "Plated Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 60,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 174,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Lionheart Greaves",
+    "canonical_name": "Lionheart Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 51,
+      "str": 68,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 195,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Elegant Greaves",
+    "canonical_name": "Elegant Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 54,
+      "str": 72,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 206,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Carved Greaves",
+    "canonical_name": "Carved Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 59,
+      "str": 78,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 223,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Bound Boots",
+    "canonical_name": "Bound Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 60,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 157,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Sleek Boots",
+    "canonical_name": "Sleek Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 68,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 177,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Studded Boots",
+    "canonical_name": "Studded Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 72,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 186,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Serpentscale Boots",
+    "canonical_name": "Serpentscale Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 78,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 203,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Laced Sandals",
+    "canonical_name": "Laced Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 60
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 51,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Bangled Sandals",
+    "canonical_name": "Bangled Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": null,
+      "int": 68
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 56,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Elegant Slippers",
+    "canonical_name": "Elegant Slippers",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": null,
+      "int": 72
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 58,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Dunerunner Sandals",
+    "canonical_name": "Dunerunner Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": null,
+      "int": 78
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 63,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Soldiering Sabatons",
+    "canonical_name": "Soldiering Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 45,
+      "str": 34,
+      "dex": 34,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 96,
+      "evasion": 86,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Goldwork Sabatons",
+    "canonical_name": "Goldwork Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 51,
+      "str": 38,
+      "dex": 38,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 107,
+      "evasion": 97,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Bastion Sabatons",
+    "canonical_name": "Bastion Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 59,
+      "str": 44,
+      "dex": 44,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 123,
+      "evasion": 111,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Adherent Leggings",
+    "canonical_name": "Adherent Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 34,
+      "dex": null,
+      "int": 34
+    },
+    "base_defences": {
+      "armour": 96,
+      "evasion": null,
+      "energy_shield": 28,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Bound Leggings",
+    "canonical_name": "Bound Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": 38,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": 107,
+      "evasion": null,
+      "energy_shield": 31,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Shamanistic Leggings",
+    "canonical_name": "Shamanistic Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": 44,
+      "dex": null,
+      "int": 44
+    },
+    "base_defences": {
+      "armour": 123,
+      "evasion": null,
+      "energy_shield": 34,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Wayfarer Shoes",
+    "canonical_name": "Wayfarer Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 34,
+      "int": 34
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 86,
+      "energy_shield": 28,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Silverbuckled Shoes",
+    "canonical_name": "Silverbuckled Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 38,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 97,
+      "energy_shield": 31,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Treerunner Shoes",
+    "canonical_name": "Treerunner Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 44,
+      "int": 44
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 111,
+      "energy_shield": 34,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Bulwark Greaves",
+    "canonical_name": "Bulwark Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 86,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 244,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Ornate Greaves",
+    "canonical_name": "Ornate Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 70,
+      "str": 93,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 256,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Vaal Greaves",
+    "canonical_name": "Vaal Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 75,
+      "str": 101,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 268,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Tasalian Greaves",
+    "canonical_name": "Tasalian Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 80,
+      "str": 108,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 280,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Cinched Boots",
+    "canonical_name": "Cinched Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 86,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 222,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Cavalry Boots",
+    "canonical_name": "Cavalry Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 93,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 233,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Dragonscale Boots",
+    "canonical_name": "Dragonscale Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 101,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 244,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Drakeskin Boots",
+    "canonical_name": "Drakeskin Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 108,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 255,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Bound Sandals",
+    "canonical_name": "Bound Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 86
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 68,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Luxurious Slippers",
+    "canonical_name": "Luxurious Slippers",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": null,
+      "int": 93
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 73,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Sandsworn Sandals",
+    "canonical_name": "Sandsworn Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": null,
+      "int": 101
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 78,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Sekhema Sandals",
+    "canonical_name": "Sekhema Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": null,
+      "int": 108
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 83,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Veteran Sabatons",
+    "canonical_name": "Veteran Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "dex": 47,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 134,
+      "evasion": 122,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Noble Sabatons",
+    "canonical_name": "Noble Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 70,
+      "str": 51,
+      "dex": 51,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 141,
+      "evasion": 128,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Fortress Sabatons",
+    "canonical_name": "Fortress Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 75,
+      "str": 56,
+      "dex": 56,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 147,
+      "evasion": 134,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Blacksteel Sabatons",
+    "canonical_name": "Blacksteel Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 80,
+      "str": 59,
+      "dex": 59,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 154,
+      "evasion": 140,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Faithful Leggings",
+    "canonical_name": "Faithful Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "dex": null,
+      "int": 47
+    },
+    "base_defences": {
+      "armour": 134,
+      "evasion": null,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Apostle Leggings",
+    "canonical_name": "Apostle Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": 51,
+      "dex": null,
+      "int": 51
+    },
+    "base_defences": {
+      "armour": 134,
+      "evasion": null,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Warlock Leggings",
+    "canonical_name": "Warlock Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": 56,
+      "dex": null,
+      "int": 56
+    },
+    "base_defences": {
+      "armour": 134,
+      "evasion": null,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Cryptic Leggings",
+    "canonical_name": "Cryptic Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": 59,
+      "dex": null,
+      "int": 59
+    },
+    "base_defences": {
+      "armour": 134,
+      "evasion": null,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Wanderer Shoes",
+    "canonical_name": "Wanderer Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 47,
+      "int": 47
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 122,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Charmed Shoes",
+    "canonical_name": "Charmed Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 51,
+      "int": 51
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 128,
+      "energy_shield": 39,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Quickslip Shoes",
+    "canonical_name": "Quickslip Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 56,
+      "int": 56
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 134,
+      "energy_shield": 41,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Daggerfoot Shoes",
+    "canonical_name": "Daggerfoot Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 59,
+      "int": 59
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 140,
+      "energy_shield": 43,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Rough Greaves",
+    "canonical_name": "Runeforged Rough Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 22,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Iron Greaves",
+    "canonical_name": "Runeforged Iron Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 11,
+      "str": 17,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 57,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Bronze Greaves",
+    "canonical_name": "Runeforged Bronze Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 16,
+      "str": 23,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 74,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Trimmed Greaves",
+    "canonical_name": "Runeforged Trimmed Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 27,
+      "str": 38,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 112,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Stone Greaves",
+    "canonical_name": "Runeforged Stone Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 33,
+      "str": 45,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 133,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Reefsteel Greaves",
+    "canonical_name": "Runeforged Reefsteel Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 60,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 174,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Monument Greaves",
+    "canonical_name": "Runeforged Monument Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 69,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Totemic Greaves",
+    "canonical_name": "Runeforged Totemic Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 86,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Rawhide Boots",
+    "canonical_name": "Runeforged Rawhide Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 15,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Laced Boots",
+    "canonical_name": "Runeforged Laced Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": 17,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 47,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Embossed Boots",
+    "canonical_name": "Runeforged Embossed Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 23,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 63,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Steeltoe Boots",
+    "canonical_name": "Runeforged Steeltoe Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 28,
+      "str": null,
+      "dex": 39,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 102,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Lizardscale Boots",
+    "canonical_name": "Runeforged Lizardscale Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 45,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 118,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Flared Boots",
+    "canonical_name": "Runeforged Flared Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 60,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 157,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Leatherplate Boots",
+    "canonical_name": "Runeforged Leatherplate Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 69,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Embroidered Boots",
+    "canonical_name": "Runeforged Embroidered Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 86,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Straw Sandals",
+    "canonical_name": "Runeforged Straw Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 14,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Wrapped Sandals",
+    "canonical_name": "Runeforged Wrapped Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": null,
+      "int": 17
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 22,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Lattice Sandals",
+    "canonical_name": "Runeforged Lattice Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": null,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 27,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Silk Slippers",
+    "canonical_name": "Runeforged Silk Slippers",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 27,
+      "str": null,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 36,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Feathered Sandals",
+    "canonical_name": "Runeforged Feathered Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": null,
+      "int": 45
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 41,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Flax Sandals",
+    "canonical_name": "Runeforged Flax Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 60
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 51,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Studded Sandals",
+    "canonical_name": "Runeforged Studded Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": 69
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Elaborate Sandals",
+    "canonical_name": "Runeforged Elaborate Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 86
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Mail Sabatons",
+    "canonical_name": "Runeforged Mail Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 6,
+      "str": 7,
+      "dex": 7,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 22,
+      "evasion": 17,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Braced Sabatons",
+    "canonical_name": "Runeforged Braced Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 16,
+      "str": 14,
+      "dex": 14,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 41,
+      "evasion": 35,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Stacked Sabatons",
+    "canonical_name": "Runeforged Stacked Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 33,
+      "str": 26,
+      "dex": 26,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 73,
+      "evasion": 65,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Covered Sabatons",
+    "canonical_name": "Runeforged Covered Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 45,
+      "str": 34,
+      "dex": 34,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 96,
+      "evasion": 86,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Flexile Sabatons",
+    "canonical_name": "Runeforged Flexile Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 38,
+      "dex": 38,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Bold Sabatons",
+    "canonical_name": "Runeforged Bold Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "dex": 47,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Padded Leggings",
+    "canonical_name": "Runeforged Padded Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 5,
+      "str": 7,
+      "dex": null,
+      "int": 7
+    },
+    "base_defences": {
+      "armour": 20,
+      "evasion": null,
+      "energy_shield": 10,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Secured Leggings",
+    "canonical_name": "Runeforged Secured Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": 14,
+      "dex": null,
+      "int": 14
+    },
+    "base_defences": {
+      "armour": 41,
+      "evasion": null,
+      "energy_shield": 15,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Pelt Leggings",
+    "canonical_name": "Runeforged Pelt Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": 26,
+      "dex": null,
+      "int": 26
+    },
+    "base_defences": {
+      "armour": 73,
+      "evasion": null,
+      "energy_shield": 22,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Weaver Leggings",
+    "canonical_name": "Runeforged Weaver Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 34,
+      "dex": null,
+      "int": 34
+    },
+    "base_defences": {
+      "armour": 96,
+      "evasion": null,
+      "energy_shield": 28,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Gilt Leggings",
+    "canonical_name": "Runeforged Gilt Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 38,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Pious Leggings",
+    "canonical_name": "Runeforged Pious Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "dex": null,
+      "int": 47
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Frayed Shoes",
+    "canonical_name": "Runeforged Frayed Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 5,
+      "str": null,
+      "dex": 7,
+      "int": 7
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 15,
+      "energy_shield": 10,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Threaded Shoes",
+    "canonical_name": "Runeforged Threaded Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 14,
+      "int": 14
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 35,
+      "energy_shield": 15,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Hunting Shoes",
+    "canonical_name": "Runeforged Hunting Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 26,
+      "int": 26
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 65,
+      "energy_shield": 22,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Steelpoint Shoes",
+    "canonical_name": "Runeforged Steelpoint Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 34,
+      "int": 34
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 86,
+      "energy_shield": 28,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Velour Shoes",
+    "canonical_name": "Runeforged Velour Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 38,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Bladed Shoes",
+    "canonical_name": "Runeforged Bladed Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 47,
+      "int": 47
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Elegant Greaves",
+    "canonical_name": "Runeforged Elegant Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 54,
+      "str": 72,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 189,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Carved Greaves",
+    "canonical_name": "Runeforged Carved Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 59,
+      "str": 78,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 178,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Studded Boots",
+    "canonical_name": "Runeforged Studded Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 72,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 179,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Serpentscale Boots",
+    "canonical_name": "Runeforged Serpentscale Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 78,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 170,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Elegant Slippers",
+    "canonical_name": "Runeforged Elegant Slippers",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": null,
+      "int": 72
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 51,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Dunerunner Sandals",
+    "canonical_name": "Runeforged Dunerunner Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": null,
+      "int": 78
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 58,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Bastion Sabatons",
+    "canonical_name": "Runeforged Bastion Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 59,
+      "str": 44,
+      "dex": 44,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 118,
+      "evasion": 107,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Shamanistic Leggings",
+    "canonical_name": "Runeforged Shamanistic Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": 44,
+      "dex": null,
+      "int": 44
+    },
+    "base_defences": {
+      "armour": 113,
+      "evasion": null,
+      "energy_shield": 32,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Treerunner Shoes",
+    "canonical_name": "Runeforged Treerunner Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 44,
+      "int": 44
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 98,
+      "energy_shield": 30,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Grand Cuisses",
+    "canonical_name": "Runeforged Grand Cuisses",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 34,
+      "dex": 34,
+      "int": 34
+    },
+    "base_defences": {
+      "armour": 67,
+      "evasion": 61,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Bulwark Greaves",
+    "canonical_name": "Runeforged Bulwark Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 86,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 229,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Ornate Greaves",
+    "canonical_name": "Runeforged Ornate Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 70,
+      "str": 93,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 161,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Vaal Greaves",
+    "canonical_name": "Runeforged Vaal Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 75,
+      "str": 101,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 253,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Tasalian Greaves",
+    "canonical_name": "Runeforged Tasalian Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 80,
+      "str": 108,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 127,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Cinched Boots",
+    "canonical_name": "Runeforged Cinched Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 86,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 209,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Cavalry Boots",
+    "canonical_name": "Runeforged Cavalry Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 93,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 146,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Dragonscale Boots",
+    "canonical_name": "Runeforged Dragonscale Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 101,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 222,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Drakeskin Boots",
+    "canonical_name": "Runeforged Drakeskin Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 108,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 124,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Bound Sandals",
+    "canonical_name": "Runeforged Bound Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 86
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 64,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Luxurious Slippers",
+    "canonical_name": "Runeforged Luxurious Slippers",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": null,
+      "int": 93
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 45,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Sandsworn Sandals",
+    "canonical_name": "Runeforged Sandsworn Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": null,
+      "int": 101
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 69,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Sekhema Sandals",
+    "canonical_name": "Runeforged Sekhema Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": null,
+      "int": 108
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 34,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Veteran Sabatons",
+    "canonical_name": "Runeforged Veteran Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "dex": 47,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 133,
+      "evasion": 121,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Noble Sabatons",
+    "canonical_name": "Runeforged Noble Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 70,
+      "str": 51,
+      "dex": 51,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 95,
+      "evasion": 87,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Fortress Sabatons",
+    "canonical_name": "Runeforged Fortress Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 75,
+      "str": 56,
+      "dex": 56,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 129,
+      "evasion": 117,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Blacksteel Sabatons",
+    "canonical_name": "Runeforged Blacksteel Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 80,
+      "str": 59,
+      "dex": 59,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 64,
+      "evasion": 59,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Faithful Leggings",
+    "canonical_name": "Runeforged Faithful Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "dex": null,
+      "int": 47
+    },
+    "base_defences": {
+      "armour": 126,
+      "evasion": null,
+      "energy_shield": 35,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Apostle Leggings",
+    "canonical_name": "Runeforged Apostle Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": 51,
+      "dex": null,
+      "int": 51
+    },
+    "base_defences": {
+      "armour": 88,
+      "evasion": null,
+      "energy_shield": 25,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Warlock Leggings",
+    "canonical_name": "Runeforged Warlock Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": 56,
+      "dex": null,
+      "int": 56
+    },
+    "base_defences": {
+      "armour": 139,
+      "evasion": null,
+      "energy_shield": 39,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Cryptic Leggings",
+    "canonical_name": "Runeforged Cryptic Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": 59,
+      "dex": null,
+      "int": 59
+    },
+    "base_defences": {
+      "armour": 59,
+      "evasion": null,
+      "energy_shield": 16,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Wanderer Shoes",
+    "canonical_name": "Runeforged Wanderer Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 47,
+      "int": 47
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 115,
+      "energy_shield": 35,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Charmed Shoes",
+    "canonical_name": "Runeforged Charmed Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 51,
+      "int": 51
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 81,
+      "energy_shield": 25,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Quickslip Shoes",
+    "canonical_name": "Runeforged Quickslip Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 56,
+      "int": 56
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 132,
+      "energy_shield": 40,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runeforged Daggerfoot Shoes",
+    "canonical_name": "Runeforged Daggerfoot Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 59,
+      "int": 59
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 56,
+      "energy_shield": 17,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Rough Greaves",
+    "canonical_name": "Runemastered Rough Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 51,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 150,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Iron Greaves",
+    "canonical_name": "Runemastered Iron Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 51,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 120,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Bronze Greaves",
+    "canonical_name": "Runemastered Bronze Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 51,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 135,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Trimmed Greaves",
+    "canonical_name": "Runemastered Trimmed Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 40,
+      "str": 54,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 79,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Stone Greaves",
+    "canonical_name": "Runemastered Stone Greaves",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 55,
+      "str": 73,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 157,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Laced Boots",
+    "canonical_name": "Runemastered Laced Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 51,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 54,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Embossed Boots",
+    "canonical_name": "Runemastered Embossed Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 51,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 94,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Steeltoe Boots",
+    "canonical_name": "Runemastered Steeltoe Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 113,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Lizardscale Boots",
+    "canonical_name": "Runemastered Lizardscale Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 99,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Cinched Boots",
+    "canonical_name": "Runemastered Cinched Boots",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 86,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 178,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Straw Sandals",
+    "canonical_name": "Runemastered Straw Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 51
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 45,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Wrapped Sandals",
+    "canonical_name": "Runemastered Wrapped Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 51
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 41,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Lattice Sandals",
+    "canonical_name": "Runemastered Lattice Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 51
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 34,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Silk Slippers",
+    "canonical_name": "Runemastered Silk Slippers",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 51
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 36,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Feathered Sandals",
+    "canonical_name": "Runemastered Feathered Sandals",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 33,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Mail Sabatons",
+    "canonical_name": "Runemastered Mail Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 38,
+      "str": 29,
+      "dex": 29,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 50,
+      "evasion": 44,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Braced Sabatons",
+    "canonical_name": "Runemastered Braced Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 38,
+      "str": 29,
+      "dex": 29,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 66,
+      "evasion": 59,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Stacked Sabatons",
+    "canonical_name": "Runemastered Stacked Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 40,
+      "str": 30,
+      "dex": 30,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 173,
+      "evasion": 155,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Covered Sabatons",
+    "canonical_name": "Runemastered Covered Sabatons",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 55,
+      "str": 41,
+      "dex": 41,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 69,
+      "evasion": 63,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Secured Leggings",
+    "canonical_name": "Runemastered Secured Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": 29,
+      "dex": null,
+      "int": 29
+    },
+    "base_defences": {
+      "armour": 58,
+      "evasion": null,
+      "energy_shield": 17,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Ancient Leggings",
+    "canonical_name": "Runemastered Ancient Leggings",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 56,
+      "dex": null,
+      "int": 56
+    },
+    "base_defences": {
+      "armour": 107,
+      "evasion": null,
+      "energy_shield": 30,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Threaded Shoes",
+    "canonical_name": "Runemastered Threaded Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 29,
+      "int": 29
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 55,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Hunting Shoes",
+    "canonical_name": "Runemastered Hunting Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": 30,
+      "int": 30
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 70,
+      "energy_shield": 23,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Velour Shoes",
+    "canonical_name": "Runemastered Velour Shoes",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 47,
+      "int": 47
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 85,
+      "energy_shield": 26,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  },
+  {
+    "name": "Runemastered Grand Cuisses",
+    "canonical_name": "Runemastered Grand Cuisses",
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 34,
+      "dex": 34,
+      "int": 34
+    },
+    "base_defences": {
+      "armour": 45,
+      "evasion": 41,
+      "energy_shield": 12,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots"
+    }
+  }
+]

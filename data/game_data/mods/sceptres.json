@@ -1,0 +1,530 @@
+[
+  {
+    "source_id": null,
+    "name": "Life Per Second",
+    "text": "# Life per second",
+    "normalized_pattern": "# Life per second",
+    "item_classes": [
+      "sceptre"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Added",
+    "text": "# added",
+    "normalized_pattern": "# added",
+    "item_classes": [
+      "sceptre"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          56
+        ],
+        "max_values": [
+          70
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Added",
+    "text": "# to # added",
+    "normalized_pattern": "# to # added",
+    "item_classes": [
+      "sceptre"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15,
+          28
+        ],
+        "max_values": [
+          23,
+          35
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          15,
+          28
+        ],
+        "max_values": [
+          23,
+          35
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          13,
+          25
+        ],
+        "max_values": [
+          17,
+          37
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Mana Regeneration Rate",
+    "text": "#% increased Mana Regeneration Rate",
+    "normalized_pattern": "#% increased Mana Regeneration Rate",
+    "item_classes": [
+      "sceptre"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Spirit",
+    "text": "#% increased Spirit",
+    "normalized_pattern": "#% increased Spirit",
+    "item_classes": [
+      "sceptre"
+    ],
+    "tags": [],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          75
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Damage To Your Marked Targets",
+    "text": "#% increased damage to your Marked targets",
+    "normalized_pattern": "#% increased damage to your Marked targets",
+    "item_classes": [
+      "sceptre"
+    ],
+    "tags": [
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Of Damage As Extra",
+    "text": "#% of Damage as Extra",
+    "normalized_pattern": "#% of Damage as Extra",
+    "item_classes": [
+      "sceptre"
+    ],
+    "tags": [
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          40
+        ],
+        "max_values": [
+          60
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Of Their Maximum Life Per Second",
+    "text": "#% of their Maximum Life per second",
+    "normalized_pattern": "#% of their Maximum Life per second",
+    "item_classes": [
+      "sceptre"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          2
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Skill Effect Duration",
+    "text": "#% reduced Skill Effect Duration",
+    "normalized_pattern": "#% reduced Skill Effect Duration",
+    "item_classes": [
+      "sceptre"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          -13
+        ],
+        "max_values": [
+          13
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Dexterity",
+    "text": "+# to Dexterity",
+    "normalized_pattern": "+# to Dexterity",
+    "item_classes": [
+      "sceptre"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Intelligence",
+    "text": "+# to Intelligence",
+    "normalized_pattern": "+# to Intelligence",
+    "item_classes": [
+      "sceptre"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Strength",
+    "text": "+# to Strength",
+    "normalized_pattern": "+# to Strength",
+    "item_classes": [
+      "sceptre"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To All Attributes",
+    "text": "+# to all Attributes",
+    "normalized_pattern": "+# to all Attributes",
+    "item_classes": [
+      "sceptre"
+    ],
+    "tags": [
+      "attribute"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          6
+        ],
+        "max_values": [
+          12
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          7
+        ],
+        "max_values": [
+          13
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Maximum Mana",
+    "text": "+# to maximum Mana",
+    "normalized_pattern": "+# to maximum Mana",
+    "item_classes": [
+      "sceptre"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          40
+        ],
+        "max_values": [
+          60
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  }
+]

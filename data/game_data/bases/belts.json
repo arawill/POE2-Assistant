@@ -1,0 +1,393 @@
+[
+  {
+    "name": "Golden Obi",
+    "canonical_name": "Golden Obi",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 12,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Rawhide Belt",
+    "canonical_name": "Rawhide Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Linen Belt",
+    "canonical_name": "Linen Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Wide Belt",
+    "canonical_name": "Wide Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 14,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Long Belt",
+    "canonical_name": "Long Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 20,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Plate Belt",
+    "canonical_name": "Plate Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 25,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Ornate Belt",
+    "canonical_name": "Ornate Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 31,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Mail Belt",
+    "canonical_name": "Mail Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Double Belt",
+    "canonical_name": "Double Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 44,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Heavy Belt",
+    "canonical_name": "Heavy Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 50,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Runemastered Heavy Belt",
+    "canonical_name": "Runemastered Heavy Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Utility Belt",
+    "canonical_name": "Utility Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Fine Belt",
+    "canonical_name": "Fine Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 62,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Stalking Belt",
+    "canonical_name": "Stalking Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 50,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Invoking Belt",
+    "canonical_name": "Invoking Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 32,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Sinew Belt",
+    "canonical_name": "Sinew Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 32,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "name": "Forking Belt",
+    "canonical_name": "Forking Belt",
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null,
+    "requirements": {
+      "level": 32,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  }
+]

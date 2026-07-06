@@ -1,0 +1,104 @@
+{
+  "stats": [
+    {
+      "id": "explicit.stat_maximum_energy_shield",
+      "canonical_name": "maximum_energy_shield",
+      "trade_stat_id": null,
+      "patterns": [
+        "+# to maximum Energy Shield"
+      ],
+      "item_classes": ["helmet", "body_armour", "gloves", "boots", "shield"],
+      "affix_type": "prefix",
+      "value_count": 1,
+      "tiers": [
+        {"tier": 1, "min": 150, "max": 179},
+        {"tier": 2, "min": 120, "max": 149},
+        {"tier": 3, "min": 90, "max": 119}
+      ]
+    },
+    {
+      "id": "explicit.stat_fire_resistance",
+      "canonical_name": "fire_resistance",
+      "trade_stat_id": null,
+      "patterns": [
+        "+#% to Fire Resistance"
+      ],
+      "item_classes": ["helmet", "body_armour", "gloves", "boots", "ring", "amulet", "belt"],
+      "affix_type": "suffix",
+      "value_count": 1,
+      "tiers": [
+        {"tier": 1, "min": 41, "max": 45},
+        {"tier": 2, "min": 36, "max": 40},
+        {"tier": 3, "min": 31, "max": 35}
+      ]
+    },
+    {
+      "id": "explicit.stat_cold_resistance",
+      "canonical_name": "cold_resistance",
+      "trade_stat_id": null,
+      "patterns": [
+        "+#% to Cold Resistance"
+      ],
+      "item_classes": ["helmet", "body_armour", "gloves", "boots", "ring", "amulet", "belt"],
+      "affix_type": "suffix",
+      "value_count": 1,
+      "tiers": [
+        {"tier": 1, "min": 41, "max": 45},
+        {"tier": 2, "min": 36, "max": 40},
+        {"tier": 3, "min": 31, "max": 35}
+      ]
+    },
+    {
+      "id": "explicit.stat_lightning_resistance",
+      "canonical_name": "lightning_resistance",
+      "trade_stat_id": null,
+      "patterns": [
+        "+#% to Lightning Resistance"
+      ],
+      "item_classes": ["helmet", "body_armour", "gloves", "boots", "ring", "amulet", "belt"],
+      "affix_type": "suffix",
+      "value_count": 1,
+      "tiers": [
+        {"tier": 1, "min": 41, "max": 45},
+        {"tier": 2, "min": 36, "max": 40},
+        {"tier": 3, "min": 31, "max": 35}
+      ]
+    },
+    {
+      "id": "explicit.stat_attributes",
+      "canonical_name": "attributes",
+      "trade_stat_id": null,
+      "patterns": [
+        "+# to all Attributes"
+      ],
+      "item_classes": ["helmet", "body_armour", "gloves", "boots", "ring", "amulet", "belt"],
+      "affix_type": "suffix",
+      "value_count": 1,
+      "tiers": []
+    },
+    {
+      "id": "explicit.stat_maximum_life",
+      "canonical_name": "maximum_life",
+      "trade_stat_id": null,
+      "patterns": [
+        "+# to maximum Life"
+      ],
+      "item_classes": ["helmet", "body_armour", "gloves", "boots", "ring", "amulet", "belt"],
+      "affix_type": "prefix",
+      "value_count": 1,
+      "tiers": []
+    },
+    {
+      "id": "explicit.stat_item_rarity",
+      "canonical_name": "item_rarity",
+      "trade_stat_id": null,
+      "patterns": [
+        "#% increased Rarity of Items found"
+      ],
+      "item_classes": ["helmet", "body_armour", "gloves", "boots", "ring", "amulet", "belt"],
+      "affix_type": "suffix",
+      "value_count": 1,
+      "tiers": []
+    }
+  ]
+}

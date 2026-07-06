@@ -1,0 +1,531 @@
+[
+  {
+    "name": "Crimson Amulet",
+    "canonical_name": "Crimson Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Azure Amulet",
+    "canonical_name": "Azure Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Amber Amulet",
+    "canonical_name": "Amber Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 8,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Jade Amulet",
+    "canonical_name": "Jade Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 8,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Lapis Amulet",
+    "canonical_name": "Lapis Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 8,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Lunar Amulet",
+    "canonical_name": "Lunar Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 14,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Bloodstone Amulet",
+    "canonical_name": "Bloodstone Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 18,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Stellar Amulet",
+    "canonical_name": "Stellar Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 25,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Solar Amulet",
+    "canonical_name": "Solar Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 30,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Gold Amulet",
+    "canonical_name": "Gold Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 35,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Pearlescent Amulet",
+    "canonical_name": "Pearlescent Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 8,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Veridical Chain",
+    "canonical_name": "Veridical Chain",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Runemastered Veridical Chain",
+    "canonical_name": "Runemastered Veridical Chain",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Lament Amulet",
+    "canonical_name": "Lament Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 42,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Portent Amulet",
+    "canonical_name": "Portent Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 42,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Absent Amulet",
+    "canonical_name": "Absent Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 50,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Corona Amulet",
+    "canonical_name": "Corona Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Dusk Amulet",
+    "canonical_name": "Dusk Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Gloam Amulet",
+    "canonical_name": "Gloam Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Penumbra Amulet",
+    "canonical_name": "Penumbra Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Tenebrous Amulet",
+    "canonical_name": "Tenebrous Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Twisted Amulet",
+    "canonical_name": "Twisted Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  },
+  {
+    "name": "Distorted Amulet",
+    "canonical_name": "Distorted Amulet",
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets"
+    }
+  }
+]

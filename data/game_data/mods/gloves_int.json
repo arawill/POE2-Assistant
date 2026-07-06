@@ -1,0 +1,156 @@
+[
+  {
+    "source_id": null,
+    "name": "Increased Quantity Of Gold Dropped By Slain Enemies",
+    "text": "#% increased Quantity of Gold Dropped by Slain Enemies",
+    "normalized_pattern": "#% increased Quantity of Gold Dropped by Slain Enemies",
+    "item_classes": [
+      "gloves"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves_int"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Attribute Requirements",
+    "text": "#% reduced Attribute Requirements",
+    "normalized_pattern": "#% reduced Attribute Requirements",
+    "item_classes": [
+      "gloves"
+    ],
+    "tags": [
+      "attribute"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves_int"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Level Of All Melee Skills",
+    "text": "+# to Level of all Melee Skills",
+    "normalized_pattern": "+# to Level of all Melee Skills",
+    "item_classes": [
+      "gloves"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          1
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves_int"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Maximum Frenzy Charges",
+    "text": "+# to Maximum Frenzy Charges",
+    "normalized_pattern": "+# to Maximum Frenzy Charges",
+    "item_classes": [
+      "gloves"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          1
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves_int"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Armour",
+    "text": "- #) % increased Armour",
+    "normalized_pattern": "- #) % increased Armour",
+    "item_classes": [
+      "gloves"
+    ],
+    "tags": [
+      "armour"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 10,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves_int"
+    }
+  }
+]

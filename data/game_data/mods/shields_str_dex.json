@@ -1,0 +1,190 @@
+[
+  {
+    "source_id": null,
+    "name": "Life Gained When You Block",
+    "text": "# Life gained when you Block",
+    "normalized_pattern": "# Life gained when you Block",
+    "item_classes": [
+      "shield"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields_str_dex"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Mana Gained When You Block",
+    "text": "# Mana gained when you Block",
+    "normalized_pattern": "# Mana gained when you Block",
+    "item_classes": [
+      "shield"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields_str_dex"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Block Chance",
+    "text": "#% increased Block chance",
+    "normalized_pattern": "#% increased Block chance",
+    "item_classes": [
+      "shield"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields_str_dex"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Thorns Damage",
+    "text": "#% increased Thorns damage",
+    "normalized_pattern": "#% increased Thorns damage",
+    "item_classes": [
+      "shield"
+    ],
+    "tags": [
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          40
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields_str_dex"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Attribute Requirements",
+    "text": "#% reduced Attribute Requirements",
+    "normalized_pattern": "#% reduced Attribute Requirements",
+    "item_classes": [
+      "shield"
+    ],
+    "tags": [
+      "attribute"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields_str_dex"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Maximum Block Chance",
+    "text": "+#% to maximum Block chance",
+    "normalized_pattern": "+#% to maximum Block chance",
+    "item_classes": [
+      "shield"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          3
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields_str_dex"
+    }
+  }
+]

@@ -1,0 +1,875 @@
+[
+  {
+    "source_id": null,
+    "name": "Life Per Enemy Hit With Attacks",
+    "text": "# Life per Enemy Hit with Attacks",
+    "normalized_pattern": "# Life per Enemy Hit with Attacks",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "attack",
+      "life"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          2
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Mana Per Enemy Killed",
+    "text": "# Mana per enemy killed",
+    "normalized_pattern": "# Mana per enemy killed",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Times",
+    "text": "# times",
+    "normalized_pattern": "# times",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          2
+        ],
+        "max_values": [
+          4
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Cold Damage To Attacks",
+    "text": "# to # Cold damage to Attacks",
+    "normalized_pattern": "# to # Cold damage to Attacks",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "attack",
+      "cold",
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          3,
+          5
+        ],
+        "max_values": [
+          4,
+          8
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Fire Damage To Attacks",
+    "text": "# to # Fire damage to Attacks",
+    "normalized_pattern": "# to # Fire damage to Attacks",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "attack",
+      "damage",
+      "fire"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          3,
+          6
+        ],
+        "max_values": [
+          5,
+          9
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Physical Damage To Attacks",
+    "text": "# to # Physical Damage to Attacks",
+    "normalized_pattern": "# to # Physical Damage to Attacks",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "attack",
+      "damage",
+      "physical"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          7,
+          14
+        ],
+        "max_values": [
+          11,
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          6,
+          13
+        ],
+        "max_values": [
+          10,
+          17
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Chance To Pierce An Enemy",
+    "text": "#% chance to Pierce an Enemy",
+    "normalized_pattern": "#% chance to Pierce an Enemy",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Chance To Poison On Hit With Attacks",
+    "text": "#% chance to Poison on Hit with Attacks",
+    "normalized_pattern": "#% chance to Poison on Hit with Attacks",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "attack"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Attack",
+    "text": "#% increased Attack",
+    "normalized_pattern": "#% increased Attack",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "attack"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          7
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          8
+        ],
+        "max_values": [
+          12
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Critical Hit Chance For Attacks",
+    "text": "#% increased Critical Hit Chance for Attacks",
+    "normalized_pattern": "#% increased Critical Hit Chance for Attacks",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "attack",
+      "critical"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Critical Hit Chance For Each Time They Have Pierced",
+    "text": "#% increased Critical Hit chance for each time they have Pierced",
+    "normalized_pattern": "#% increased Critical Hit chance for each time they have Pierced",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "critical"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          42
+        ],
+        "max_values": [
+          64
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Damage With Hits For Each Time They Have Pierced",
+    "text": "#% increased Damage with Hits for each time they have Pierced",
+    "normalized_pattern": "#% increased Damage with Hits for each time they have Pierced",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          42
+        ],
+        "max_values": [
+          64
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Poison Duration",
+    "text": "#% increased Poison Duration",
+    "normalized_pattern": "#% increased Poison Duration",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Projectile",
+    "text": "#% increased Projectile",
+    "normalized_pattern": "#% increased Projectile",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Stun Buildup",
+    "text": "#% increased Stun Buildup",
+    "normalized_pattern": "#% increased Stun Buildup",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          25
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Of Damage As Extra",
+    "text": "#% of Damage as Extra",
+    "normalized_pattern": "#% of Damage as Extra",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Of Evasion Rating",
+    "text": "#% of Evasion Rating",
+    "normalized_pattern": "#% of Evasion Rating",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "evasion"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          24
+        ],
+        "max_values": [
+          32
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Of Flask S Life Recovery Amount",
+    "text": "#% of Flask 's Life Recovery amount",
+    "normalized_pattern": "#% of Flask 's Life Recovery amount",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Of Physical Damage As Extra",
+    "text": "#% of Physical Damage as extra",
+    "normalized_pattern": "#% of Physical Damage as extra",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "damage",
+      "physical"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Attack",
+    "text": "#% reduced Attack",
+    "normalized_pattern": "#% reduced Attack",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "attack"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Armour",
+    "text": "+# to Armour",
+    "normalized_pattern": "+# to Armour",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "armour"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          150
+        ],
+        "max_values": [
+          200
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Maximum Life",
+    "text": "+# to maximum Life",
+    "normalized_pattern": "+# to maximum Life",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          60
+        ],
+        "max_values": [
+          90
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Maximum Mana",
+    "text": "+# to maximum Mana",
+    "normalized_pattern": "+# to maximum Mana",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Block Chance",
+    "text": "+#% to Block chance",
+    "normalized_pattern": "+#% to Block chance",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Cold Resistance",
+    "text": "+#% to Cold Resistance",
+    "normalized_pattern": "+#% to Cold Resistance",
+    "item_classes": [
+      "quiver"
+    ],
+    "tags": [
+      "cold",
+      "cold_resistance",
+      "resistance"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  }
+]

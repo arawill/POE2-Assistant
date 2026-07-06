@@ -1,0 +1,550 @@
+[
+  {
+    "source_id": null,
+    "name": "Guard For Seconds Per Combo Expended When Using Skills",
+    "text": "# Guard for # seconds per Combo expended when using Skills",
+    "normalized_pattern": "# Guard for # seconds per Combo expended when using Skills",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          500
+        ],
+        "max_values": [
+          1000
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To",
+    "text": "# to #",
+    "normalized_pattern": "# to #",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          8,
+          16
+        ],
+        "max_values": [
+          12,
+          18
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          25,
+          40
+        ],
+        "max_values": [
+          32,
+          50
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          6,
+          10
+        ],
+        "max_values": [
+          9,
+          15
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          30,
+          75
+        ],
+        "max_values": [
+          36,
+          81
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Physical Thorns Damage",
+    "text": "# to # Physical Thorns damage",
+    "normalized_pattern": "# to # Physical Thorns damage",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [
+      "damage",
+      "physical"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          4,
+          8
+        ],
+        "max_values": [
+          5,
+          10
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Attack",
+    "text": "#% increased Attack",
+    "normalized_pattern": "#% increased Attack",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [
+      "attack"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          12
+        ],
+        "max_values": [
+          22
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Mana Regeneration Rate",
+    "text": "#% increased Mana Regeneration Rate",
+    "normalized_pattern": "#% increased Mana Regeneration Rate",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          25
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Melee Damage Against Heavy Stunned Enemies",
+    "text": "#% increased Melee Damage against Heavy Stunned enemies",
+    "normalized_pattern": "#% increased Melee Damage against Heavy Stunned enemies",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          35
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Physical",
+    "text": "#% increased Physical",
+    "normalized_pattern": "#% increased Physical",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [
+      "physical"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          200
+        ],
+        "max_values": [
+          300
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Stun Duration",
+    "text": "#% increased Stun Duration",
+    "normalized_pattern": "#% increased Stun Duration",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Accuracy Rating",
+    "text": "+# to Accuracy Rating",
+    "normalized_pattern": "+# to Accuracy Rating",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Level Of All Elemental Skills",
+    "text": "+# to Level of all Elemental Skills",
+    "normalized_pattern": "+# to Level of all Elemental Skills",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [
+      "elemental"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          2
+        ],
+        "max_values": [
+          4
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Strength",
+    "text": "+# to Strength",
+    "normalized_pattern": "+# to Strength",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Maximum Runic Ward",
+    "text": "+# to maximum Runic Ward",
+    "normalized_pattern": "+# to maximum Runic Ward",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Critical Damage Bonus",
+    "text": "+#% to Critical Damage Bonus",
+    "normalized_pattern": "+#% to Critical Damage Bonus",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [
+      "critical",
+      "damage"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Critical Hit Chance",
+    "text": "+#% to Critical Hit Chance",
+    "normalized_pattern": "+#% to Critical Hit Chance",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [
+      "critical"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          3
+        ],
+        "max_values": [
+          5
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Fire Resistance",
+    "text": "+#% to Fire Resistance",
+    "normalized_pattern": "+#% to Fire Resistance",
+    "item_classes": [
+      "quarterstaff"
+    ],
+    "tags": [
+      "fire",
+      "fire_resistance",
+      "resistance"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  }
+]

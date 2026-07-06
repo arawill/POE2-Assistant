@@ -1,0 +1,724 @@
+[
+  {
+    "source_id": null,
+    "name": "Gruelling Madness",
+    "text": "# Gruelling Madness",
+    "normalized_pattern": "# Gruelling Madness",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          2
+        ],
+        "max_values": [
+          5
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To",
+    "text": "# to #",
+    "normalized_pattern": "# to #",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10,
+          16
+        ],
+        "max_values": [
+          14,
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          8,
+          16
+        ],
+        "max_values": [
+          12,
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          8,
+          16
+        ],
+        "max_values": [
+          12,
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          13,
+          22
+        ],
+        "max_values": [
+          15,
+          25
+        ],
+        "weight": null
+      },
+      {
+        "tier": 5,
+        "item_level": null,
+        "min_values": [
+          21,
+          25
+        ],
+        "max_values": [
+          26,
+          31
+        ],
+        "weight": null
+      },
+      {
+        "tier": 6,
+        "item_level": null,
+        "min_values": [
+          39,
+          69
+        ],
+        "max_values": [
+          48,
+          79
+        ],
+        "weight": null
+      },
+      {
+        "tier": 7,
+        "item_level": null,
+        "min_values": [
+          23,
+          35
+        ],
+        "max_values": [
+          30,
+          55
+        ],
+        "weight": null
+      },
+      {
+        "tier": 8,
+        "item_level": null,
+        "min_values": [
+          24,
+          36
+        ],
+        "max_values": [
+          31,
+          46
+        ],
+        "weight": null
+      },
+      {
+        "tier": 9,
+        "item_level": null,
+        "min_values": [
+          1,
+          66
+        ],
+        "max_values": [
+          5,
+          90
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Chaos Damage",
+    "text": "# to # Chaos damage",
+    "normalized_pattern": "# to # Chaos damage",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [
+      "chaos",
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          25,
+          44
+        ],
+        "max_values": [
+          36,
+          55
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Added Physical Thorns Damage Per Runic Plate",
+    "text": "# to # added Physical Thorns damage per Runic Plate",
+    "normalized_pattern": "# to # added Physical Thorns damage per Runic Plate",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [
+      "damage",
+      "physical"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          40,
+          80
+        ],
+        "max_values": [
+          50,
+          100
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Chance To Not Count That",
+    "text": "#% chance to not count that",
+    "normalized_pattern": "#% chance to not count that",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Attack",
+    "text": "#% increased Attack",
+    "normalized_pattern": "#% increased Attack",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [
+      "attack"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 5,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 6,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 7,
+        "item_level": null,
+        "min_values": [
+          14
+        ],
+        "max_values": [
+          22
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Physical",
+    "text": "#% increased Physical",
+    "normalized_pattern": "#% increased Physical",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [
+      "physical"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          80
+        ],
+        "max_values": [
+          120
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          250
+        ],
+        "max_values": [
+          350
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          240
+        ],
+        "max_values": [
+          300
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Intelligence Requirement",
+    "text": "+# Intelligence Requirement",
+    "normalized_pattern": "+# Intelligence Requirement",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          200
+        ],
+        "max_values": [
+          200
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Strength Requirement",
+    "text": "+# Strength Requirement",
+    "normalized_pattern": "+# Strength Requirement",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          100
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Accuracy Rating",
+    "text": "+# to Accuracy Rating",
+    "normalized_pattern": "+# to Accuracy Rating",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          300
+        ],
+        "max_values": [
+          400
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Level Of All Lightning Skills",
+    "text": "+# to Level of all Lightning Skills",
+    "normalized_pattern": "+# to Level of all Lightning Skills",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [
+      "lightning"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          2
+        ],
+        "max_values": [
+          4
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Level Of All Minion Skills",
+    "text": "+# to Level of all Minion Skills",
+    "normalized_pattern": "+# to Level of all Minion Skills",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [
+      "minion"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          2
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Strength",
+    "text": "+# to Strength",
+    "normalized_pattern": "+# to Strength",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Critical Damage Bonus",
+    "text": "+#% to Critical Damage Bonus",
+    "normalized_pattern": "+#% to Critical Damage Bonus",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [
+      "critical",
+      "damage"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Critical Hit Chance",
+    "text": "+#% to Critical Hit Chance",
+    "normalized_pattern": "+#% to Critical Hit Chance",
+    "item_classes": [
+      "one_hand_mace"
+    ],
+    "tags": [
+      "critical"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          5
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          8
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  }
+]

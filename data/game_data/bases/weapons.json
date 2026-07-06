@@ -1,0 +1,8213 @@
+[
+  {
+    "name": "Crude Claw",
+    "canonical_name": "Crude Claw",
+    "item_class": "claw",
+    "trade_category": "weapon.claw",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws"
+    }
+  },
+  {
+    "name": "Pict Claw",
+    "canonical_name": "Pict Claw",
+    "item_class": "claw",
+    "trade_category": "weapon.claw",
+    "defence_type": null,
+    "requirements": {
+      "level": 6,
+      "str": null,
+      "dex": 14,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws"
+    }
+  },
+  {
+    "name": "Wolfbone Claw",
+    "canonical_name": "Wolfbone Claw",
+    "item_class": "claw",
+    "trade_category": "weapon.claw",
+    "defence_type": null,
+    "requirements": {
+      "level": 12,
+      "str": null,
+      "dex": 24,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws"
+    }
+  },
+  {
+    "name": "Forked Claw",
+    "canonical_name": "Forked Claw",
+    "item_class": "claw",
+    "trade_category": "weapon.claw",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 31,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws"
+    }
+  },
+  {
+    "name": "Plated Claw",
+    "canonical_name": "Plated Claw",
+    "item_class": "claw",
+    "trade_category": "weapon.claw",
+    "defence_type": null,
+    "requirements": {
+      "level": 22,
+      "str": null,
+      "dex": 41,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws"
+    }
+  },
+  {
+    "name": "Edged Claw",
+    "canonical_name": "Edged Claw",
+    "item_class": "claw",
+    "trade_category": "weapon.claw",
+    "defence_type": null,
+    "requirements": {
+      "level": 28,
+      "str": null,
+      "dex": 52,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws"
+    }
+  },
+  {
+    "name": "Arced Claw",
+    "canonical_name": "Arced Claw",
+    "item_class": "claw",
+    "trade_category": "weapon.claw",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 60,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws"
+    }
+  },
+  {
+    "name": "Hooked Claw",
+    "canonical_name": "Hooked Claw",
+    "item_class": "claw",
+    "trade_category": "weapon.claw",
+    "defence_type": null,
+    "requirements": {
+      "level": 36,
+      "str": null,
+      "dex": 65,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws"
+    }
+  },
+  {
+    "name": "Razorglass Claw",
+    "canonical_name": "Razorglass Claw",
+    "item_class": "claw",
+    "trade_category": "weapon.claw",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 80,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws"
+    }
+  },
+  {
+    "name": "Sharktooth Claw",
+    "canonical_name": "Sharktooth Claw",
+    "item_class": "claw",
+    "trade_category": "weapon.claw",
+    "defence_type": null,
+    "requirements": {
+      "level": 49,
+      "str": null,
+      "dex": 87,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws"
+    }
+  },
+  {
+    "name": "Armoured Claw",
+    "canonical_name": "Armoured Claw",
+    "item_class": "claw",
+    "trade_category": "weapon.claw",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 92,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws"
+    }
+  },
+  {
+    "name": "Piercing Claw",
+    "canonical_name": "Piercing Claw",
+    "item_class": "claw",
+    "trade_category": "weapon.claw",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 97,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws"
+    }
+  },
+  {
+    "name": "Talon Claw",
+    "canonical_name": "Talon Claw",
+    "item_class": "claw",
+    "trade_category": "weapon.claw",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 114,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws"
+    }
+  },
+  {
+    "name": "Ethereal Blade",
+    "canonical_name": "Ethereal Blade",
+    "item_class": "dagger",
+    "trade_category": "weapon.dagger",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers"
+    }
+  },
+  {
+    "name": "Glass Shank",
+    "canonical_name": "Glass Shank",
+    "item_class": "dagger",
+    "trade_category": "weapon.dagger",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers"
+    }
+  },
+  {
+    "name": "Crone Knife",
+    "canonical_name": "Crone Knife",
+    "item_class": "dagger",
+    "trade_category": "weapon.dagger",
+    "defence_type": null,
+    "requirements": {
+      "level": 6,
+      "str": null,
+      "dex": 9,
+      "int": 9
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers"
+    }
+  },
+  {
+    "name": "Simple Dagger",
+    "canonical_name": "Simple Dagger",
+    "item_class": "dagger",
+    "trade_category": "weapon.dagger",
+    "defence_type": null,
+    "requirements": {
+      "level": 12,
+      "str": null,
+      "dex": 15,
+      "int": 15
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers"
+    }
+  },
+  {
+    "name": "Skinning Knife",
+    "canonical_name": "Skinning Knife",
+    "item_class": "dagger",
+    "trade_category": "weapon.dagger",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 19,
+      "int": 19
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers"
+    }
+  },
+  {
+    "name": "Moon Dagger",
+    "canonical_name": "Moon Dagger",
+    "item_class": "dagger",
+    "trade_category": "weapon.dagger",
+    "defence_type": null,
+    "requirements": {
+      "level": 20,
+      "str": null,
+      "dex": 22,
+      "int": 22
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers"
+    }
+  },
+  {
+    "name": "Engraved Knife",
+    "canonical_name": "Engraved Knife",
+    "item_class": "dagger",
+    "trade_category": "weapon.dagger",
+    "defence_type": null,
+    "requirements": {
+      "level": 27,
+      "str": null,
+      "dex": 29,
+      "int": 29
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers"
+    }
+  },
+  {
+    "name": "Obsidian Dagger",
+    "canonical_name": "Obsidian Dagger",
+    "item_class": "dagger",
+    "trade_category": "weapon.dagger",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 34,
+      "int": 34
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers"
+    }
+  },
+  {
+    "name": "Bloodletting Dagger",
+    "canonical_name": "Bloodletting Dagger",
+    "item_class": "dagger",
+    "trade_category": "weapon.dagger",
+    "defence_type": null,
+    "requirements": {
+      "level": 39,
+      "str": null,
+      "dex": 39,
+      "int": 39
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers"
+    }
+  },
+  {
+    "name": "Mail Breaker",
+    "canonical_name": "Mail Breaker",
+    "item_class": "dagger",
+    "trade_category": "weapon.dagger",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 45,
+      "int": 45
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers"
+    }
+  },
+  {
+    "name": "Kris Knife",
+    "canonical_name": "Kris Knife",
+    "item_class": "dagger",
+    "trade_category": "weapon.dagger",
+    "defence_type": null,
+    "requirements": {
+      "level": 49,
+      "str": null,
+      "dex": 49,
+      "int": 49
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers"
+    }
+  },
+  {
+    "name": "Parrying Dagger",
+    "canonical_name": "Parrying Dagger",
+    "item_class": "dagger",
+    "trade_category": "weapon.dagger",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 51,
+      "int": 51
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers"
+    }
+  },
+  {
+    "name": "Arcane Dirk",
+    "canonical_name": "Arcane Dirk",
+    "item_class": "dagger",
+    "trade_category": "weapon.dagger",
+    "defence_type": null,
+    "requirements": {
+      "level": 56,
+      "str": null,
+      "dex": 55,
+      "int": 55
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers"
+    }
+  },
+  {
+    "name": "Cinquedea",
+    "canonical_name": "Cinquedea",
+    "item_class": "dagger",
+    "trade_category": "weapon.dagger",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 63,
+      "int": 63
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers"
+    }
+  },
+  {
+    "name": "Withered Wand",
+    "canonical_name": "Withered Wand",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Bone Wand",
+    "canonical_name": "Bone Wand",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 2,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Attuned Wand",
+    "canonical_name": "Attuned Wand",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 2,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Siphoning Wand",
+    "canonical_name": "Siphoning Wand",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": null,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Volatile Wand",
+    "canonical_name": "Volatile Wand",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": null,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Galvanic Wand",
+    "canonical_name": "Galvanic Wand",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 25,
+      "str": null,
+      "dex": null,
+      "int": 46
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Acrid Wand",
+    "canonical_name": "Acrid Wand",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": null,
+      "int": 60
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Offering Wand",
+    "canonical_name": "Offering Wand",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 68
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Frigid Wand",
+    "canonical_name": "Frigid Wand",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 80
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Torture Wand",
+    "canonical_name": "Torture Wand",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 49,
+      "str": null,
+      "dex": null,
+      "int": 87
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Critical Wand",
+    "canonical_name": "Critical Wand",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": 92
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Primordial Wand",
+    "canonical_name": "Primordial Wand",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 56,
+      "str": null,
+      "dex": null,
+      "int": 99
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Dueling Wand",
+    "canonical_name": "Dueling Wand",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 114
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Twisted Wand",
+    "canonical_name": "Twisted Wand",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 114
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Runic Fork",
+    "canonical_name": "Runic Fork",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 114
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Runemastered Runic Fork",
+    "canonical_name": "Runemastered Runic Fork",
+    "item_class": "wand",
+    "trade_category": "weapon.wand",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 114
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands"
+    }
+  },
+  {
+    "name": "Golden Blade",
+    "canonical_name": "Golden Blade",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Energy Blade",
+    "canonical_name": "Energy Blade",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Shortsword",
+    "canonical_name": "Shortsword",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Broadsword",
+    "canonical_name": "Broadsword",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": 6,
+      "str": 9,
+      "dex": 9,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Vampiric Blade",
+    "canonical_name": "Vampiric Blade",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": 11,
+      "str": 14,
+      "dex": 14,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Scimitar",
+    "canonical_name": "Scimitar",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": 19,
+      "dex": 19,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Charred Shortsword",
+    "canonical_name": "Charred Shortsword",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": 21,
+      "str": 23,
+      "dex": 23,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Sickle Sword",
+    "canonical_name": "Sickle Sword",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": 28,
+      "str": 29,
+      "dex": 29,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Falchion",
+    "canonical_name": "Falchion",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": 34,
+      "dex": 34,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Treasured Blade",
+    "canonical_name": "Treasured Blade",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": 40,
+      "dex": 40,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Cutlass",
+    "canonical_name": "Cutlass",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": 45,
+      "dex": 45,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Runic Shortsword",
+    "canonical_name": "Runic Shortsword",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": 50,
+      "str": 49,
+      "dex": 49,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Messer",
+    "canonical_name": "Messer",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 51,
+      "dex": 51,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Commander Sword",
+    "canonical_name": "Commander Sword",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": 54,
+      "str": 53,
+      "dex": 53,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Dark Blade",
+    "canonical_name": "Dark Blade",
+    "item_class": "one_hand_sword",
+    "trade_category": "weapon.onesword",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 63,
+      "dex": 63,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords"
+    }
+  },
+  {
+    "name": "Dull Hatchet",
+    "canonical_name": "Dull Hatchet",
+    "item_class": "one_hand_axe",
+    "trade_category": "weapon.oneaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes"
+    }
+  },
+  {
+    "name": "Hook Axe",
+    "canonical_name": "Hook Axe",
+    "item_class": "one_hand_axe",
+    "trade_category": "weapon.oneaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 4,
+      "str": 9,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes"
+    }
+  },
+  {
+    "name": "Bearded Axe",
+    "canonical_name": "Bearded Axe",
+    "item_class": "one_hand_axe",
+    "trade_category": "weapon.oneaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 10,
+      "str": 17,
+      "dex": 9,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes"
+    }
+  },
+  {
+    "name": "Extended Cleaver",
+    "canonical_name": "Extended Cleaver",
+    "item_class": "one_hand_axe",
+    "trade_category": "weapon.oneaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": 25,
+      "dex": 12,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes"
+    }
+  },
+  {
+    "name": "Bandit Hatchet",
+    "canonical_name": "Bandit Hatchet",
+    "item_class": "one_hand_axe",
+    "trade_category": "weapon.oneaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 20,
+      "str": 30,
+      "dex": 14,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes"
+    }
+  },
+  {
+    "name": "Crescent Axe",
+    "canonical_name": "Crescent Axe",
+    "item_class": "one_hand_axe",
+    "trade_category": "weapon.oneaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 26,
+      "str": 38,
+      "dex": 17,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes"
+    }
+  },
+  {
+    "name": "Carving Hatchet",
+    "canonical_name": "Carving Hatchet",
+    "item_class": "one_hand_axe",
+    "trade_category": "weapon.oneaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": 47,
+      "dex": 20,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes"
+    }
+  },
+  {
+    "name": "Sacrificial Axe",
+    "canonical_name": "Sacrificial Axe",
+    "item_class": "one_hand_axe",
+    "trade_category": "weapon.oneaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 37,
+      "str": 52,
+      "dex": 22,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes"
+    }
+  },
+  {
+    "name": "Boarding Hatchet",
+    "canonical_name": "Boarding Hatchet",
+    "item_class": "one_hand_axe",
+    "trade_category": "weapon.oneaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": 63,
+      "dex": 26,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes"
+    }
+  },
+  {
+    "name": "Fury Cleaver",
+    "canonical_name": "Fury Cleaver",
+    "item_class": "one_hand_axe",
+    "trade_category": "weapon.oneaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 48,
+      "str": 67,
+      "dex": 27,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes"
+    }
+  },
+  {
+    "name": "Battle Axe",
+    "canonical_name": "Battle Axe",
+    "item_class": "one_hand_axe",
+    "trade_category": "weapon.oneaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 72,
+      "dex": 29,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes"
+    }
+  },
+  {
+    "name": "Profane Cleaver",
+    "canonical_name": "Profane Cleaver",
+    "item_class": "one_hand_axe",
+    "trade_category": "weapon.oneaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 54,
+      "str": 75,
+      "dex": 30,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes"
+    }
+  },
+  {
+    "name": "Dread Hatchet",
+    "canonical_name": "Dread Hatchet",
+    "item_class": "one_hand_axe",
+    "trade_category": "weapon.oneaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 89,
+      "dex": 36,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes"
+    }
+  },
+  {
+    "name": "Wooden Club",
+    "canonical_name": "Wooden Club",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Smithing Hammer",
+    "canonical_name": "Smithing Hammer",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 4,
+      "str": 11,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Slim Mace",
+    "canonical_name": "Slim Mace",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 10,
+      "str": 21,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Spiked Club",
+    "canonical_name": "Spiked Club",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": 31,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Warpick",
+    "canonical_name": "Warpick",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 22,
+      "str": 41,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Plated Mace",
+    "canonical_name": "Plated Mace",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 26,
+      "str": 48,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Brigand Mace",
+    "canonical_name": "Brigand Mace",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": 60,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Construct Hammer",
+    "canonical_name": "Construct Hammer",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 36,
+      "str": 65,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Morning Star",
+    "canonical_name": "Morning Star",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": 80,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Jade Club",
+    "canonical_name": "Jade Club",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 49,
+      "str": 87,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Lumen Mace",
+    "canonical_name": "Lumen Mace",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 92,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Execratus Hammer",
+    "canonical_name": "Execratus Hammer",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": 97,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Torment Club",
+    "canonical_name": "Torment Club",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 114,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runemastered Torment Club",
+    "canonical_name": "Runemastered Torment Club",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 114,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Kalguuran Forgehammer",
+    "canonical_name": "Kalguuran Forgehammer",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 47,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Calescent Hammer",
+    "canonical_name": "Calescent Hammer",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": 80,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Flared Mace",
+    "canonical_name": "Flared Mace",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 48,
+      "str": 86,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Battle Pick",
+    "canonical_name": "Battle Pick",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 51,
+      "str": 91,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Marching Mace",
+    "canonical_name": "Marching Mace",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 54,
+      "str": 96,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Marching Mace",
+    "canonical_name": "Runeforged Marching Mace",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 114,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Bandit Mace",
+    "canonical_name": "Bandit Mace",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 59,
+      "str": 104,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Structured Hammer",
+    "canonical_name": "Structured Hammer",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 62,
+      "str": 109,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Wooden Club",
+    "canonical_name": "Runeforged Wooden Club",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 68,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runemastered Wooden Club",
+    "canonical_name": "Runemastered Wooden Club",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": 97,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Slim Mace",
+    "canonical_name": "Runeforged Slim Mace",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 68,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Spiked Club",
+    "canonical_name": "Runeforged Spiked Club",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": 72,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Warpick",
+    "canonical_name": "Runeforged Warpick",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 68,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Kalguuran Forgehammer",
+    "canonical_name": "Runeforged Kalguuran Forgehammer",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Morning Star",
+    "canonical_name": "Runeforged Morning Star",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 114,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Flanged Mace",
+    "canonical_name": "Flanged Mace",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 67,
+      "str": 134,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Crown Mace",
+    "canonical_name": "Crown Mace",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 72,
+      "str": 149,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Molten Hammer",
+    "canonical_name": "Molten Hammer",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 77,
+      "str": 163,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Strife Pick",
+    "canonical_name": "Strife Pick",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 78,
+      "str": 163,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Fortified Hammer",
+    "canonical_name": "Fortified Hammer",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 79,
+      "str": 163,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Marauding Mace",
+    "canonical_name": "Marauding Mace",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 77,
+      "str": 163,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Akoyan Club",
+    "canonical_name": "Akoyan Club",
+    "item_class": "one_hand_mace",
+    "trade_category": "weapon.onemace",
+    "defence_type": null,
+    "requirements": {
+      "level": 78,
+      "str": 163,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces"
+    }
+  },
+  {
+    "name": "Rattling Sceptre",
+    "canonical_name": "Rattling Sceptre",
+    "item_class": "sceptre",
+    "trade_category": "weapon.sceptre",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "name": "Stoic Sceptre",
+    "canonical_name": "Stoic Sceptre",
+    "item_class": "sceptre",
+    "trade_category": "weapon.sceptre",
+    "defence_type": null,
+    "requirements": {
+      "level": 6,
+      "str": null,
+      "dex": null,
+      "int": 12
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "name": "Lupine Sceptre",
+    "canonical_name": "Lupine Sceptre",
+    "item_class": "sceptre",
+    "trade_category": "weapon.sceptre",
+    "defence_type": null,
+    "requirements": {
+      "level": 12,
+      "str": null,
+      "dex": null,
+      "int": 24
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "name": "Omen Sceptre",
+    "canonical_name": "Omen Sceptre",
+    "item_class": "sceptre",
+    "trade_category": "weapon.sceptre",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": 12,
+      "dex": null,
+      "int": 25
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "name": "Ochre Sceptre",
+    "canonical_name": "Ochre Sceptre",
+    "item_class": "sceptre",
+    "trade_category": "weapon.sceptre",
+    "defence_type": null,
+    "requirements": {
+      "level": 21,
+      "str": null,
+      "dex": null,
+      "int": 40
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "name": "Shrine Sceptre",
+    "canonical_name": "Shrine Sceptre",
+    "item_class": "sceptre",
+    "trade_category": "weapon.sceptre",
+    "defence_type": null,
+    "requirements": {
+      "level": 26,
+      "str": 17,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "name": "Devouring Sceptre",
+    "canonical_name": "Devouring Sceptre",
+    "item_class": "sceptre",
+    "trade_category": "weapon.sceptre",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": null,
+      "int": 60
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "name": "Clasped Sceptre",
+    "canonical_name": "Clasped Sceptre",
+    "item_class": "sceptre",
+    "trade_category": "weapon.sceptre",
+    "defence_type": null,
+    "requirements": {
+      "level": 36,
+      "str": null,
+      "dex": null,
+      "int": 65
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "name": "Devotional Sceptre",
+    "canonical_name": "Devotional Sceptre",
+    "item_class": "sceptre",
+    "trade_category": "weapon.sceptre",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": 26,
+      "dex": null,
+      "int": 63
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "name": "Wrath Sceptre",
+    "canonical_name": "Wrath Sceptre",
+    "item_class": "sceptre",
+    "trade_category": "weapon.sceptre",
+    "defence_type": null,
+    "requirements": {
+      "level": 49,
+      "str": null,
+      "dex": null,
+      "int": 87
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "name": "Aromatic Sceptre",
+    "canonical_name": "Aromatic Sceptre",
+    "item_class": "sceptre",
+    "trade_category": "weapon.sceptre",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": 92
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "name": "Pious Sceptre",
+    "canonical_name": "Pious Sceptre",
+    "item_class": "sceptre",
+    "trade_category": "weapon.sceptre",
+    "defence_type": null,
+    "requirements": {
+      "level": 58,
+      "str": null,
+      "dex": null,
+      "int": 102
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "name": "Hallowed Sceptre",
+    "canonical_name": "Hallowed Sceptre",
+    "item_class": "sceptre",
+    "trade_category": "weapon.sceptre",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 114
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres"
+    }
+  },
+  {
+    "name": "Hardwood Spear",
+    "canonical_name": "Hardwood Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Ironhead Spear",
+    "canonical_name": "Ironhead Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 5,
+      "str": null,
+      "dex": 10,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Hunting Spear",
+    "canonical_name": "Hunting Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 10,
+      "str": 9,
+      "dex": 17,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Winged Spear",
+    "canonical_name": "Winged Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": 12,
+      "dex": 25,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "War Spear",
+    "canonical_name": "War Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 21,
+      "str": 14,
+      "dex": 31,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Forked Spear",
+    "canonical_name": "Forked Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 26,
+      "str": 17,
+      "dex": 38,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Barbed Spear",
+    "canonical_name": "Barbed Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": 20,
+      "dex": 47,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Broad Spear",
+    "canonical_name": "Broad Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": 26,
+      "dex": 55,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Crossblade Spear",
+    "canonical_name": "Crossblade Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": 26,
+      "dex": 63,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Seaglass Spear",
+    "canonical_name": "Seaglass Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 51,
+      "str": 29,
+      "dex": 71,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Sword Spear",
+    "canonical_name": "Sword Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 29,
+      "dex": 72,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Striking Spear",
+    "canonical_name": "Striking Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": 31,
+      "dex": 76,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Helix Spear",
+    "canonical_name": "Helix Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 36,
+      "dex": 89,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Steelhead Spear",
+    "canonical_name": "Steelhead Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": 26,
+      "dex": 63,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Coursing Spear",
+    "canonical_name": "Coursing Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 48,
+      "str": 27,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Swift Spear",
+    "canonical_name": "Swift Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 51,
+      "str": 29,
+      "dex": 71,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Branched Spear",
+    "canonical_name": "Branched Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 54,
+      "str": 30,
+      "dex": 75,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Jagged Spear",
+    "canonical_name": "Jagged Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 59,
+      "str": 33,
+      "dex": 81,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Massive Spear",
+    "canonical_name": "Massive Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 62,
+      "str": 40,
+      "dex": 80,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Runeforged Hardwood Spear",
+    "canonical_name": "Runeforged Hardwood Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": 23,
+      "dex": 56,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Runeforged Ironhead Spear",
+    "canonical_name": "Runeforged Ironhead Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 23,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Runemastered Ironhead Spear",
+    "canonical_name": "Runemastered Ironhead Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": 31,
+      "dex": 76,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Runeforged Hunting Spear",
+    "canonical_name": "Runeforged Hunting Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 23,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Runeforged Winged Spear",
+    "canonical_name": "Runeforged Winged Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": 23,
+      "dex": 56,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Runeforged War Spear",
+    "canonical_name": "Runeforged War Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": 23,
+      "dex": 56,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Runeforged Forked Spear",
+    "canonical_name": "Runeforged Forked Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": 31,
+      "dex": 76,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Runeforged Barbed Spear",
+    "canonical_name": "Runeforged Barbed Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": 31,
+      "dex": 76,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Orichalcum Spear",
+    "canonical_name": "Orichalcum Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 67,
+      "str": 41,
+      "dex": 104,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Soaring Spear",
+    "canonical_name": "Soaring Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 70,
+      "str": 41,
+      "dex": 115,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Pronged Spear",
+    "canonical_name": "Pronged Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 72,
+      "str": 46,
+      "dex": 115,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Stalking Spear",
+    "canonical_name": "Stalking Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 77,
+      "str": 50,
+      "dex": 127,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Flying Spear",
+    "canonical_name": "Flying Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 78,
+      "str": 50,
+      "dex": 127,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Grand Spear",
+    "canonical_name": "Grand Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 79,
+      "str": 68,
+      "dex": 109,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Spiked Spear",
+    "canonical_name": "Spiked Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 77,
+      "str": 50,
+      "dex": 127,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Guardian Spear",
+    "canonical_name": "Guardian Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 75,
+      "str": 50,
+      "dex": 127,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Akoyan Spear",
+    "canonical_name": "Akoyan Spear",
+    "item_class": "spear",
+    "trade_category": "weapon.spear",
+    "defence_type": null,
+    "requirements": {
+      "level": 78,
+      "str": 50,
+      "dex": 127,
+      "int": 90
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "name": "Splintered Flail",
+    "canonical_name": "Splintered Flail",
+    "item_class": "flail",
+    "trade_category": "weapon.flail",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails"
+    }
+  },
+  {
+    "name": "Chain Flail",
+    "canonical_name": "Chain Flail",
+    "item_class": "flail",
+    "trade_category": "weapon.flail",
+    "defence_type": null,
+    "requirements": {
+      "level": 6,
+      "str": 12,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails"
+    }
+  },
+  {
+    "name": "Holy Flail",
+    "canonical_name": "Holy Flail",
+    "item_class": "flail",
+    "trade_category": "weapon.flail",
+    "defence_type": null,
+    "requirements": {
+      "level": 11,
+      "str": 18,
+      "dex": null,
+      "int": 9
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails"
+    }
+  },
+  {
+    "name": "Iron Flail",
+    "canonical_name": "Iron Flail",
+    "item_class": "flail",
+    "trade_category": "weapon.flail",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": 25,
+      "dex": null,
+      "int": 12
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails"
+    }
+  },
+  {
+    "name": "Twin Flail",
+    "canonical_name": "Twin Flail",
+    "item_class": "flail",
+    "trade_category": "weapon.flail",
+    "defence_type": null,
+    "requirements": {
+      "level": 20,
+      "str": 30,
+      "dex": null,
+      "int": 14
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails"
+    }
+  },
+  {
+    "name": "Slender Flail",
+    "canonical_name": "Slender Flail",
+    "item_class": "flail",
+    "trade_category": "weapon.flail",
+    "defence_type": null,
+    "requirements": {
+      "level": 26,
+      "str": 38,
+      "dex": null,
+      "int": 17
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails"
+    }
+  },
+  {
+    "name": "Stone Flail",
+    "canonical_name": "Stone Flail",
+    "item_class": "flail",
+    "trade_category": "weapon.flail",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": 47,
+      "dex": null,
+      "int": 20
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails"
+    }
+  },
+  {
+    "name": "Ring Flail",
+    "canonical_name": "Ring Flail",
+    "item_class": "flail",
+    "trade_category": "weapon.flail",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 54,
+      "dex": null,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails"
+    }
+  },
+  {
+    "name": "Guarded Flail",
+    "canonical_name": "Guarded Flail",
+    "item_class": "flail",
+    "trade_category": "weapon.flail",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": 63,
+      "dex": null,
+      "int": 26
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails"
+    }
+  },
+  {
+    "name": "Icicle Flail",
+    "canonical_name": "Icicle Flail",
+    "item_class": "flail",
+    "trade_category": "weapon.flail",
+    "defence_type": null,
+    "requirements": {
+      "level": 47,
+      "str": 66,
+      "dex": null,
+      "int": 27
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails"
+    }
+  },
+  {
+    "name": "Tearing Flail",
+    "canonical_name": "Tearing Flail",
+    "item_class": "flail",
+    "trade_category": "weapon.flail",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 72,
+      "dex": null,
+      "int": 29
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails"
+    }
+  },
+  {
+    "name": "Great Flail",
+    "canonical_name": "Great Flail",
+    "item_class": "flail",
+    "trade_category": "weapon.flail",
+    "defence_type": null,
+    "requirements": {
+      "level": 58,
+      "str": 80,
+      "dex": null,
+      "int": 32
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails"
+    }
+  },
+  {
+    "name": "Abyssal Flail",
+    "canonical_name": "Abyssal Flail",
+    "item_class": "flail",
+    "trade_category": "weapon.flail",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 89,
+      "dex": null,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails"
+    }
+  },
+  {
+    "name": "Crude Bow",
+    "canonical_name": "Crude Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Shortbow",
+    "canonical_name": "Shortbow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 5,
+      "str": null,
+      "dex": 12,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Warden Bow",
+    "canonical_name": "Warden Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": 23,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Recurve Bow",
+    "canonical_name": "Recurve Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 31,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Composite Bow",
+    "canonical_name": "Composite Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 22,
+      "str": null,
+      "dex": 41,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Dualstring Bow",
+    "canonical_name": "Dualstring Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 28,
+      "str": null,
+      "dex": 52,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Cultist Bow",
+    "canonical_name": "Cultist Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 60,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Zealot Bow",
+    "canonical_name": "Zealot Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 39,
+      "str": null,
+      "dex": 70,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Artillery Bow",
+    "canonical_name": "Artillery Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 80,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Tribal Bow",
+    "canonical_name": "Tribal Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 50,
+      "str": null,
+      "dex": 89,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Greatbow",
+    "canonical_name": "Greatbow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 92,
+      "dex": 92,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Double Limb Bow",
+    "canonical_name": "Double Limb Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 56,
+      "str": null,
+      "dex": 99,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Heavy Bow",
+    "canonical_name": "Heavy Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 114,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Snakewood Shortbow",
+    "canonical_name": "Snakewood Shortbow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 80,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Protector Bow",
+    "canonical_name": "Protector Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 48,
+      "str": null,
+      "dex": 86,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Rider Bow",
+    "canonical_name": "Rider Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 91,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Twin Bow",
+    "canonical_name": "Twin Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 96,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Adherent Bow",
+    "canonical_name": "Adherent Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 104,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Militant Bow",
+    "canonical_name": "Militant Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 62,
+      "str": null,
+      "dex": 109,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Runeforged Crude Bow",
+    "canonical_name": "Runeforged Crude Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 97,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Runeforged Shortbow",
+    "canonical_name": "Runeforged Shortbow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 68,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Runeforged Warden Bow",
+    "canonical_name": "Runeforged Warden Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": 72,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Runeforged Recurve Bow",
+    "canonical_name": "Runeforged Recurve Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": 72,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Runeforged Composite Bow",
+    "canonical_name": "Runeforged Composite Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 97,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Runeforged Dualstring Bow",
+    "canonical_name": "Runeforged Dualstring Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 97,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Runeforged Zealot Bow",
+    "canonical_name": "Runeforged Zealot Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 97,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Ironwood Shortbow",
+    "canonical_name": "Ironwood Shortbow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 67,
+      "str": null,
+      "dex": 134,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Cavalry Bow",
+    "canonical_name": "Cavalry Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 72,
+      "str": null,
+      "dex": 149,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Guardian Bow",
+    "canonical_name": "Guardian Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 77,
+      "str": null,
+      "dex": 163,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Gemini Bow",
+    "canonical_name": "Gemini Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 78,
+      "str": null,
+      "dex": 163,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Fanatic Bow",
+    "canonical_name": "Fanatic Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 79,
+      "str": null,
+      "dex": 163,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Warmonger Bow",
+    "canonical_name": "Warmonger Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 77,
+      "str": null,
+      "dex": 163,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Obliterator Bow",
+    "canonical_name": "Obliterator Bow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 78,
+      "str": null,
+      "dex": 163,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Heartwood Shortbow",
+    "canonical_name": "Heartwood Shortbow",
+    "item_class": "bow",
+    "trade_category": "weapon.bow",
+    "defence_type": null,
+    "requirements": {
+      "level": 67,
+      "str": null,
+      "dex": 134,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "name": "Ashen Staff",
+    "canonical_name": "Ashen Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Gelid Staff",
+    "canonical_name": "Gelid Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 2,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Voltaic Staff",
+    "canonical_name": "Voltaic Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 2,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Spriggan Staff",
+    "canonical_name": "Spriggan Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": null,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Pyrophyte Staff",
+    "canonical_name": "Pyrophyte Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": null,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Chiming Staff",
+    "canonical_name": "Chiming Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 25,
+      "str": null,
+      "dex": null,
+      "int": 46
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Rending Staff",
+    "canonical_name": "Rending Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": null,
+      "int": 60
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Reaping Staff",
+    "canonical_name": "Reaping Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 68
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Icicle Staff",
+    "canonical_name": "Icicle Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 80
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Roaring Staff",
+    "canonical_name": "Roaring Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 49,
+      "str": null,
+      "dex": null,
+      "int": 87
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Paralysing Staff",
+    "canonical_name": "Paralysing Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": 92
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Sanctified Staff",
+    "canonical_name": "Sanctified Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 56,
+      "str": null,
+      "dex": null,
+      "int": 99
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Dark Staff",
+    "canonical_name": "Dark Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 114
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Ravenous Staff",
+    "canonical_name": "Ravenous Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 114
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Permafrost Staff",
+    "canonical_name": "Permafrost Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": null,
+      "int": 114
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Reflecting Staff",
+    "canonical_name": "Reflecting Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": null,
+      "int": 114
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Perching Staff",
+    "canonical_name": "Perching Staff",
+    "item_class": "staff",
+    "trade_category": "weapon.staff",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 114
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "name": "Corroded Longsword",
+    "canonical_name": "Corroded Longsword",
+    "item_class": "two_hand_sword",
+    "trade_category": "weapon.twosword",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords"
+    }
+  },
+  {
+    "name": "Iron Greatsword",
+    "canonical_name": "Iron Greatsword",
+    "item_class": "two_hand_sword",
+    "trade_category": "weapon.twosword",
+    "defence_type": null,
+    "requirements": {
+      "level": 6,
+      "str": 9,
+      "dex": 9,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords"
+    }
+  },
+  {
+    "name": "Blessed Claymore",
+    "canonical_name": "Blessed Claymore",
+    "item_class": "two_hand_sword",
+    "trade_category": "weapon.twosword",
+    "defence_type": null,
+    "requirements": {
+      "level": 11,
+      "str": 14,
+      "dex": 14,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords"
+    }
+  },
+  {
+    "name": "Broad Greatsword",
+    "canonical_name": "Broad Greatsword",
+    "item_class": "two_hand_sword",
+    "trade_category": "weapon.twosword",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": 19,
+      "dex": 19,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords"
+    }
+  },
+  {
+    "name": "Rippled Greatsword",
+    "canonical_name": "Rippled Greatsword",
+    "item_class": "two_hand_sword",
+    "trade_category": "weapon.twosword",
+    "defence_type": null,
+    "requirements": {
+      "level": 22,
+      "str": 24,
+      "dex": 24,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords"
+    }
+  },
+  {
+    "name": "Arced Longsword",
+    "canonical_name": "Arced Longsword",
+    "item_class": "two_hand_sword",
+    "trade_category": "weapon.twosword",
+    "defence_type": null,
+    "requirements": {
+      "level": 28,
+      "str": 29,
+      "dex": 29,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords"
+    }
+  },
+  {
+    "name": "Stone Greatsword",
+    "canonical_name": "Stone Greatsword",
+    "item_class": "two_hand_sword",
+    "trade_category": "weapon.twosword",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": 34,
+      "dex": 34,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords"
+    }
+  },
+  {
+    "name": "Obsidian Greatsword",
+    "canonical_name": "Obsidian Greatsword",
+    "item_class": "two_hand_sword",
+    "trade_category": "weapon.twosword",
+    "defence_type": null,
+    "requirements": {
+      "level": 36,
+      "str": 37,
+      "dex": 37,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords"
+    }
+  },
+  {
+    "name": "Keen Greatsword",
+    "canonical_name": "Keen Greatsword",
+    "item_class": "two_hand_sword",
+    "trade_category": "weapon.twosword",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": 45,
+      "dex": 45,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords"
+    }
+  },
+  {
+    "name": "Ancient Greatblade",
+    "canonical_name": "Ancient Greatblade",
+    "item_class": "two_hand_sword",
+    "trade_category": "weapon.twosword",
+    "defence_type": null,
+    "requirements": {
+      "level": 49,
+      "str": 49,
+      "dex": 49,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords"
+    }
+  },
+  {
+    "name": "Flanged Greatblade",
+    "canonical_name": "Flanged Greatblade",
+    "item_class": "two_hand_sword",
+    "trade_category": "weapon.twosword",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 51,
+      "dex": 51,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords"
+    }
+  },
+  {
+    "name": "Regalia Longsword",
+    "canonical_name": "Regalia Longsword",
+    "item_class": "two_hand_sword",
+    "trade_category": "weapon.twosword",
+    "defence_type": null,
+    "requirements": {
+      "level": 54,
+      "str": 53,
+      "dex": 53,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords"
+    }
+  },
+  {
+    "name": "Ultra Greatsword",
+    "canonical_name": "Ultra Greatsword",
+    "item_class": "two_hand_sword",
+    "trade_category": "weapon.twosword",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 63,
+      "dex": 63,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords"
+    }
+  },
+  {
+    "name": "Splitting Greataxe",
+    "canonical_name": "Splitting Greataxe",
+    "item_class": "two_hand_axe",
+    "trade_category": "weapon.twoaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes"
+    }
+  },
+  {
+    "name": "Light Halberd",
+    "canonical_name": "Light Halberd",
+    "item_class": "two_hand_axe",
+    "trade_category": "weapon.twoaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 4,
+      "str": 9,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes"
+    }
+  },
+  {
+    "name": "Executioner Greataxe",
+    "canonical_name": "Executioner Greataxe",
+    "item_class": "two_hand_axe",
+    "trade_category": "weapon.twoaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 10,
+      "str": 17,
+      "dex": 9,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes"
+    }
+  },
+  {
+    "name": "Arched Greataxe",
+    "canonical_name": "Arched Greataxe",
+    "item_class": "two_hand_axe",
+    "trade_category": "weapon.twoaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": 25,
+      "dex": 12,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes"
+    }
+  },
+  {
+    "name": "Elegant Glaive",
+    "canonical_name": "Elegant Glaive",
+    "item_class": "two_hand_axe",
+    "trade_category": "weapon.twoaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 20,
+      "str": 30,
+      "dex": 14,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes"
+    }
+  },
+  {
+    "name": "Savage Greataxe",
+    "canonical_name": "Savage Greataxe",
+    "item_class": "two_hand_axe",
+    "trade_category": "weapon.twoaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 27,
+      "str": 39,
+      "dex": 17,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes"
+    }
+  },
+  {
+    "name": "Rending Halberd",
+    "canonical_name": "Rending Halberd",
+    "item_class": "two_hand_axe",
+    "trade_category": "weapon.twoaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": 47,
+      "dex": 20,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes"
+    }
+  },
+  {
+    "name": "Jagged Greataxe",
+    "canonical_name": "Jagged Greataxe",
+    "item_class": "two_hand_axe",
+    "trade_category": "weapon.twoaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": 56,
+      "dex": 23,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes"
+    }
+  },
+  {
+    "name": "Reaver Glaive",
+    "canonical_name": "Reaver Glaive",
+    "item_class": "two_hand_axe",
+    "trade_category": "weapon.twoaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": 63,
+      "dex": 26,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes"
+    }
+  },
+  {
+    "name": "Ember Greataxe",
+    "canonical_name": "Ember Greataxe",
+    "item_class": "two_hand_axe",
+    "trade_category": "weapon.twoaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 50,
+      "str": 70,
+      "dex": 28,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes"
+    }
+  },
+  {
+    "name": "Ceremonial Halberd",
+    "canonical_name": "Ceremonial Halberd",
+    "item_class": "two_hand_axe",
+    "trade_category": "weapon.twoaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 72,
+      "dex": 29,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes"
+    }
+  },
+  {
+    "name": "Monument Greataxe",
+    "canonical_name": "Monument Greataxe",
+    "item_class": "two_hand_axe",
+    "trade_category": "weapon.twoaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 57,
+      "str": 79,
+      "dex": 32,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes"
+    }
+  },
+  {
+    "name": "Vile Greataxe",
+    "canonical_name": "Vile Greataxe",
+    "item_class": "two_hand_axe",
+    "trade_category": "weapon.twoaxe",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 89,
+      "dex": 36,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes"
+    }
+  },
+  {
+    "name": "Felled Greatclub",
+    "canonical_name": "Felled Greatclub",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Oak Greathammer",
+    "canonical_name": "Oak Greathammer",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 4,
+      "str": 11,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Forge Maul",
+    "canonical_name": "Forge Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 11,
+      "str": 23,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Studded Greatclub",
+    "canonical_name": "Studded Greatclub",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": 31,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Cultist Greathammer",
+    "canonical_name": "Cultist Greathammer",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 22,
+      "str": 41,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Temple Maul",
+    "canonical_name": "Temple Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 28,
+      "str": 52,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Leaden Greathammer",
+    "canonical_name": "Leaden Greathammer",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": 60,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Crumbling Maul",
+    "canonical_name": "Crumbling Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 68,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Pointed Maul",
+    "canonical_name": "Pointed Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": 80,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Totemic Greatclub",
+    "canonical_name": "Totemic Greatclub",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 50,
+      "str": 89,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Greatmace",
+    "canonical_name": "Greatmace",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 92,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Precise Greathammer",
+    "canonical_name": "Precise Greathammer",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 54,
+      "str": 96,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Giant Maul",
+    "canonical_name": "Giant Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 114,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Snakewood Greathammer",
+    "canonical_name": "Snakewood Greathammer",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": 80,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Blacksmith Maul",
+    "canonical_name": "Blacksmith Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 48,
+      "str": 86,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Zealot Greathammer",
+    "canonical_name": "Zealot Greathammer",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 51,
+      "str": 91,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Solemn Maul",
+    "canonical_name": "Solemn Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 54,
+      "str": 96,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Heavy Greathammer",
+    "canonical_name": "Heavy Greathammer",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 59,
+      "str": 104,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Disintegrating Maul",
+    "canonical_name": "Disintegrating Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 62,
+      "str": 109,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Felled Greatclub",
+    "canonical_name": "Runeforged Felled Greatclub",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 68,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runemastered Felled Greatclub",
+    "canonical_name": "Runemastered Felled Greatclub",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": 97,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Oak Greathammer",
+    "canonical_name": "Runeforged Oak Greathammer",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 68,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runemastered Oak Greathammer",
+    "canonical_name": "Runemastered Oak Greathammer",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": 97,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Forge Maul",
+    "canonical_name": "Runeforged Forge Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": 72,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Studded Greatclub",
+    "canonical_name": "Runeforged Studded Greatclub",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 68,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runemastered Studded Greatclub",
+    "canonical_name": "Runemastered Studded Greatclub",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": 97,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Cultist Greathammer",
+    "canonical_name": "Runeforged Cultist Greathammer",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": 72,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Temple Maul",
+    "canonical_name": "Runeforged Temple Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": 76,
+      "dex": 40,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Leaden Greathammer",
+    "canonical_name": "Runeforged Leaden Greathammer",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": 60,
+      "dex": null,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Crumbling Maul",
+    "canonical_name": "Runeforged Crumbling Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": 97,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runeforged Pointed Maul",
+    "canonical_name": "Runeforged Pointed Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 114,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Anvil Maul",
+    "canonical_name": "Anvil Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 67,
+      "str": 134,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Sacred Maul",
+    "canonical_name": "Sacred Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 72,
+      "str": 149,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Ironwood Greathammer",
+    "canonical_name": "Ironwood Greathammer",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 77,
+      "str": 163,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Fanatic Greathammer",
+    "canonical_name": "Fanatic Greathammer",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 78,
+      "str": 163,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Ruination Maul",
+    "canonical_name": "Ruination Maul",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 79,
+      "str": 163,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Massive Greathammer",
+    "canonical_name": "Massive Greathammer",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 77,
+      "str": 163,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Tawhoan Greatclub",
+    "canonical_name": "Tawhoan Greatclub",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 78,
+      "str": 163,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Aberrant Sledge",
+    "canonical_name": "Aberrant Sledge",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 70,
+      "str": 163,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Runemastered Aberrant Sledge",
+    "canonical_name": "Runemastered Aberrant Sledge",
+    "item_class": "two_hand_mace",
+    "trade_category": "weapon.twomace",
+    "defence_type": null,
+    "requirements": {
+      "level": 70,
+      "str": 163,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "name": "Wrapped Quarterstaff",
+    "canonical_name": "Wrapped Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Long Quarterstaff",
+    "canonical_name": "Long Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 4,
+      "str": null,
+      "dex": 9,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Gothic Quarterstaff",
+    "canonical_name": "Gothic Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": 18,
+      "int": 9
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Crackling Quarterstaff",
+    "canonical_name": "Crackling Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 25,
+      "int": 12
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Crescent Quarterstaff",
+    "canonical_name": "Crescent Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 20,
+      "str": null,
+      "dex": 30,
+      "int": 14
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Steelpoint Quarterstaff",
+    "canonical_name": "Steelpoint Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 28,
+      "str": null,
+      "dex": 41,
+      "int": 18
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Slicing Quarterstaff",
+    "canonical_name": "Slicing Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 47,
+      "int": 20
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Barrier Quarterstaff",
+    "canonical_name": "Barrier Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 37,
+      "str": null,
+      "dex": 52,
+      "int": 22
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Hefty Quarterstaff",
+    "canonical_name": "Hefty Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 63,
+      "int": 26
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Smooth Quarterstaff",
+    "canonical_name": "Smooth Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 49,
+      "str": null,
+      "dex": 68,
+      "int": 28
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Anima Quarterstaff",
+    "canonical_name": "Anima Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 72,
+      "int": 29
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Graceful Quarterstaff",
+    "canonical_name": "Graceful Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 56,
+      "str": null,
+      "dex": 77,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Wyrm Quarterstaff",
+    "canonical_name": "Wyrm Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 89,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Reaching Quarterstaff",
+    "canonical_name": "Reaching Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 63,
+      "int": 26
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Barbarous Quarterstaff",
+    "canonical_name": "Barbarous Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 48,
+      "str": null,
+      "dex": 67,
+      "int": 27
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Arcing Quarterstaff",
+    "canonical_name": "Arcing Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 71,
+      "int": 29
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Waxing Quarterstaff",
+    "canonical_name": "Waxing Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 75,
+      "int": 30
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Bladed Quarterstaff",
+    "canonical_name": "Bladed Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 81,
+      "int": 33
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Guardian Quarterstaff",
+    "canonical_name": "Guardian Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 62,
+      "str": null,
+      "dex": 85,
+      "int": 34
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Runeforged Wrapped Quarterstaff",
+    "canonical_name": "Runeforged Wrapped Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 54,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Runeforged Long Quarterstaff",
+    "canonical_name": "Runeforged Long Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 54,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Runemastered Long Quarterstaff",
+    "canonical_name": "Runemastered Long Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 76,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Runeforged Gothic Quarterstaff",
+    "canonical_name": "Runeforged Gothic Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 54,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Runemastered Gothic Quarterstaff",
+    "canonical_name": "Runemastered Gothic Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 76,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Runeforged Crescent Quarterstaff",
+    "canonical_name": "Runeforged Crescent Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": 56,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Runeforged Steelpoint Quarterstaff",
+    "canonical_name": "Runeforged Steelpoint Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": 56,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Sinister Quarterstaff",
+    "canonical_name": "Sinister Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 67,
+      "str": null,
+      "dex": 104,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Lunar Quarterstaff",
+    "canonical_name": "Lunar Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 72,
+      "str": null,
+      "dex": 115,
+      "int": 46
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Striking Quarterstaff",
+    "canonical_name": "Striking Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 77,
+      "str": null,
+      "dex": 127,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Bolting Quarterstaff",
+    "canonical_name": "Bolting Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 78,
+      "str": null,
+      "dex": 127,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Aegis Quarterstaff",
+    "canonical_name": "Aegis Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 79,
+      "str": null,
+      "dex": 127,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Razor Quarterstaff",
+    "canonical_name": "Razor Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 77,
+      "str": null,
+      "dex": 127,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Skullcrusher Quarterstaff",
+    "canonical_name": "Skullcrusher Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 127,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Dreaming Quarterstaff",
+    "canonical_name": "Dreaming Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 78,
+      "str": null,
+      "dex": 127,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Warding Quarterstaff",
+    "canonical_name": "Warding Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 127,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Runemastered Warding Quarterstaff",
+    "canonical_name": "Runemastered Warding Quarterstaff",
+    "item_class": "quarterstaff",
+    "trade_category": "weapon.warstaff",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 127,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves"
+    }
+  },
+  {
+    "name": "Makeshift Crossbow",
+    "canonical_name": "Makeshift Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Tense Crossbow",
+    "canonical_name": "Tense Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 4,
+      "str": 8,
+      "dex": 8,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Sturdy Crossbow",
+    "canonical_name": "Sturdy Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 10,
+      "str": 13,
+      "dex": 13,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Varnished Crossbow",
+    "canonical_name": "Varnished Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": 19,
+      "dex": 19,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Dyad Crossbow",
+    "canonical_name": "Dyad Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 20,
+      "str": 22,
+      "dex": 22,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Alloy Crossbow",
+    "canonical_name": "Alloy Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 26,
+      "str": 28,
+      "dex": 28,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Bombard Crossbow",
+    "canonical_name": "Bombard Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": 34,
+      "dex": 34,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Construct Crossbow",
+    "canonical_name": "Construct Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 39,
+      "dex": 39,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Blackfire Crossbow",
+    "canonical_name": "Blackfire Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": 45,
+      "dex": 45,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Piercing Crossbow",
+    "canonical_name": "Piercing Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 50,
+      "str": 49,
+      "dex": 49,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Cumbrous Crossbow",
+    "canonical_name": "Cumbrous Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 51,
+      "dex": 51,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Dedalian Crossbow",
+    "canonical_name": "Dedalian Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 56,
+      "str": 55,
+      "dex": 55,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Esoteric Crossbow",
+    "canonical_name": "Esoteric Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 63,
+      "dex": 63,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Taut Crossbow",
+    "canonical_name": "Taut Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 45,
+      "str": 45,
+      "dex": 45,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Robust Crossbow",
+    "canonical_name": "Robust Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 48,
+      "str": 48,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Painted Crossbow",
+    "canonical_name": "Painted Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 51,
+      "str": 50,
+      "dex": 50,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Twin Crossbow",
+    "canonical_name": "Twin Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 54,
+      "str": 53,
+      "dex": 53,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Cannonade Crossbow",
+    "canonical_name": "Cannonade Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 59,
+      "str": 58,
+      "dex": 58,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Bleak Crossbow",
+    "canonical_name": "Bleak Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 62,
+      "str": 60,
+      "dex": 60,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Runeforged Makeshift Crossbow",
+    "canonical_name": "Runeforged Makeshift Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 39,
+      "dex": 39,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Runeforged Tense Crossbow",
+    "canonical_name": "Runeforged Tense Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 39,
+      "dex": 39,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Runemastered Tense Crossbow",
+    "canonical_name": "Runemastered Tense Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": 54,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Runeforged Sturdy Crossbow",
+    "canonical_name": "Runeforged Sturdy Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 39,
+      "dex": 39,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Runeforged Dyad Crossbow",
+    "canonical_name": "Runeforged Dyad Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": 40,
+      "dex": 40,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Runemastered Dyad Crossbow",
+    "canonical_name": "Runemastered Dyad Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 63,
+      "dex": 63,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Runeforged Bombard Crossbow",
+    "canonical_name": "Runeforged Bombard Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": 54,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Stout Crossbow",
+    "canonical_name": "Stout Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 67,
+      "str": 74,
+      "dex": 74,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Engraved Crossbow",
+    "canonical_name": "Engraved Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 72,
+      "str": 82,
+      "dex": 82,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Flexed Crossbow",
+    "canonical_name": "Flexed Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 77,
+      "str": 89,
+      "dex": 89,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Gemini Crossbow",
+    "canonical_name": "Gemini Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 78,
+      "str": 89,
+      "dex": 89,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Siege Crossbow",
+    "canonical_name": "Siege Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 79,
+      "str": 89,
+      "dex": 89,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Desolate Crossbow",
+    "canonical_name": "Desolate Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 77,
+      "str": 89,
+      "dex": 89,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Elegant Crossbow",
+    "canonical_name": "Elegant Crossbow",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 78,
+      "str": 89,
+      "dex": 89,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Trarthan Cannon",
+    "canonical_name": "Trarthan Cannon",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 114,
+      "dex": 63,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "name": "Ancient Rune of Detonation",
+    "canonical_name": "Ancient Rune of Detonation",
+    "item_class": "crossbow",
+    "trade_category": "weapon.crossbow",
+    "defence_type": null,
+    "requirements": {
+      "level": 30,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  }
+]

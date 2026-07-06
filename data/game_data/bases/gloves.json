@@ -1,0 +1,4671 @@
+[
+  {
+    "name": "Golden Bracers",
+    "canonical_name": "Golden Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": 12,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Stocky Mitts",
+    "canonical_name": "Stocky Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 15,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Riveted Mitts",
+    "canonical_name": "Riveted Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 11,
+      "str": 16,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 38,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Tempered Mitts",
+    "canonical_name": "Tempered Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 16,
+      "str": 22,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 49,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Bolstered Mitts",
+    "canonical_name": "Bolstered Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 27,
+      "str": 35,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 75,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Moulded Mitts",
+    "canonical_name": "Moulded Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 33,
+      "str": 42,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 89,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Detailed Mitts",
+    "canonical_name": "Detailed Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 56,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 116,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Titan Mitts",
+    "canonical_name": "Titan Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 52,
+      "str": 64,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 132,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Grand Mitts",
+    "canonical_name": "Grand Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 80,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 162,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Suede Bracers",
+    "canonical_name": "Suede Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 10,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Firm Bracers",
+    "canonical_name": "Firm Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": 16,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 31,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Bound Bracers",
+    "canonical_name": "Bound Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 22,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 42,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Sectioned Bracers",
+    "canonical_name": "Sectioned Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 28,
+      "str": null,
+      "dex": 36,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 68,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Spined Bracers",
+    "canonical_name": "Spined Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 42,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 79,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Fine Bracers",
+    "canonical_name": "Fine Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 56,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 105,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Hardened Bracers",
+    "canonical_name": "Hardened Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 64,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 120,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Engraved Bracers",
+    "canonical_name": "Engraved Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 80,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 148,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Torn Gloves",
+    "canonical_name": "Torn Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 9,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Sombre Gloves",
+    "canonical_name": "Sombre Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 12,
+      "str": null,
+      "dex": null,
+      "int": 17
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 15,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Stitched Gloves",
+    "canonical_name": "Stitched Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": null,
+      "int": 22
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 18,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Jewelled Gloves",
+    "canonical_name": "Jewelled Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 26,
+      "str": null,
+      "dex": null,
+      "int": 34
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 23,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Intricate Gloves",
+    "canonical_name": "Intricate Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": null,
+      "int": 42
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 27,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Pauascale Gloves",
+    "canonical_name": "Pauascale Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 56
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 34,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Embroidered Gloves",
+    "canonical_name": "Embroidered Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": 64
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 38,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Adorned Gloves",
+    "canonical_name": "Adorned Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 80
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 45,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Ringmail Gauntlets",
+    "canonical_name": "Ringmail Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 6,
+      "str": 6,
+      "dex": 6,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 14,
+      "evasion": 11,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Layered Gauntlets",
+    "canonical_name": "Layered Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 16,
+      "str": 13,
+      "dex": 13,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 27,
+      "evasion": 23,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Doubled Gauntlets",
+    "canonical_name": "Doubled Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 33,
+      "str": 24,
+      "dex": 24,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 49,
+      "evasion": 43,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Plate Gauntlets",
+    "canonical_name": "Plate Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 45,
+      "str": 32,
+      "dex": 32,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 64,
+      "evasion": 58,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Burnished Gauntlets",
+    "canonical_name": "Burnished Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 52,
+      "str": 36,
+      "dex": 36,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 73,
+      "evasion": 66,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Ornate Gauntlets",
+    "canonical_name": "Ornate Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "dex": 44,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 89,
+      "evasion": 81,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Ancient Gauntlets",
+    "canonical_name": "Ancient Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 70,
+      "str": 52,
+      "dex": 52,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 89,
+      "evasion": 81,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Rope Cuffs",
+    "canonical_name": "Rope Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 5,
+      "str": 6,
+      "dex": null,
+      "int": 6
+    },
+    "base_defences": {
+      "armour": 13,
+      "evasion": null,
+      "energy_shield": 6,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Aged Cuffs",
+    "canonical_name": "Aged Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": 13,
+      "dex": null,
+      "int": 13
+    },
+    "base_defences": {
+      "armour": 27,
+      "evasion": null,
+      "energy_shield": 10,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Goldcast Cuffs",
+    "canonical_name": "Goldcast Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": 24,
+      "dex": null,
+      "int": 24
+    },
+    "base_defences": {
+      "armour": 49,
+      "evasion": null,
+      "energy_shield": 15,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Kalguuran Cuffs",
+    "canonical_name": "Kalguuran Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 32,
+      "dex": null,
+      "int": 32
+    },
+    "base_defences": {
+      "armour": 64,
+      "evasion": null,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Righteous Cuffs",
+    "canonical_name": "Righteous Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": 36,
+      "dex": null,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": 73,
+      "evasion": null,
+      "energy_shield": 21,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Signet Cuffs",
+    "canonical_name": "Signet Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "dex": null,
+      "int": 44
+    },
+    "base_defences": {
+      "armour": 89,
+      "evasion": null,
+      "energy_shield": 25,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Gauze Wraps",
+    "canonical_name": "Gauze Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 4,
+      "str": null,
+      "dex": 6,
+      "int": 6
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 9,
+      "energy_shield": 6,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Linen Wraps",
+    "canonical_name": "Linen Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 13,
+      "int": 13
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 23,
+      "energy_shield": 10,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Spiral Wraps",
+    "canonical_name": "Spiral Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 24,
+      "int": 24
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 43,
+      "energy_shield": 15,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Buckled Wraps",
+    "canonical_name": "Buckled Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 32,
+      "int": 32
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 58,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Furtive Wraps",
+    "canonical_name": "Furtive Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 36,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 66,
+      "energy_shield": 21,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Utility Wraps",
+    "canonical_name": "Utility Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 44,
+      "int": 44
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 81,
+      "energy_shield": 25,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Grand Manchettes",
+    "canonical_name": "Grand Manchettes",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 32,
+      "dex": 32,
+      "int": 32
+    },
+    "base_defences": {
+      "armour": 60,
+      "evasion": 54,
+      "energy_shield": 17,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Plated Mitts",
+    "canonical_name": "Plated Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 56,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 116,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Elegant Mitts",
+    "canonical_name": "Elegant Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 51,
+      "str": 64,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 130,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Ancient Mitts",
+    "canonical_name": "Ancient Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 54,
+      "str": 67,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 137,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Feathered Mitts",
+    "canonical_name": "Feathered Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 59,
+      "str": 73,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 149,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Hunting Bracers",
+    "canonical_name": "Hunting Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 56,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 105,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Swift Bracers",
+    "canonical_name": "Swift Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 64,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 118,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Refined Bracers",
+    "canonical_name": "Refined Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 124,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Spiked Bracers",
+    "canonical_name": "Spiked Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 73,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 135,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Ominous Gloves",
+    "canonical_name": "Ominous Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 56
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 34,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Embellished Gloves",
+    "canonical_name": "Embellished Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": null,
+      "int": 64
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Baroque Gloves",
+    "canonical_name": "Baroque Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 39,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Gold Gloves",
+    "canonical_name": "Gold Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": null,
+      "int": 73
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 42,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Ironmail Gauntlets",
+    "canonical_name": "Ironmail Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 45,
+      "str": 32,
+      "dex": 32,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 64,
+      "evasion": 58,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Captain Gauntlets",
+    "canonical_name": "Captain Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 51,
+      "str": 35,
+      "dex": 35,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 72,
+      "evasion": 65,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Zealot Gauntlets",
+    "canonical_name": "Zealot Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 59,
+      "str": 41,
+      "dex": 41,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 82,
+      "evasion": 74,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Braided Cuffs",
+    "canonical_name": "Braided Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 32,
+      "dex": null,
+      "int": 32
+    },
+    "base_defences": {
+      "armour": 64,
+      "evasion": null,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Heirloom Cuffs",
+    "canonical_name": "Heirloom Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": 35,
+      "dex": null,
+      "int": 35
+    },
+    "base_defences": {
+      "armour": 72,
+      "evasion": null,
+      "energy_shield": 21,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Ornate Cuffs",
+    "canonical_name": "Ornate Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": 41,
+      "dex": null,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": 82,
+      "evasion": null,
+      "energy_shield": 23,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Bandage Wraps",
+    "canonical_name": "Bandage Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 32,
+      "int": 32
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 58,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Cambric Wraps",
+    "canonical_name": "Cambric Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 35,
+      "int": 35
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 65,
+      "energy_shield": 21,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Adorned Wraps",
+    "canonical_name": "Adorned Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 41,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 74,
+      "energy_shield": 23,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Knightly Mitts",
+    "canonical_name": "Knightly Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 80,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 162,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Ornate Mitts",
+    "canonical_name": "Ornate Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 70,
+      "str": 87,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 171,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Vaal Mitts",
+    "canonical_name": "Vaal Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 75,
+      "str": 94,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 179,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Massive Mitts",
+    "canonical_name": "Massive Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 80,
+      "str": 101,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 187,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Stalking Bracers",
+    "canonical_name": "Stalking Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 80,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 148,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Grand Bracers",
+    "canonical_name": "Grand Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 87,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 155,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Barbed Bracers",
+    "canonical_name": "Barbed Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 94,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 163,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Polished Bracers",
+    "canonical_name": "Polished Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 101,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 170,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Grim Gloves",
+    "canonical_name": "Grim Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 80
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 45,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Opulent Gloves",
+    "canonical_name": "Opulent Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": null,
+      "int": 87
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 48,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Vaal Gloves",
+    "canonical_name": "Vaal Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": null,
+      "int": 94
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 51,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Sirenscale Gloves",
+    "canonical_name": "Sirenscale Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": null,
+      "int": 101
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 54,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Steelmail Gauntlets",
+    "canonical_name": "Steelmail Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "dex": 44,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 89,
+      "evasion": 81,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Commander Gauntlets",
+    "canonical_name": "Commander Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 70,
+      "str": 48,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 94,
+      "evasion": 85,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Cultist Gauntlets",
+    "canonical_name": "Cultist Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 75,
+      "str": 52,
+      "dex": 52,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 98,
+      "evasion": 90,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Blacksteel Gauntlets",
+    "canonical_name": "Blacksteel Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 80,
+      "str": 55,
+      "dex": 55,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 103,
+      "evasion": 94,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Bound Cuffs",
+    "canonical_name": "Bound Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "dex": null,
+      "int": 44
+    },
+    "base_defences": {
+      "armour": 89,
+      "evasion": null,
+      "energy_shield": 25,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Ancient Cuffs",
+    "canonical_name": "Ancient Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": 48,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": 89,
+      "evasion": null,
+      "energy_shield": 25,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Gleaming Cuffs",
+    "canonical_name": "Gleaming Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": 52,
+      "dex": null,
+      "int": 52
+    },
+    "base_defences": {
+      "armour": 94,
+      "evasion": null,
+      "energy_shield": 26,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Adherent Cuffs",
+    "canonical_name": "Adherent Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": 55,
+      "dex": null,
+      "int": 55
+    },
+    "base_defences": {
+      "armour": 98,
+      "evasion": null,
+      "energy_shield": 27,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Tethering Bands",
+    "canonical_name": "Tethering Bands",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 55,
+      "dex": null,
+      "int": 55
+    },
+    "base_defences": {
+      "armour": 98,
+      "evasion": null,
+      "energy_shield": 27,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "War Wraps",
+    "canonical_name": "War Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 44,
+      "int": 44
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 94,
+      "energy_shield": 29,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Elegant Wraps",
+    "canonical_name": "Elegant Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 48,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 85,
+      "energy_shield": 26,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Vaal Wraps",
+    "canonical_name": "Vaal Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 52,
+      "int": 52
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 90,
+      "energy_shield": 27,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Secured Wraps",
+    "canonical_name": "Secured Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 55,
+      "int": 55
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 94,
+      "energy_shield": 29,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Fists of Stone",
+    "canonical_name": "Fists of Stone",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Fists of Stone",
+    "canonical_name": "Runeforged Fists of Stone",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Stocky Mitts",
+    "canonical_name": "Runeforged Stocky Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 15,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Riveted Mitts",
+    "canonical_name": "Runeforged Riveted Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 11,
+      "str": 16,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 38,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Tempered Mitts",
+    "canonical_name": "Runeforged Tempered Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 16,
+      "str": 22,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 49,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Bolstered Mitts",
+    "canonical_name": "Runeforged Bolstered Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 27,
+      "str": 35,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 75,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Moulded Mitts",
+    "canonical_name": "Runeforged Moulded Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 33,
+      "str": 42,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 89,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Detailed Mitts",
+    "canonical_name": "Runeforged Detailed Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 56,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 116,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Titan Mitts",
+    "canonical_name": "Runeforged Titan Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 64,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Grand Mitts",
+    "canonical_name": "Runeforged Grand Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 80,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Suede Bracers",
+    "canonical_name": "Runeforged Suede Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 10,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Firm Bracers",
+    "canonical_name": "Runeforged Firm Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": 16,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 31,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Bound Bracers",
+    "canonical_name": "Runeforged Bound Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 22,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 42,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Sectioned Bracers",
+    "canonical_name": "Runeforged Sectioned Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 28,
+      "str": null,
+      "dex": 36,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 68,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Spined Bracers",
+    "canonical_name": "Runeforged Spined Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 42,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 79,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Fine Bracers",
+    "canonical_name": "Runeforged Fine Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 56,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 105,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Hardened Bracers",
+    "canonical_name": "Runeforged Hardened Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 64,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Engraved Bracers",
+    "canonical_name": "Runeforged Engraved Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 80,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 133,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Torn Gloves",
+    "canonical_name": "Runeforged Torn Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 9,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Sombre Gloves",
+    "canonical_name": "Runeforged Sombre Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 12,
+      "str": null,
+      "dex": null,
+      "int": 17
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 15,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Stitched Gloves",
+    "canonical_name": "Runeforged Stitched Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": null,
+      "int": 22
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 18,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Jewelled Gloves",
+    "canonical_name": "Runeforged Jewelled Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 26,
+      "str": null,
+      "dex": null,
+      "int": 34
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 23,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Intricate Gloves",
+    "canonical_name": "Runeforged Intricate Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": null,
+      "int": 42
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 27,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Pauascale Gloves",
+    "canonical_name": "Runeforged Pauascale Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 56
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 34,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Embroidered Gloves",
+    "canonical_name": "Runeforged Embroidered Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": 64
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Adorned Gloves",
+    "canonical_name": "Runeforged Adorned Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 80
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Ringmail Gauntlets",
+    "canonical_name": "Runeforged Ringmail Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 6,
+      "str": 6,
+      "dex": 6,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 14,
+      "evasion": 11,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Layered Gauntlets",
+    "canonical_name": "Runeforged Layered Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 16,
+      "str": 13,
+      "dex": 13,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 27,
+      "evasion": 23,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Doubled Gauntlets",
+    "canonical_name": "Runeforged Doubled Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 33,
+      "str": 24,
+      "dex": 24,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 49,
+      "evasion": 43,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Plate Gauntlets",
+    "canonical_name": "Runeforged Plate Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 45,
+      "str": 32,
+      "dex": 32,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 64,
+      "evasion": 58,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Burnished Gauntlets",
+    "canonical_name": "Runeforged Burnished Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 36,
+      "dex": 36,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Ornate Gauntlets",
+    "canonical_name": "Runeforged Ornate Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "dex": 44,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Rope Cuffs",
+    "canonical_name": "Runeforged Rope Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 5,
+      "str": 6,
+      "dex": null,
+      "int": 6
+    },
+    "base_defences": {
+      "armour": 13,
+      "evasion": null,
+      "energy_shield": 6,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Aged Cuffs",
+    "canonical_name": "Runeforged Aged Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": 13,
+      "dex": null,
+      "int": 13
+    },
+    "base_defences": {
+      "armour": 27,
+      "evasion": null,
+      "energy_shield": 10,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Goldcast Cuffs",
+    "canonical_name": "Runeforged Goldcast Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": 24,
+      "dex": null,
+      "int": 24
+    },
+    "base_defences": {
+      "armour": 49,
+      "evasion": null,
+      "energy_shield": 15,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Kalguuran Cuffs",
+    "canonical_name": "Runeforged Kalguuran Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 32,
+      "dex": null,
+      "int": 32
+    },
+    "base_defences": {
+      "armour": 64,
+      "evasion": null,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Righteous Cuffs",
+    "canonical_name": "Runeforged Righteous Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 36,
+      "dex": null,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Signet Cuffs",
+    "canonical_name": "Runeforged Signet Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "dex": null,
+      "int": 44
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Gauze Wraps",
+    "canonical_name": "Runeforged Gauze Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 4,
+      "str": null,
+      "dex": 6,
+      "int": 6
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 9,
+      "energy_shield": 6,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Linen Wraps",
+    "canonical_name": "Runeforged Linen Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 13,
+      "int": 13
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 23,
+      "energy_shield": 10,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Spiral Wraps",
+    "canonical_name": "Runeforged Spiral Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 24,
+      "int": 24
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 43,
+      "energy_shield": 15,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Buckled Wraps",
+    "canonical_name": "Runeforged Buckled Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 32,
+      "int": 32
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 58,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Furtive Wraps",
+    "canonical_name": "Runeforged Furtive Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 36,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Utility Wraps",
+    "canonical_name": "Runeforged Utility Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 44,
+      "int": 44
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Ancient Mitts",
+    "canonical_name": "Runeforged Ancient Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 54,
+      "str": 67,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 110,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Feathered Mitts",
+    "canonical_name": "Runeforged Feathered Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 59,
+      "str": 73,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 137,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Refined Bracers",
+    "canonical_name": "Runeforged Refined Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 119,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Spiked Bracers",
+    "canonical_name": "Runeforged Spiked Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 73,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 113,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Baroque Gloves",
+    "canonical_name": "Runeforged Baroque Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 34,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Gold Gloves",
+    "canonical_name": "Runeforged Gold Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": null,
+      "int": 73
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 33,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Zealot Gauntlets",
+    "canonical_name": "Runeforged Zealot Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 59,
+      "str": 41,
+      "dex": 41,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 78,
+      "evasion": 71,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Ornate Cuffs",
+    "canonical_name": "Runeforged Ornate Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": 41,
+      "dex": null,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": 69,
+      "evasion": null,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Adorned Wraps",
+    "canonical_name": "Runeforged Adorned Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 41,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 65,
+      "energy_shield": 20,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Grand Manchettes",
+    "canonical_name": "Runeforged Grand Manchettes",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 32,
+      "dex": 32,
+      "int": 32
+    },
+    "base_defences": {
+      "armour": 15,
+      "evasion": 14,
+      "energy_shield": 4,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Knightly Mitts",
+    "canonical_name": "Runeforged Knightly Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 80,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 153,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Ornate Mitts",
+    "canonical_name": "Runeforged Ornate Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 70,
+      "str": 87,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 120,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Vaal Mitts",
+    "canonical_name": "Runeforged Vaal Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 75,
+      "str": 94,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 169,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Massive Mitts",
+    "canonical_name": "Runeforged Massive Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 80,
+      "str": 101,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 78,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Stalking Bracers",
+    "canonical_name": "Runeforged Stalking Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 80,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 139,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Grand Bracers",
+    "canonical_name": "Runeforged Grand Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 87,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 109,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Barbed Bracers",
+    "canonical_name": "Runeforged Barbed Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 94,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 148,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Polished Bracers",
+    "canonical_name": "Runeforged Polished Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 101,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 77,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Grim Gloves",
+    "canonical_name": "Runeforged Grim Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 80
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 42,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Opulent Gloves",
+    "canonical_name": "Runeforged Opulent Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": null,
+      "int": 87
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 33,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Vaal Gloves",
+    "canonical_name": "Runeforged Vaal Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": null,
+      "int": 94
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 49,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Sirenscale Gloves",
+    "canonical_name": "Runeforged Sirenscale Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": null,
+      "int": 101
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 21,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Steelmail Gauntlets",
+    "canonical_name": "Runeforged Steelmail Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "dex": 44,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 84,
+      "evasion": 76,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Commander Gauntlets",
+    "canonical_name": "Runeforged Commander Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 70,
+      "str": 48,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 66,
+      "evasion": 60,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Cultist Gauntlets",
+    "canonical_name": "Runeforged Cultist Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 75,
+      "str": 52,
+      "dex": 52,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 89,
+      "evasion": 81,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Blacksteel Gauntlets",
+    "canonical_name": "Runeforged Blacksteel Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 80,
+      "str": 55,
+      "dex": 55,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 36,
+      "evasion": 33,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Bound Cuffs",
+    "canonical_name": "Runeforged Bound Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "dex": null,
+      "int": 44
+    },
+    "base_defences": {
+      "armour": 84,
+      "evasion": null,
+      "energy_shield": 23,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Ancient Cuffs",
+    "canonical_name": "Runeforged Ancient Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": 48,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": 66,
+      "evasion": null,
+      "energy_shield": 18,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Gleaming Cuffs",
+    "canonical_name": "Runeforged Gleaming Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": 52,
+      "dex": null,
+      "int": 52
+    },
+    "base_defences": {
+      "armour": 93,
+      "evasion": null,
+      "energy_shield": 26,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Adherent Cuffs",
+    "canonical_name": "Runeforged Adherent Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": 55,
+      "dex": null,
+      "int": 55
+    },
+    "base_defences": {
+      "armour": 39,
+      "evasion": null,
+      "energy_shield": 11,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged War Wraps",
+    "canonical_name": "Runeforged War Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 44,
+      "int": 44
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 76,
+      "energy_shield": 23,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Elegant Wraps",
+    "canonical_name": "Runeforged Elegant Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 48,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 60,
+      "energy_shield": 18,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Vaal Wraps",
+    "canonical_name": "Runeforged Vaal Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 52,
+      "int": 52
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 85,
+      "energy_shield": 26,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runeforged Secured Wraps",
+    "canonical_name": "Runeforged Secured Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 55,
+      "int": 55
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 34,
+      "energy_shield": 10,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Stocky Mitts",
+    "canonical_name": "Runemastered Stocky Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 48,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 50,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Riveted Mitts",
+    "canonical_name": "Runemastered Riveted Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 48,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 80,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Tempered Mitts",
+    "canonical_name": "Runemastered Tempered Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 48,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 95,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Bolstered Mitts",
+    "canonical_name": "Runemastered Bolstered Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 48,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 80,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Moulded Mitts",
+    "canonical_name": "Runemastered Moulded Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 55,
+      "str": 68,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 70,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Titan Mitts",
+    "canonical_name": "Runemastered Titan Mitts",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 80,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 114,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Suede Bracers",
+    "canonical_name": "Runemastered Suede Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 63,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Firm Bracers",
+    "canonical_name": "Runemastered Firm Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 63,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Sectioned Bracers",
+    "canonical_name": "Runemastered Sectioned Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 76,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Spined Bracers",
+    "canonical_name": "Runemastered Spined Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 72,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Fine Bracers",
+    "canonical_name": "Runemastered Fine Bracers",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 56,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 52,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Torn Gloves",
+    "canonical_name": "Runemastered Torn Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 18,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Sombre Gloves",
+    "canonical_name": "Runemastered Sombre Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 39,
+      "str": null,
+      "dex": null,
+      "int": 49
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 24,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Stitched Gloves",
+    "canonical_name": "Runemastered Stitched Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 30,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Jewelled Gloves",
+    "canonical_name": "Runemastered Jewelled Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 21,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Intricate Gloves",
+    "canonical_name": "Runemastered Intricate Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": null,
+      "int": 68
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 47,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Pauascale Gloves",
+    "canonical_name": "Runemastered Pauascale Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": null,
+      "int": 68
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 30,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Embroidered Gloves",
+    "canonical_name": "Runemastered Embroidered Gloves",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": 64
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 26,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Ringmail Gauntlets",
+    "canonical_name": "Runemastered Ringmail Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 38,
+      "str": 27,
+      "dex": 27,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 44,
+      "evasion": 39,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Layered Gauntlets",
+    "canonical_name": "Runemastered Layered Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 38,
+      "str": 27,
+      "dex": 27,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 52,
+      "evasion": 47,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Doubled Gauntlets",
+    "canonical_name": "Runemastered Doubled Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 55,
+      "str": 38,
+      "dex": 38,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 61,
+      "evasion": 56,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Plate Gauntlets",
+    "canonical_name": "Runemastered Plate Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 55,
+      "str": 38,
+      "dex": 38,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 69,
+      "evasion": 63,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Burnished Gauntlets",
+    "canonical_name": "Runemastered Burnished Gauntlets",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 52,
+      "str": 36,
+      "dex": 36,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 36,
+      "evasion": 33,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Rope Cuffs",
+    "canonical_name": "Runemastered Rope Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": 27,
+      "dex": null,
+      "int": 27
+    },
+    "base_defences": {
+      "armour": 33,
+      "evasion": null,
+      "energy_shield": 10,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Aged Cuffs",
+    "canonical_name": "Runemastered Aged Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": 27,
+      "dex": null,
+      "int": 27
+    },
+    "base_defences": {
+      "armour": 44,
+      "evasion": null,
+      "energy_shield": 13,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Goldcast Cuffs",
+    "canonical_name": "Runemastered Goldcast Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": 38,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": 77,
+      "evasion": null,
+      "energy_shield": 22,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Verisium Cuffs",
+    "canonical_name": "Runemastered Verisium Cuffs",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": 38,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": 73,
+      "evasion": null,
+      "energy_shield": 21,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Gauze Wraps",
+    "canonical_name": "Runemastered Gauze Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 27,
+      "int": 27
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Linen Wraps",
+    "canonical_name": "Runemastered Linen Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 27,
+      "int": 27
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 37,
+      "energy_shield": 12,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Spiral Wraps",
+    "canonical_name": "Runemastered Spiral Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 38,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 38,
+      "energy_shield": 12,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Furtive Wraps",
+    "canonical_name": "Runemastered Furtive Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 38,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 56,
+      "energy_shield": 17,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Utility Wraps",
+    "canonical_name": "Runemastered Utility Wraps",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 44,
+      "int": 44
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 49,
+      "energy_shield": 15,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Runemastered Grand Manchettes",
+    "canonical_name": "Runemastered Grand Manchettes",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 32,
+      "dex": 32,
+      "int": 32
+    },
+    "base_defences": {
+      "armour": 30,
+      "evasion": 27,
+      "energy_shield": 8,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  },
+  {
+    "name": "Kolr's Hunt",
+    "canonical_name": "Kolr's Hunt",
+    "item_class": "gloves",
+    "trade_category": "armour.gloves",
+    "defence_type": null,
+    "requirements": {
+      "level": 1,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves"
+    }
+  }
+]

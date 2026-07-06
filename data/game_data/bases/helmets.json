@@ -1,0 +1,5867 @@
+[
+  {
+    "name": "Golden Wreath",
+    "canonical_name": "Golden Wreath",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 12,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Golden Visage",
+    "canonical_name": "Golden Visage",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 12,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Rusted Greathelm",
+    "canonical_name": "Rusted Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 29,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Soldier Greathelm",
+    "canonical_name": "Soldier Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 12,
+      "str": 19,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 80,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Wrapped Greathelm",
+    "canonical_name": "Wrapped Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 16,
+      "str": 25,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 99,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Spired Greathelm",
+    "canonical_name": "Spired Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 27,
+      "str": 40,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 149,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Elite Greathelm",
+    "canonical_name": "Elite Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 33,
+      "str": 48,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 177,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Warrior Greathelm",
+    "canonical_name": "Warrior Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 36,
+      "str": 52,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 191,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Commander Greathelm",
+    "canonical_name": "Commander Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 64,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 233,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Fierce Greathelm",
+    "canonical_name": "Fierce Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 51,
+      "str": 73,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 260,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Sentinel Greathelm",
+    "canonical_name": "Sentinel Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 52,
+      "str": 74,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 265,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Goliath Greathelm",
+    "canonical_name": "Goliath Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 57,
+      "str": 81,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 288,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Guardian Greathelm",
+    "canonical_name": "Guardian Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 91,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 325,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Shabby Hood",
+    "canonical_name": "Shabby Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 19,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Felt Cap",
+    "canonical_name": "Felt Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 10,
+      "str": null,
+      "dex": 17,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 58,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Lace Hood",
+    "canonical_name": "Lace Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 25,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 84,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Swathed Cap",
+    "canonical_name": "Swathed Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 26,
+      "str": null,
+      "dex": 38,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 127,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Hunter Hood",
+    "canonical_name": "Hunter Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 158,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Viper Cap",
+    "canonical_name": "Viper Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 179,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Corsair Cap",
+    "canonical_name": "Corsair Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 64,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 210,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Leatherbound Hood",
+    "canonical_name": "Leatherbound Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 50,
+      "str": null,
+      "dex": 71,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 231,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Velvet Cap",
+    "canonical_name": "Velvet Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 74,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 240,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Covert Hood",
+    "canonical_name": "Covert Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 56,
+      "str": null,
+      "dex": 79,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 257,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Armoured Cap",
+    "canonical_name": "Armoured Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 91,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 296,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Twig Circlet",
+    "canonical_name": "Twig Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Wicker Tiara",
+    "canonical_name": "Wicker Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 10,
+      "str": null,
+      "dex": null,
+      "int": 17
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 29,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Beaded Circlet",
+    "canonical_name": "Beaded Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": null,
+      "int": 25
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 35,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Chain Tiara",
+    "canonical_name": "Chain Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 26,
+      "str": null,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 47,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Feathered Tiara",
+    "canonical_name": "Feathered Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 54,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Gold Circlet",
+    "canonical_name": "Gold Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": 58
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 62,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Vermeil Circlet",
+    "canonical_name": "Vermeil Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 64
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 68,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Jade Tiara",
+    "canonical_name": "Jade Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 50,
+      "str": null,
+      "dex": null,
+      "int": 71
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 73,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Noble Circlet",
+    "canonical_name": "Noble Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": 74
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Twilight Tiara",
+    "canonical_name": "Twilight Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 58,
+      "str": null,
+      "dex": null,
+      "int": 82
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 82,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Magus Tiara",
+    "canonical_name": "Magus Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 91
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 90,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Brimmed Helm",
+    "canonical_name": "Brimmed Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 5,
+      "str": 7,
+      "dex": 7,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 26,
+      "evasion": 20,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Guarded Helm",
+    "canonical_name": "Guarded Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 11,
+      "str": 11,
+      "dex": 11,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 42,
+      "evasion": 34,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Visored Helm",
+    "canonical_name": "Visored Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "dex": 15,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 54,
+      "evasion": 46,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Cowled Helm",
+    "canonical_name": "Cowled Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 26,
+      "str": 22,
+      "dex": 22,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 80,
+      "evasion": 70,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Shielded Helm",
+    "canonical_name": "Shielded Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "dex": 27,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 97,
+      "evasion": 87,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Decorated Helm",
+    "canonical_name": "Decorated Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "dex": 41,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 146,
+      "evasion": 132,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Gallant Helm",
+    "canonical_name": "Gallant Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 179,
+      "evasion": 163,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Ancient Visor",
+    "canonical_name": "Ancient Visor",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 59,
+      "dex": 59,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 179,
+      "evasion": 163,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Iron Crown",
+    "canonical_name": "Iron Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 5,
+      "str": 7,
+      "dex": null,
+      "int": 7
+    },
+    "base_defences": {
+      "armour": 26,
+      "evasion": null,
+      "energy_shield": 13,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Horned Crown",
+    "canonical_name": "Horned Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 10,
+      "str": 10,
+      "dex": null,
+      "int": 10
+    },
+    "base_defences": {
+      "armour": 39,
+      "evasion": null,
+      "energy_shield": 16,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Cultist Crown",
+    "canonical_name": "Cultist Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "dex": null,
+      "int": 15
+    },
+    "base_defences": {
+      "armour": 54,
+      "evasion": null,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Martyr Crown",
+    "canonical_name": "Martyr Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 28,
+      "str": 23,
+      "dex": null,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": 85,
+      "evasion": null,
+      "energy_shield": 27,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Heavy Crown",
+    "canonical_name": "Heavy Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "dex": null,
+      "int": 27
+    },
+    "base_defences": {
+      "armour": 97,
+      "evasion": null,
+      "energy_shield": 30,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Spiritbone Crown",
+    "canonical_name": "Spiritbone Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "dex": null,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": 128,
+      "evasion": null,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Lavish Crown",
+    "canonical_name": "Lavish Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "dex": null,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": 146,
+      "evasion": null,
+      "energy_shield": 42,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Archon Crown",
+    "canonical_name": "Archon Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": null,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": 179,
+      "evasion": null,
+      "energy_shield": 50,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Tenebrous Crown",
+    "canonical_name": "Tenebrous Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 59,
+      "dex": null,
+      "int": 59
+    },
+    "base_defences": {
+      "armour": 179,
+      "evasion": null,
+      "energy_shield": 50,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Hewn Mask",
+    "canonical_name": "Hewn Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 5,
+      "str": null,
+      "dex": 7,
+      "int": 7
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 20,
+      "energy_shield": 13,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Face Mask",
+    "canonical_name": "Face Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 10,
+      "str": null,
+      "dex": 10,
+      "int": 10
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 32,
+      "energy_shield": 16,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Hooded Mask",
+    "canonical_name": "Hooded Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 15,
+      "int": 15
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 46,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Veiled Mask",
+    "canonical_name": "Veiled Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 28,
+      "str": null,
+      "dex": 23,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 75,
+      "energy_shield": 27,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Tribal Mask",
+    "canonical_name": "Tribal Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 27,
+      "int": 27
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 87,
+      "energy_shield": 30,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Solid Mask",
+    "canonical_name": "Solid Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 36,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 115,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Shaded Mask",
+    "canonical_name": "Shaded Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 41,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 132,
+      "energy_shield": 42,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Death Mask",
+    "canonical_name": "Death Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 50,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 163,
+      "energy_shield": 50,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Grand Visage",
+    "canonical_name": "Grand Visage",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 36,
+      "dex": 36,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": 119,
+      "evasion": 109,
+      "energy_shield": 33,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Corroded Greathelm",
+    "canonical_name": "Corroded Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 64,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 233,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Mercenary Greathelm",
+    "canonical_name": "Mercenary Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 48,
+      "str": 69,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 246,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Homeguard Greathelm",
+    "canonical_name": "Homeguard Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 51,
+      "str": 73,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 260,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Elegant Greathelm",
+    "canonical_name": "Elegant Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 54,
+      "str": 77,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 274,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Noble Greathelm",
+    "canonical_name": "Noble Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 59,
+      "str": 83,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 297,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Rotted Hood",
+    "canonical_name": "Rotted Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 64,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 210,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Wool Cap",
+    "canonical_name": "Wool Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 48,
+      "str": null,
+      "dex": 69,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 222,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Narrow Hood",
+    "canonical_name": "Narrow Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 73,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 235,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Wrapped Cap",
+    "canonical_name": "Wrapped Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 77,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 248,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Deerstalker Hood",
+    "canonical_name": "Deerstalker Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 83,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 270,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Druidic Circlet",
+    "canonical_name": "Druidic Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 64
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 68,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Avian Tiara",
+    "canonical_name": "Avian Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 48,
+      "str": null,
+      "dex": null,
+      "int": 69
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 71,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Desert Circlet",
+    "canonical_name": "Desert Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": null,
+      "int": 73
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 75,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Sandsworn Tiara",
+    "canonical_name": "Sandsworn Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": null,
+      "int": 77
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 78,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Jungle Tiara",
+    "canonical_name": "Jungle Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": null,
+      "int": 83
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 84,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Domed Helm",
+    "canonical_name": "Domed Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "dex": 36,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 128,
+      "evasion": 115,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Engraved Helm",
+    "canonical_name": "Engraved Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 48,
+      "str": 38,
+      "dex": 38,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 136,
+      "evasion": 122,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Soldier Helm",
+    "canonical_name": "Soldier Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 51,
+      "str": 40,
+      "dex": 40,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 143,
+      "evasion": 129,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Cabalist Helm",
+    "canonical_name": "Cabalist Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "dex": 42,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 151,
+      "evasion": 137,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Cassis Helm",
+    "canonical_name": "Cassis Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "dex": 46,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 163,
+      "evasion": 149,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Mailed Crown",
+    "canonical_name": "Mailed Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "dex": null,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": 128,
+      "evasion": null,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Forest Crown",
+    "canonical_name": "Forest Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 48,
+      "str": 38,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": 136,
+      "evasion": null,
+      "energy_shield": 39,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Zealot Crown",
+    "canonical_name": "Zealot Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": 40,
+      "dex": null,
+      "int": 40
+    },
+    "base_defences": {
+      "armour": 143,
+      "evasion": null,
+      "energy_shield": 41,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Hallowed Crown",
+    "canonical_name": "Hallowed Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "dex": null,
+      "int": 42
+    },
+    "base_defences": {
+      "armour": 151,
+      "evasion": null,
+      "energy_shield": 43,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Inquisitor Crown",
+    "canonical_name": "Inquisitor Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "dex": null,
+      "int": 46
+    },
+    "base_defences": {
+      "armour": 163,
+      "evasion": null,
+      "energy_shield": 46,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Oak Mask",
+    "canonical_name": "Oak Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 36,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 115,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Bandit Mask",
+    "canonical_name": "Bandit Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 48,
+      "str": null,
+      "dex": 38,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 122,
+      "energy_shield": 39,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Skulking Mask",
+    "canonical_name": "Skulking Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 40,
+      "int": 40
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 129,
+      "energy_shield": 41,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Pariah Mask",
+    "canonical_name": "Pariah Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 42,
+      "int": 42
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 137,
+      "energy_shield": 43,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Avian Mask",
+    "canonical_name": "Avian Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 46,
+      "int": 46
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 149,
+      "energy_shield": 46,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Warmonger Greathelm",
+    "canonical_name": "Warmonger Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 91,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 325,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Masked Greathelm",
+    "canonical_name": "Masked Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 70,
+      "str": 99,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 341,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Paragon Greathelm",
+    "canonical_name": "Paragon Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 75,
+      "str": 107,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 357,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Imperial Greathelm",
+    "canonical_name": "Imperial Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 80,
+      "str": 115,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 374,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Woven Cap",
+    "canonical_name": "Woven Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 91,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 296,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Desert Cap",
+    "canonical_name": "Desert Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 99,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 311,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Trapper Hood",
+    "canonical_name": "Trapper Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 107,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 326,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Freebooter Cap",
+    "canonical_name": "Freebooter Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 115,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 340,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Skycrown Tiara",
+    "canonical_name": "Skycrown Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 91
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 90,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Sorcerous Tiara",
+    "canonical_name": "Sorcerous Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": null,
+      "int": 99
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 97,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Kamasan Tiara",
+    "canonical_name": "Kamasan Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": null,
+      "int": 107
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 103,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Ancestral Tiara",
+    "canonical_name": "Ancestral Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": null,
+      "int": 115
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 109,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Warded Helm",
+    "canonical_name": "Warded Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 179,
+      "evasion": 163,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Cryptic Helm",
+    "canonical_name": "Cryptic Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 188,
+      "evasion": 171,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Champion Helm",
+    "canonical_name": "Champion Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "dex": 59,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 197,
+      "evasion": 179,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Gladiatorial Helm",
+    "canonical_name": "Gladiatorial Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "dex": 63,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 206,
+      "evasion": 187,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Druidic Crown",
+    "canonical_name": "Druidic Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": null,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": 179,
+      "evasion": null,
+      "energy_shield": 50,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Saintly Crown",
+    "canonical_name": "Saintly Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": 188,
+      "evasion": null,
+      "energy_shield": 52,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Divine Crown",
+    "canonical_name": "Divine Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "dex": null,
+      "int": 59
+    },
+    "base_defences": {
+      "armour": 197,
+      "evasion": null,
+      "energy_shield": 55,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Cryptic Crown",
+    "canonical_name": "Cryptic Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "dex": null,
+      "int": 63
+    },
+    "base_defences": {
+      "armour": 206,
+      "evasion": null,
+      "energy_shield": 57,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Brigand Mask",
+    "canonical_name": "Brigand Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 50,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 163,
+      "energy_shield": 50,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Faridun Mask",
+    "canonical_name": "Faridun Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 54,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 171,
+      "energy_shield": 52,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Soaring Mask",
+    "canonical_name": "Soaring Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 59,
+      "int": 59
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 179,
+      "energy_shield": 55,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Grinning Mask",
+    "canonical_name": "Grinning Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 63,
+      "int": 63
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 187,
+      "energy_shield": 57,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Rusted Greathelm",
+    "canonical_name": "Runeforged Rusted Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 29,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Soldier Greathelm",
+    "canonical_name": "Runeforged Soldier Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 12,
+      "str": 19,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 80,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Wrapped Greathelm",
+    "canonical_name": "Runeforged Wrapped Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 16,
+      "str": 25,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 99,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Spired Greathelm",
+    "canonical_name": "Runeforged Spired Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 27,
+      "str": 40,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 149,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Elite Greathelm",
+    "canonical_name": "Runeforged Elite Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 33,
+      "str": 48,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 177,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Warrior Greathelm",
+    "canonical_name": "Runeforged Warrior Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 36,
+      "str": 52,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 191,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Commander Greathelm",
+    "canonical_name": "Runeforged Commander Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 64,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 233,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Fierce Greathelm",
+    "canonical_name": "Runeforged Fierce Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 51,
+      "str": 73,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 260,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Sentinel Greathelm",
+    "canonical_name": "Runeforged Sentinel Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 74,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Goliath Greathelm",
+    "canonical_name": "Runeforged Goliath Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 57,
+      "str": 81,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Guardian Greathelm",
+    "canonical_name": "Runeforged Guardian Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 91,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Shabby Hood",
+    "canonical_name": "Runeforged Shabby Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 19,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Felt Cap",
+    "canonical_name": "Runeforged Felt Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 10,
+      "str": null,
+      "dex": 17,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 58,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Lace Hood",
+    "canonical_name": "Runeforged Lace Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 25,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 84,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Swathed Cap",
+    "canonical_name": "Runeforged Swathed Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 26,
+      "str": null,
+      "dex": 38,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 127,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Hunter Hood",
+    "canonical_name": "Runeforged Hunter Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 158,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Viper Cap",
+    "canonical_name": "Runeforged Viper Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 179,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Corsair Cap",
+    "canonical_name": "Runeforged Corsair Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 64,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 210,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Leatherbound Hood",
+    "canonical_name": "Runeforged Leatherbound Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 50,
+      "str": null,
+      "dex": 71,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 231,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Velvet Cap",
+    "canonical_name": "Runeforged Velvet Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 74,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Covert Hood",
+    "canonical_name": "Runeforged Covert Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 56,
+      "str": null,
+      "dex": 79,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Armoured Cap",
+    "canonical_name": "Runeforged Armoured Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 91,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Twig Circlet",
+    "canonical_name": "Runeforged Twig Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Wicker Tiara",
+    "canonical_name": "Runeforged Wicker Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 10,
+      "str": null,
+      "dex": null,
+      "int": 17
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 29,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Beaded Circlet",
+    "canonical_name": "Runeforged Beaded Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": null,
+      "int": 25
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 35,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Chain Tiara",
+    "canonical_name": "Runeforged Chain Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 26,
+      "str": null,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 47,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Feathered Tiara",
+    "canonical_name": "Runeforged Feathered Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 54,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Gold Circlet",
+    "canonical_name": "Runeforged Gold Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": 58
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 62,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Vermeil Circlet",
+    "canonical_name": "Runeforged Vermeil Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 64
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 68,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Jade Tiara",
+    "canonical_name": "Runeforged Jade Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 50,
+      "str": null,
+      "dex": null,
+      "int": 71
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 73,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Noble Circlet",
+    "canonical_name": "Runeforged Noble Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": 74
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Twilight Tiara",
+    "canonical_name": "Runeforged Twilight Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 58,
+      "str": null,
+      "dex": null,
+      "int": 82
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Magus Tiara",
+    "canonical_name": "Runeforged Magus Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 91
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Brimmed Helm",
+    "canonical_name": "Runeforged Brimmed Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 5,
+      "str": 7,
+      "dex": 7,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 26,
+      "evasion": 20,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Guarded Helm",
+    "canonical_name": "Runeforged Guarded Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 11,
+      "str": 11,
+      "dex": 11,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 42,
+      "evasion": 34,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Visored Helm",
+    "canonical_name": "Runeforged Visored Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "dex": 15,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 54,
+      "evasion": 46,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Cowled Helm",
+    "canonical_name": "Runeforged Cowled Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 26,
+      "str": 22,
+      "dex": 22,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 80,
+      "evasion": 70,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Shielded Helm",
+    "canonical_name": "Runeforged Shielded Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "dex": 27,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 97,
+      "evasion": 87,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Decorated Helm",
+    "canonical_name": "Runeforged Decorated Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "dex": 41,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Gallant Helm",
+    "canonical_name": "Runeforged Gallant Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Iron Crown",
+    "canonical_name": "Runeforged Iron Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 5,
+      "str": 7,
+      "dex": null,
+      "int": 7
+    },
+    "base_defences": {
+      "armour": 26,
+      "evasion": null,
+      "energy_shield": 13,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Horned Crown",
+    "canonical_name": "Runeforged Horned Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 10,
+      "str": 10,
+      "dex": null,
+      "int": 10
+    },
+    "base_defences": {
+      "armour": 39,
+      "evasion": null,
+      "energy_shield": 16,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Cultist Crown",
+    "canonical_name": "Runeforged Cultist Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "dex": null,
+      "int": 15
+    },
+    "base_defences": {
+      "armour": 54,
+      "evasion": null,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Martyr Crown",
+    "canonical_name": "Runeforged Martyr Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 28,
+      "str": 23,
+      "dex": null,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": 85,
+      "evasion": null,
+      "energy_shield": 27,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Heavy Crown",
+    "canonical_name": "Runeforged Heavy Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "dex": null,
+      "int": 27
+    },
+    "base_defences": {
+      "armour": 97,
+      "evasion": null,
+      "energy_shield": 30,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Spiritbone Crown",
+    "canonical_name": "Runeforged Spiritbone Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "dex": null,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": 128,
+      "evasion": null,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Lavish Crown",
+    "canonical_name": "Runeforged Lavish Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "dex": null,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Archon Crown",
+    "canonical_name": "Runeforged Archon Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": null,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Hewn Mask",
+    "canonical_name": "Runeforged Hewn Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 5,
+      "str": null,
+      "dex": 7,
+      "int": 7
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 20,
+      "energy_shield": 13,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Face Mask",
+    "canonical_name": "Runeforged Face Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 10,
+      "str": null,
+      "dex": 10,
+      "int": 10
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 32,
+      "energy_shield": 16,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Hooded Mask",
+    "canonical_name": "Runeforged Hooded Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 15,
+      "int": 15
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 46,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Veiled Mask",
+    "canonical_name": "Runeforged Veiled Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 28,
+      "str": null,
+      "dex": 23,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 75,
+      "energy_shield": 27,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Tribal Mask",
+    "canonical_name": "Runeforged Tribal Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 27,
+      "int": 27
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 87,
+      "energy_shield": 30,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Solid Mask",
+    "canonical_name": "Runeforged Solid Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 36,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 115,
+      "energy_shield": 37,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Shaded Mask",
+    "canonical_name": "Runeforged Shaded Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 41,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Death Mask",
+    "canonical_name": "Runeforged Death Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 50,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Elegant Greathelm",
+    "canonical_name": "Runeforged Elegant Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 54,
+      "str": 77,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 252,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Noble Greathelm",
+    "canonical_name": "Runeforged Noble Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 59,
+      "str": 83,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 238,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Wrapped Cap",
+    "canonical_name": "Runeforged Wrapped Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 77,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 219,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Deerstalker Hood",
+    "canonical_name": "Runeforged Deerstalker Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 83,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 227,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Sandsworn Tiara",
+    "canonical_name": "Runeforged Sandsworn Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": null,
+      "int": 77
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 75,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Jungle Tiara",
+    "canonical_name": "Runeforged Jungle Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": null,
+      "int": 83
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 67,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Cabalist Helm",
+    "canonical_name": "Runeforged Cabalist Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "dex": 42,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 121,
+      "evasion": 109,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Gladiatorial Helm",
+    "canonical_name": "Runeforged Gladiatorial Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "dex": 46,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 150,
+      "evasion": 137,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Hallowed Crown",
+    "canonical_name": "Runeforged Hallowed Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "dex": null,
+      "int": 42
+    },
+    "base_defences": {
+      "armour": 127,
+      "evasion": null,
+      "energy_shield": 36,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Inquisitor Crown",
+    "canonical_name": "Runeforged Inquisitor Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "dex": null,
+      "int": 46
+    },
+    "base_defences": {
+      "armour": 157,
+      "evasion": null,
+      "energy_shield": 44,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Pariah Mask",
+    "canonical_name": "Runeforged Pariah Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 42,
+      "int": 42
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 126,
+      "energy_shield": 39,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Avian Mask",
+    "canonical_name": "Runeforged Avian Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 46,
+      "int": 46
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 125,
+      "energy_shield": 39,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Grand Visage",
+    "canonical_name": "Runeforged Grand Visage",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 36,
+      "dex": 36,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": 113,
+      "evasion": 103,
+      "energy_shield": 31,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Warmonger Greathelm",
+    "canonical_name": "Runeforged Warmonger Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 91,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 305,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Masked Greathelm",
+    "canonical_name": "Runeforged Masked Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 70,
+      "str": 99,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 279,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Paragon Greathelm",
+    "canonical_name": "Runeforged Paragon Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 75,
+      "str": 107,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 351,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Imperial Greathelm",
+    "canonical_name": "Runeforged Imperial Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 80,
+      "str": 115,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 169,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Woven Cap",
+    "canonical_name": "Runeforged Woven Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 91,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 290,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Desert Cap",
+    "canonical_name": "Runeforged Desert Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 99,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 243,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Trapper Hood",
+    "canonical_name": "Runeforged Trapper Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 107,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 320,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Freebooter Cap",
+    "canonical_name": "Runeforged Freebooter Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 115,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 154,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Skycrown Tiara",
+    "canonical_name": "Runeforged Skycrown Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 91
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 85,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Sorcerous Tiara",
+    "canonical_name": "Runeforged Sorcerous Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": null,
+      "int": 99
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 70,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Kamasan Tiara",
+    "canonical_name": "Runeforged Kamasan Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": null,
+      "int": 107
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 97,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Ancestral Tiara",
+    "canonical_name": "Runeforged Ancestral Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": null,
+      "int": 115
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 47,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Warded Helm",
+    "canonical_name": "Runeforged Warded Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 172,
+      "evasion": 156,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Cryptic Helm",
+    "canonical_name": "Runeforged Cryptic Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 154,
+      "evasion": 140,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Champion Helm",
+    "canonical_name": "Runeforged Champion Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "dex": 59,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 186,
+      "evasion": 169,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Druidic Crown",
+    "canonical_name": "Runeforged Druidic Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": null,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": 168,
+      "evasion": null,
+      "energy_shield": 47,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Saintly Crown",
+    "canonical_name": "Runeforged Saintly Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": 139,
+      "evasion": null,
+      "energy_shield": 39,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Divine Crown",
+    "canonical_name": "Runeforged Divine Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "dex": null,
+      "int": 59
+    },
+    "base_defences": {
+      "armour": 186,
+      "evasion": null,
+      "energy_shield": 52,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Cryptic Crown",
+    "canonical_name": "Runeforged Cryptic Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "dex": null,
+      "int": 63
+    },
+    "base_defences": {
+      "armour": 86,
+      "evasion": null,
+      "energy_shield": 24,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Brigand Mask",
+    "canonical_name": "Runeforged Brigand Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 50,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 160,
+      "energy_shield": 49,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Faridun Mask",
+    "canonical_name": "Runeforged Faridun Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 54,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 133,
+      "energy_shield": 41,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Soaring Mask",
+    "canonical_name": "Runeforged Soaring Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 59,
+      "int": 59
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 169,
+      "energy_shield": 52,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runeforged Grinning Mask",
+    "canonical_name": "Runeforged Grinning Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 63,
+      "int": 63
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 78,
+      "energy_shield": 24,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Rusted Greathelm",
+    "canonical_name": "Runemastered Rusted Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 54,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 360,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Soldier Greathelm",
+    "canonical_name": "Runemastered Soldier Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 54,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 140,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Wrapped Greathelm",
+    "canonical_name": "Runemastered Wrapped Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 54,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 170,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Spired Greathelm",
+    "canonical_name": "Runemastered Spired Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 40,
+      "str": 58,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 115,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Elite Greathelm",
+    "canonical_name": "Runemastered Elite Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 55,
+      "str": 78,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 209,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Warrior Greathelm",
+    "canonical_name": "Runemastered Warrior Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 55,
+      "str": 78,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 111,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Fierce Greathelm",
+    "canonical_name": "Runemastered Fierce Greathelm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 55,
+      "str": 78,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 334,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Shabby Hood",
+    "canonical_name": "Runemastered Shabby Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Felt Cap",
+    "canonical_name": "Runemastered Felt Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 134,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Hunter Hood",
+    "canonical_name": "Runemastered Hunter Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": 58,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 73,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Viper Cap",
+    "canonical_name": "Runemastered Viper Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 78,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 139,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Corsair Cap",
+    "canonical_name": "Runemastered Corsair Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 78,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 202,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Leatherbound Hood",
+    "canonical_name": "Runemastered Leatherbound Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 91,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 266,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Velvet Cap",
+    "canonical_name": "Runemastered Velvet Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 91,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 222,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Covert Hood",
+    "canonical_name": "Runemastered Covert Hood",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 56,
+      "str": null,
+      "dex": 79,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 129,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Armoured Cap",
+    "canonical_name": "Runemastered Armoured Cap",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 91,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 178,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Twig Circlet",
+    "canonical_name": "Runemastered Twig Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 48,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Wicker Tiara",
+    "canonical_name": "Runemastered Wicker Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 45,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Beaded Circlet",
+    "canonical_name": "Runemastered Beaded Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 24,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Chain Tiara",
+    "canonical_name": "Runemastered Chain Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": 58
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 62,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Feathered Tiara",
+    "canonical_name": "Runemastered Feathered Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": null,
+      "int": 78
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 32,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Gold Circlet",
+    "canonical_name": "Runemastered Gold Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": null,
+      "int": 78
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 16,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Vermeil Circlet",
+    "canonical_name": "Runemastered Vermeil Circlet",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": null,
+      "int": 78
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 67,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Jade Tiara",
+    "canonical_name": "Runemastered Jade Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 91
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 45,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Twilight Tiara",
+    "canonical_name": "Runemastered Twilight Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 91
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 72,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Magus Tiara",
+    "canonical_name": "Runemastered Magus Tiara",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 91
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 68,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Brimmed Helm",
+    "canonical_name": "Runemastered Brimmed Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": 31,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 44,
+      "evasion": 39,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Guarded Helm",
+    "canonical_name": "Runemastered Guarded Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": 31,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 275,
+      "evasion": 247,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Visored Helm",
+    "canonical_name": "Runemastered Visored Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": 31,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 77,
+      "evasion": 69,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Cowled Helm",
+    "canonical_name": "Runemastered Cowled Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 40,
+      "str": 32,
+      "dex": 32,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 104,
+      "evasion": 93,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Shielded Helm",
+    "canonical_name": "Runemastered Shielded Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 55,
+      "str": 43,
+      "dex": 43,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 107,
+      "evasion": 97,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Decorated Helm",
+    "canonical_name": "Runemastered Decorated Helm",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 161,
+      "evasion": 146,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Ancient Visor",
+    "canonical_name": "Runemastered Ancient Visor",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 59,
+      "dex": 59,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 168,
+      "evasion": 153,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Iron Crown",
+    "canonical_name": "Runemastered Iron Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": null,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": 72,
+      "evasion": null,
+      "energy_shield": 21,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Horned Crown",
+    "canonical_name": "Runemastered Horned Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": null,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": 83,
+      "evasion": null,
+      "energy_shield": 25,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Cultist Crown",
+    "canonical_name": "Runemastered Cultist Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": null,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": 165,
+      "evasion": null,
+      "energy_shield": 50,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Martyr Crown",
+    "canonical_name": "Runemastered Martyr Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 40,
+      "str": 32,
+      "dex": null,
+      "int": 32
+    },
+    "base_defences": {
+      "armour": 66,
+      "evasion": null,
+      "energy_shield": 20,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Heavy Crown",
+    "canonical_name": "Runemastered Heavy Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": 43,
+      "dex": null,
+      "int": 43
+    },
+    "base_defences": {
+      "armour": 77,
+      "evasion": null,
+      "energy_shield": 22,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Spiritbone Crown",
+    "canonical_name": "Runemastered Spiritbone Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": null,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": 116,
+      "evasion": null,
+      "energy_shield": 32,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Grand Visage",
+    "canonical_name": "Runemastered Grand Visage",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 36,
+      "dex": 36,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": 77,
+      "evasion": 71,
+      "energy_shield": 22,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Tenebrous Crown",
+    "canonical_name": "Runemastered Tenebrous Crown",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 59,
+      "dex": null,
+      "int": 59
+    },
+    "base_defences": {
+      "armour": 143,
+      "evasion": null,
+      "energy_shield": 40,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Hewn Mask",
+    "canonical_name": "Runemastered Hewn Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 31,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 30,
+      "energy_shield": 10,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Face Mask",
+    "canonical_name": "Runemastered Face Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 31,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 118,
+      "energy_shield": 40,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Hooded Mask",
+    "canonical_name": "Runemastered Hooded Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 31,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 69,
+      "energy_shield": 23,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Veiled Mask",
+    "canonical_name": "Runemastered Veiled Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": 32,
+      "int": 32
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 78,
+      "energy_shield": 26,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Tribal Mask",
+    "canonical_name": "Runemastered Tribal Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 41,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 105,
+      "energy_shield": 33,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Solid Mask",
+    "canonical_name": "Runemastered Solid Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 43,
+      "int": 43
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 125,
+      "energy_shield": 39,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  },
+  {
+    "name": "Runemastered Death Mask",
+    "canonical_name": "Runemastered Death Mask",
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 50,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 130,
+      "energy_shield": 40,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets"
+    }
+  }
+]

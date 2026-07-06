@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-07-06T14:38:34.675983+00:00",
+  "importer_version": "0.1.0",
+  "sources": {
+    "primary": "poe2db",
+    "base_url": "https://poe2db.tw/us"
+  },
+  "counts": {
+    "bases": 1679,
+    "modifiers": 570,
+    "source_pages": 77
+  },
+  "warnings": [
+    "No modifiers parsed from https://poe2db.tw/us/Claws",
+    "No modifiers parsed from https://poe2db.tw/us/Daggers",
+    "No modifiers parsed from https://poe2db.tw/us/One_Hand_Swords",
+    "No modifiers parsed from https://poe2db.tw/us/One_Hand_Axes",
+    "No modifiers parsed from https://poe2db.tw/us/Flails",
+    "No modifiers parsed from https://poe2db.tw/us/Two_Hand_Swords",
+    "No modifiers parsed from https://poe2db.tw/us/Two_Hand_Axes"
+  ]
+}

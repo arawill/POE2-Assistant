@@ -1,0 +1,622 @@
+{
+  "generated_at": "2026-07-06T14:38:34.675983+00:00",
+  "importer_version": "0.1.0",
+  "sources": [
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets",
+      "cache_path": "data\\cache\\poe2db\\Helmets.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/helmets.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours",
+      "cache_path": "data\\cache\\poe2db\\Body_Armours.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/body_armours.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves",
+      "cache_path": "data\\cache\\poe2db\\Gloves.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/gloves.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots",
+      "cache_path": "data\\cache\\poe2db\\Boots.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/boots.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings",
+      "cache_path": "data\\cache\\poe2db\\Rings.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/rings.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets",
+      "cache_path": "data\\cache\\poe2db\\Amulets.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/amulets.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts",
+      "cache_path": "data\\cache\\poe2db\\Belts.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/belts.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws",
+      "cache_path": "data\\cache\\poe2db\\Claws.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers",
+      "cache_path": "data\\cache\\poe2db\\Daggers.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands",
+      "cache_path": "data\\cache\\poe2db\\Wands.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords",
+      "cache_path": "data\\cache\\poe2db\\One_Hand_Swords.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes",
+      "cache_path": "data\\cache\\poe2db\\One_Hand_Axes.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces",
+      "cache_path": "data\\cache\\poe2db\\One_Hand_Maces.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres",
+      "cache_path": "data\\cache\\poe2db\\Sceptres.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears",
+      "cache_path": "data\\cache\\poe2db\\Spears.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails",
+      "cache_path": "data\\cache\\poe2db\\Flails.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows",
+      "cache_path": "data\\cache\\poe2db\\Bows.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves",
+      "cache_path": "data\\cache\\poe2db\\Staves.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords",
+      "cache_path": "data\\cache\\poe2db\\Two_Hand_Swords.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes",
+      "cache_path": "data\\cache\\poe2db\\Two_Hand_Axes.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces",
+      "cache_path": "data\\cache\\poe2db\\Two_Hand_Maces.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves",
+      "cache_path": "data\\cache\\poe2db\\Quarterstaves.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows",
+      "cache_path": "data\\cache\\poe2db\\Crossbows.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/weapons.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields",
+      "cache_path": "data\\cache\\poe2db\\Shields.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/offhands.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers",
+      "cache_path": "data\\cache\\poe2db\\Bucklers.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/offhands.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci",
+      "cache_path": "data\\cache\\poe2db\\Foci.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/offhands.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers",
+      "cache_path": "data\\cache\\poe2db\\Quivers.html",
+      "status": "cached",
+      "type": "base",
+      "output": "bases/offhands.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets_str",
+      "cache_path": "data\\cache\\poe2db\\Helmets_str.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/helmets_str.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets_dex",
+      "cache_path": "data\\cache\\poe2db\\Helmets_dex.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/helmets_dex.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets_int",
+      "cache_path": "data\\cache\\poe2db\\Helmets_int.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/helmets_int.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets_str_dex",
+      "cache_path": "data\\cache\\poe2db\\Helmets_str_dex.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/helmets_str_dex.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets_str_int",
+      "cache_path": "data\\cache\\poe2db\\Helmets_str_int.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/helmets_str_int.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Helmets_dex_int",
+      "cache_path": "data\\cache\\poe2db\\Helmets_dex_int.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/helmets_dex_int.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours_str",
+      "cache_path": "data\\cache\\poe2db\\Body_Armours_str.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/body_armours_str.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours_dex",
+      "cache_path": "data\\cache\\poe2db\\Body_Armours_dex.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/body_armours_dex.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours_int",
+      "cache_path": "data\\cache\\poe2db\\Body_Armours_int.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/body_armours_int.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours_str_dex",
+      "cache_path": "data\\cache\\poe2db\\Body_Armours_str_dex.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/body_armours_str_dex.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours_str_int",
+      "cache_path": "data\\cache\\poe2db\\Body_Armours_str_int.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/body_armours_str_int.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int",
+      "cache_path": "data\\cache\\poe2db\\Body_Armours_dex_int.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/body_armours_dex_int.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours_str_dex_int",
+      "cache_path": "data\\cache\\poe2db\\Body_Armours_str_dex_int.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/body_armours_str_dex_int.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves_str",
+      "cache_path": "data\\cache\\poe2db\\Gloves_str.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/gloves_str.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves_dex",
+      "cache_path": "data\\cache\\poe2db\\Gloves_dex.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/gloves_dex.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves_int",
+      "cache_path": "data\\cache\\poe2db\\Gloves_int.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/gloves_int.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves_str_dex",
+      "cache_path": "data\\cache\\poe2db\\Gloves_str_dex.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/gloves_str_dex.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves_str_int",
+      "cache_path": "data\\cache\\poe2db\\Gloves_str_int.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/gloves_str_int.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Gloves_dex_int",
+      "cache_path": "data\\cache\\poe2db\\Gloves_dex_int.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/gloves_dex_int.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_str",
+      "cache_path": "data\\cache\\poe2db\\Boots_str.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/boots_str.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_dex",
+      "cache_path": "data\\cache\\poe2db\\Boots_dex.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/boots_dex.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_int",
+      "cache_path": "data\\cache\\poe2db\\Boots_int.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/boots_int.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_str_dex",
+      "cache_path": "data\\cache\\poe2db\\Boots_str_dex.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/boots_str_dex.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_str_int",
+      "cache_path": "data\\cache\\poe2db\\Boots_str_int.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/boots_str_int.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_dex_int",
+      "cache_path": "data\\cache\\poe2db\\Boots_dex_int.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/boots_dex_int.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings",
+      "cache_path": "data\\cache\\poe2db\\Rings.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/rings.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Amulets",
+      "cache_path": "data\\cache\\poe2db\\Amulets.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/amulets.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts",
+      "cache_path": "data\\cache\\poe2db\\Belts.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/belts.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields_str",
+      "cache_path": "data\\cache\\poe2db\\Shields_str.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/shields_str.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields_str_dex",
+      "cache_path": "data\\cache\\poe2db\\Shields_str_dex.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/shields_str_dex.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields_str_int",
+      "cache_path": "data\\cache\\poe2db\\Shields_str_int.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/shields_str_int.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers",
+      "cache_path": "data\\cache\\poe2db\\Bucklers.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/bucklers.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci",
+      "cache_path": "data\\cache\\poe2db\\Foci.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/foci.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers",
+      "cache_path": "data\\cache\\poe2db\\Quivers.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/quivers.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Claws",
+      "cache_path": "data\\cache\\poe2db\\Claws.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/claws.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Daggers",
+      "cache_path": "data\\cache\\poe2db\\Daggers.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/daggers.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Wands",
+      "cache_path": "data\\cache\\poe2db\\Wands.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/wands.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Swords",
+      "cache_path": "data\\cache\\poe2db\\One_Hand_Swords.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/one_hand_swords.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Axes",
+      "cache_path": "data\\cache\\poe2db\\One_Hand_Axes.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/one_hand_axes.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/One_Hand_Maces",
+      "cache_path": "data\\cache\\poe2db\\One_Hand_Maces.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/one_hand_maces.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Sceptres",
+      "cache_path": "data\\cache\\poe2db\\Sceptres.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/sceptres.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears",
+      "cache_path": "data\\cache\\poe2db\\Spears.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/spears.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Flails",
+      "cache_path": "data\\cache\\poe2db\\Flails.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/flails.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows",
+      "cache_path": "data\\cache\\poe2db\\Bows.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/bows.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves",
+      "cache_path": "data\\cache\\poe2db\\Staves.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/staves.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Swords",
+      "cache_path": "data\\cache\\poe2db\\Two_Hand_Swords.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/two_hand_swords.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Axes",
+      "cache_path": "data\\cache\\poe2db\\Two_Hand_Axes.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/two_hand_axes.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces",
+      "cache_path": "data\\cache\\poe2db\\Two_Hand_Maces.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/two_hand_maces.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quarterstaves",
+      "cache_path": "data\\cache\\poe2db\\Quarterstaves.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/quarterstaves.json"
+    },
+    {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows",
+      "cache_path": "data\\cache\\poe2db\\Crossbows.html",
+      "status": "cached",
+      "type": "modifier",
+      "output": "mods/crossbows.json"
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+[
+  {
+    "source_id": null,
+    "name": "Cold Surges Or Fire Surges",
+    "text": "# Cold Surges or # Fire Surges",
+    "normalized_pattern": "# Cold Surges or # Fire Surges",
+    "item_classes": [
+      "crossbow"
+    ],
+    "tags": [
+      "cold",
+      "fire"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          2,
+          2
+        ],
+        "max_values": [
+          6,
+          6
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Times You Use A Grenade Skill",
+    "text": "# times you use a Grenade Skill",
+    "normalized_pattern": "# times you use a Grenade Skill",
+    "item_classes": [
+      "crossbow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          2
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To",
+    "text": "# to #",
+    "normalized_pattern": "# to #",
+    "item_classes": [
+      "crossbow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          8,
+          13
+        ],
+        "max_values": [
+          10,
+          15
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          14,
+          25
+        ],
+        "max_values": [
+          21,
+          37
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Chance To Load A Bolt Into All Crossbow Skills On Kill",
+    "text": "#% chance to load a bolt into all Crossbow skills on Kill",
+    "normalized_pattern": "#% chance to load a bolt into all Crossbow skills on Kill",
+    "item_classes": [
+      "crossbow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Attack",
+    "text": "#% increased Attack",
+    "normalized_pattern": "#% increased Attack",
+    "item_classes": [
+      "crossbow"
+    ],
+    "tags": [
+      "attack"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Bolt",
+    "text": "#% increased Bolt",
+    "normalized_pattern": "#% increased Bolt",
+    "item_classes": [
+      "crossbow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Freeze Buildup",
+    "text": "#% increased Freeze Buildup",
+    "normalized_pattern": "#% increased Freeze Buildup",
+    "item_classes": [
+      "crossbow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Physical",
+    "text": "#% increased Physical",
+    "normalized_pattern": "#% increased Physical",
+    "item_classes": [
+      "crossbow"
+    ],
+    "tags": [
+      "physical"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          40
+        ],
+        "max_values": [
+          60
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          250
+        ],
+        "max_values": [
+          300
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          300
+        ],
+        "max_values": [
+          400
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Reload",
+    "text": "#% increased Reload",
+    "normalized_pattern": "#% increased Reload",
+    "item_classes": [
+      "crossbow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Of Physical Damage As",
+    "text": "#% of Physical Damage as",
+    "normalized_pattern": "#% of Physical Damage as",
+    "item_classes": [
+      "crossbow"
+    ],
+    "tags": [
+      "damage",
+      "physical"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Cooldown Recovery Rate",
+    "text": "#% reduced Cooldown Recovery Rate",
+    "normalized_pattern": "#% reduced Cooldown Recovery Rate",
+    "item_classes": [
+      "crossbow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Reload",
+    "text": "#% reduced Reload",
+    "normalized_pattern": "#% reduced Reload",
+    "item_classes": [
+      "crossbow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          40
+        ],
+        "max_values": [
+          60
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Critical Hit Chance",
+    "text": "+#% to Critical Hit Chance",
+    "normalized_pattern": "+#% to Critical Hit Chance",
+    "item_classes": [
+      "crossbow"
+    ],
+    "tags": [
+      "critical"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          5
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Crossbows"
+    }
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "Ancestral Tiara": {
+    "item_class": "helmet",
+    "trade_category": "armour.helmet",
+    "defence_type": "energy_shield"
+  },
+  "Expert Hexer's Robe": {
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield"
+  },
+  "Expert Feathered Sandals": {
+    "item_class": "boots",
+    "trade_category": "armour.boots",
+    "defence_type": "evasion"
+  },
+  "Ring": {
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null
+  },
+  "Amulet": {
+    "item_class": "amulet",
+    "trade_category": "accessory.amulet",
+    "defence_type": null
+  },
+  "Belt": {
+    "item_class": "belt",
+    "trade_category": "accessory.belt",
+    "defence_type": null
+  }
+}

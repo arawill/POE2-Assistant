@@ -1,0 +1,290 @@
+[
+  {
+    "source_id": null,
+    "name": "Increased Freeze Threshold",
+    "text": "#% increased Freeze Threshold",
+    "normalized_pattern": "#% increased Freeze Threshold",
+    "item_classes": [
+      "boots"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_str_int"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Movement",
+    "text": "#% increased Movement",
+    "normalized_pattern": "#% increased Movement",
+    "item_classes": [
+      "boots"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          3
+        ],
+        "max_values": [
+          5
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_str_int"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Stun Threshold",
+    "text": "#% increased Stun Threshold",
+    "normalized_pattern": "#% increased Stun Threshold",
+    "item_classes": [
+      "boots"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_str_int"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Attribute Requirements",
+    "text": "#% reduced Attribute Requirements",
+    "normalized_pattern": "#% reduced Attribute Requirements",
+    "item_classes": [
+      "boots"
+    ],
+    "tags": [
+      "attribute"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_str_int"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Slowing Potency Of Debuffs On You",
+    "text": "#% reduced Slowing Potency of Debuffs on You",
+    "normalized_pattern": "#% reduced Slowing Potency of Debuffs on You",
+    "item_classes": [
+      "boots"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_str_int"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Cold Resistance",
+    "text": "+#% to Cold Resistance",
+    "normalized_pattern": "+#% to Cold Resistance",
+    "item_classes": [
+      "boots"
+    ],
+    "tags": [
+      "cold",
+      "cold_resistance",
+      "resistance"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_str_int"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Fire Resistance",
+    "text": "+#% to Fire Resistance",
+    "normalized_pattern": "+#% to Fire Resistance",
+    "item_classes": [
+      "boots"
+    ],
+    "tags": [
+      "fire",
+      "fire_resistance",
+      "resistance"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_str_int"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Lightning Resistance",
+    "text": "+#% to Lightning Resistance",
+    "normalized_pattern": "+#% to Lightning Resistance",
+    "item_classes": [
+      "boots"
+    ],
+    "tags": [
+      "lightning",
+      "lightning_resistance",
+      "resistance"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_str_int"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Maximum Lightning Resistance",
+    "text": "+#% to Maximum Lightning Resistance",
+    "normalized_pattern": "+#% to Maximum Lightning Resistance",
+    "item_classes": [
+      "boots"
+    ],
+    "tags": [
+      "lightning",
+      "lightning_resistance",
+      "resistance"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Boots_str_int"
+    }
+  }
+]

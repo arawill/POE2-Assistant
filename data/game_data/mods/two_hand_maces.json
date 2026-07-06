@@ -1,0 +1,883 @@
+[
+  {
+    "source_id": null,
+    "name": "Life Per Enemy Killed",
+    "text": "# Life per enemy killed",
+    "normalized_pattern": "# Life per enemy killed",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To",
+    "text": "# to #",
+    "normalized_pattern": "# to #",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          16,
+          23
+        ],
+        "max_values": [
+          20,
+          27
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          12,
+          22
+        ],
+        "max_values": [
+          15,
+          25
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          25,
+          40
+        ],
+        "max_values": [
+          35,
+          50
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          58,
+          102
+        ],
+        "max_values": [
+          65,
+          110
+        ],
+        "weight": null
+      },
+      {
+        "tier": 5,
+        "item_level": null,
+        "min_values": [
+          150,
+          350
+        ],
+        "max_values": [
+          200,
+          400
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Accuracy Rating",
+    "text": "# to Accuracy Rating",
+    "normalized_pattern": "# to Accuracy Rating",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          -300
+        ],
+        "max_values": [
+          -200
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Chance To Cause Bleeding On Hit",
+    "text": "#% chance to cause Bleeding on Hit",
+    "normalized_pattern": "#% chance to cause Bleeding on Hit",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Attack",
+    "text": "#% increased Attack",
+    "normalized_pattern": "#% increased Attack",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [
+      "attack"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Light Radius",
+    "text": "#% increased Light Radius",
+    "normalized_pattern": "#% increased Light Radius",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Physical",
+    "text": "#% increased Physical",
+    "normalized_pattern": "#% increased Physical",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [
+      "physical"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          80
+        ],
+        "max_values": [
+          120
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          80
+        ],
+        "max_values": [
+          120
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          100
+        ],
+        "max_values": [
+          150
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          120
+        ],
+        "max_values": [
+          150
+        ],
+        "weight": null
+      },
+      {
+        "tier": 5,
+        "item_level": null,
+        "min_values": [
+          600
+        ],
+        "max_values": [
+          700
+        ],
+        "weight": null
+      },
+      {
+        "tier": 6,
+        "item_level": null,
+        "min_values": [
+          300
+        ],
+        "max_values": [
+          350
+        ],
+        "weight": null
+      },
+      {
+        "tier": 7,
+        "item_level": null,
+        "min_values": [
+          80
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Stun Buildup",
+    "text": "#% increased Stun Buildup",
+    "normalized_pattern": "#% increased Stun Buildup",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          150
+        ],
+        "max_values": [
+          200
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          40
+        ],
+        "max_values": [
+          60
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Of Damage Is Taken From Mana Before",
+    "text": "#% of Damage is taken from Mana before",
+    "normalized_pattern": "#% of Damage is taken from Mana before",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [
+      "damage",
+      "mana"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Of Maximum Mana",
+    "text": "#% to #% of maximum Mana",
+    "normalized_pattern": "#% to #% of maximum Mana",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          6,
+          10
+        ],
+        "max_values": [
+          8,
+          12
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Dexterity Requirement",
+    "text": "+# Dexterity Requirement",
+    "normalized_pattern": "+# Dexterity Requirement",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Intelligence Requirement",
+    "text": "+# Intelligence Requirement",
+    "normalized_pattern": "+# Intelligence Requirement",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          100
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Strength Requirement",
+    "text": "+# Strength Requirement",
+    "normalized_pattern": "+# Strength Requirement",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          150
+        ],
+        "max_values": [
+          150
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Intelligence",
+    "text": "+# to Intelligence",
+    "normalized_pattern": "+# to Intelligence",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Level Of All Melee Skills",
+    "text": "+# to Level of all Melee Skills",
+    "normalized_pattern": "+# to Level of all Melee Skills",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          2
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Level Of All Minion Skills",
+    "text": "+# to Level of all Minion Skills",
+    "normalized_pattern": "+# to Level of all Minion Skills",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [
+      "minion"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          1
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Spirit",
+    "text": "+# to Spirit",
+    "normalized_pattern": "+# to Spirit",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Strength",
+    "text": "+# to Strength",
+    "normalized_pattern": "+# to Strength",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To All Attributes",
+    "text": "+# to all Attributes",
+    "normalized_pattern": "+# to all Attributes",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [
+      "attribute"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Maximum Mana",
+    "text": "+# to maximum Mana",
+    "normalized_pattern": "+# to maximum Mana",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          80
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          300
+        ],
+        "max_values": [
+          400
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Critical Hit Chance",
+    "text": "+#% to Critical Hit Chance",
+    "normalized_pattern": "+#% to Critical Hit Chance",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [
+      "critical"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          4
+        ],
+        "max_values": [
+          6
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To All Elemental Resistances",
+    "text": "+#% to all Elemental Resistances",
+    "normalized_pattern": "+#% to all Elemental Resistances",
+    "item_classes": [
+      "two_hand_mace"
+    ],
+    "tags": [
+      "elemental",
+      "resistance"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Two_Hand_Maces"
+    }
+  }
+]

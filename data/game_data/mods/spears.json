@@ -1,0 +1,784 @@
+[
+  {
+    "source_id": null,
+    "name": "To",
+    "text": "# to #",
+    "normalized_pattern": "# to #",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          2,
+          6
+        ],
+        "max_values": [
+          3,
+          8
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          13,
+          22
+        ],
+        "max_values": [
+          17,
+          28
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          10,
+          21
+        ],
+        "max_values": [
+          15,
+          26
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          14,
+          30
+        ],
+        "max_values": [
+          18,
+          36
+        ],
+        "weight": null
+      },
+      {
+        "tier": 5,
+        "item_level": null,
+        "min_values": [
+          14,
+          27
+        ],
+        "max_values": [
+          26,
+          32
+        ],
+        "weight": null
+      },
+      {
+        "tier": 6,
+        "item_level": null,
+        "min_values": [
+          33,
+          47
+        ],
+        "max_values": [
+          41,
+          53
+        ],
+        "weight": null
+      },
+      {
+        "tier": 7,
+        "item_level": null,
+        "min_values": [
+          83,
+          123
+        ],
+        "max_values": [
+          97,
+          153
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Chaos Damage",
+    "text": "# to # Chaos damage",
+    "normalized_pattern": "# to # Chaos damage",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [
+      "chaos",
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          167,
+          267
+        ],
+        "max_values": [
+          201,
+          333
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Chance To Aggravate Bleeding On Hit",
+    "text": "#% chance to Aggravate Bleeding on Hit",
+    "normalized_pattern": "#% chance to Aggravate Bleeding on Hit",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          25
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Chance To Maim On Hit",
+    "text": "#% chance to Maim on Hit",
+    "normalized_pattern": "#% chance to Maim on Hit",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Chance To Cause Bleeding On Hit",
+    "text": "#% chance to cause Bleeding on Hit",
+    "normalized_pattern": "#% chance to cause Bleeding on Hit",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Faster",
+    "text": "#% faster",
+    "normalized_pattern": "#% faster",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Attack",
+    "text": "#% increased Attack",
+    "normalized_pattern": "#% increased Attack",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [
+      "attack"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          16
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Melee Damage If You Ve Dealt A Projectile Attack Hit In The Past Eight Seconds",
+    "text": "#% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds",
+    "normalized_pattern": "#% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [
+      "attack",
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          60
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Physical",
+    "text": "#% increased Physical",
+    "normalized_pattern": "#% increased Physical",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [
+      "physical"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          150
+        ],
+        "max_values": [
+          200
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          100
+        ],
+        "max_values": [
+          120
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          150
+        ],
+        "max_values": [
+          250
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Presence Area Of Effect",
+    "text": "#% increased Presence Area of Effect",
+    "normalized_pattern": "#% increased Presence Area of Effect",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          60
+        ],
+        "max_values": [
+          80
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Projectile Damage If You Ve Dealt A Melee Hit In The Past Eight Seconds",
+    "text": "#% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds",
+    "normalized_pattern": "#% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          60
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Projectile Speed With This Weapon",
+    "text": "#% increased Projectile Speed with this Weapon",
+    "normalized_pattern": "#% increased Projectile Speed with this Weapon",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [
+      "speed"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          25
+        ],
+        "max_values": [
+          35
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Chance To Shock",
+    "text": "#% increased chance to Shock",
+    "normalized_pattern": "#% increased chance to Shock",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Of Physical Damage As",
+    "text": "#% of Physical Damage as",
+    "normalized_pattern": "#% of Physical Damage as",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [
+      "damage",
+      "physical"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Attack",
+    "text": "#% reduced Attack",
+    "normalized_pattern": "#% reduced Attack",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [
+      "attack"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Accuracy Rating",
+    "text": "+# to Accuracy Rating",
+    "normalized_pattern": "+# to Accuracy Rating",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          100
+        ],
+        "max_values": [
+          150
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Evasion Rating",
+    "text": "+# to Evasion Rating",
+    "normalized_pattern": "+# to Evasion Rating",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [
+      "evasion"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          100
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Intelligence",
+    "text": "+# to Intelligence",
+    "normalized_pattern": "+# to Intelligence",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Strength",
+    "text": "+# to Strength",
+    "normalized_pattern": "+# to Strength",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Critical Hit Chance",
+    "text": "+#% to Critical Hit Chance",
+    "normalized_pattern": "+#% to Critical Hit Chance",
+    "item_classes": [
+      "spear"
+    ],
+    "tags": [
+      "critical"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          8
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          8
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Spears"
+    }
+  }
+]

@@ -1,0 +1,8006 @@
+[
+  {
+    "name": "Golden Mantle",
+    "canonical_name": "Golden Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 20,
+      "str": 7,
+      "dex": 7,
+      "int": 7
+    },
+    "base_defences": {
+      "armour": 216,
+      "evasion": 187,
+      "energy_shield": 74,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Rusted Cuirass",
+    "canonical_name": "Rusted Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 45,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Fur Plate",
+    "canonical_name": "Fur Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 4,
+      "str": 10,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 66,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Iron Cuirass",
+    "canonical_name": "Iron Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 11,
+      "str": 21,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 115,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Raider Plate",
+    "canonical_name": "Raider Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 16,
+      "str": 28,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 150,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Maraketh Cuirass",
+    "canonical_name": "Maraketh Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 20,
+      "str": 34,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 178,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Steel Plate",
+    "canonical_name": "Steel Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 27,
+      "str": 45,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 228,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Full Plate",
+    "canonical_name": "Full Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 33,
+      "str": 54,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 270,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Vaal Cuirass",
+    "canonical_name": "Vaal Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 37,
+      "str": 60,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 298,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Juggernaut Plate",
+    "canonical_name": "Juggernaut Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 72,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 355,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Chieftain Cuirass",
+    "canonical_name": "Chieftain Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 50,
+      "str": 80,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 390,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Colosseum Plate",
+    "canonical_name": "Colosseum Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 52,
+      "str": 83,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 404,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Champion Cuirass",
+    "canonical_name": "Champion Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 58,
+      "str": 92,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 446,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Glorious Plate",
+    "canonical_name": "Glorious Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 121,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 496,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Conqueror Plate",
+    "canonical_name": "Conqueror Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 68,
+      "str": 121,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 496,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Abyssal Cuirass",
+    "canonical_name": "Abyssal Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 73,
+      "str": 121,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 496,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Leather Vest",
+    "canonical_name": "Leather Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 30,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Quilted Vest",
+    "canonical_name": "Quilted Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 4,
+      "str": null,
+      "dex": 10,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 49,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Pathfinder Coat",
+    "canonical_name": "Pathfinder Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": 21,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 96,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Shrouded Vest",
+    "canonical_name": "Shrouded Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 28,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 128,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Rhoahide Coat",
+    "canonical_name": "Rhoahide Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 22,
+      "str": null,
+      "dex": 37,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 168,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Studded Vest",
+    "canonical_name": "Studded Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 26,
+      "str": null,
+      "dex": 43,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 194,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Scout's Vest",
+    "canonical_name": "Scout's Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 240,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Serpentscale Coat",
+    "canonical_name": "Serpentscale Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 36,
+      "str": null,
+      "dex": 59,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 260,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Corsair Vest",
+    "canonical_name": "Corsair Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 72,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 320,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Smuggler Coat",
+    "canonical_name": "Smuggler Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 82,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 359,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Strider Vest",
+    "canonical_name": "Strider Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 83,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 366,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Hardleather Coat",
+    "canonical_name": "Hardleather Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 56,
+      "str": null,
+      "dex": 89,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 392,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Exquisite Vest",
+    "canonical_name": "Exquisite Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 451,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Mail Coat",
+    "canonical_name": "Mail Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 68,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 451,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Armoured Vest",
+    "canonical_name": "Armoured Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 73,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 451,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Tattered Robe",
+    "canonical_name": "Tattered Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 28,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Feathered Robe",
+    "canonical_name": "Feathered Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 5,
+      "str": null,
+      "dex": null,
+      "int": 11
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 35,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Hexer's Robe",
+    "canonical_name": "Hexer's Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": null,
+      "int": 21
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 45,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Bone Raiment",
+    "canonical_name": "Bone Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": null,
+      "int": 28
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 54,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Silk Robe",
+    "canonical_name": "Silk Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 22,
+      "str": null,
+      "dex": null,
+      "int": 37
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 64,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Keth Raiment",
+    "canonical_name": "Keth Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 28,
+      "str": null,
+      "dex": null,
+      "int": 47
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 74,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Votive Raiment",
+    "canonical_name": "Votive Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 83,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Altar Robe",
+    "canonical_name": "Altar Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": 65
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 95,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Elementalist Robe",
+    "canonical_name": "Elementalist Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 72
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 103,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Mystic Raiment",
+    "canonical_name": "Mystic Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 49,
+      "str": null,
+      "dex": null,
+      "int": 78
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 110,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Imperial Robe",
+    "canonical_name": "Imperial Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": 83
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 115,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Plated Raiment",
+    "canonical_name": "Plated Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 58,
+      "str": null,
+      "dex": null,
+      "int": 92
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 126,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Havoc Raiment",
+    "canonical_name": "Havoc Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 138,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Enlightened Robe",
+    "canonical_name": "Enlightened Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 68,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 138,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Arcane Raiment",
+    "canonical_name": "Arcane Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 73,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 138,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Chain Mail",
+    "canonical_name": "Chain Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 25,
+      "evasion": 16,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Rogue Armour",
+    "canonical_name": "Rogue Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 11,
+      "str": 13,
+      "dex": 13,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 63,
+      "evasion": 53,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Vagabond Armour",
+    "canonical_name": "Vagabond Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 16,
+      "str": 17,
+      "dex": 17,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 83,
+      "evasion": 71,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Cloaked Mail",
+    "canonical_name": "Cloaked Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 26,
+      "str": 25,
+      "dex": 25,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 121,
+      "evasion": 107,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Explorer Armour",
+    "canonical_name": "Explorer Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 33,
+      "str": 31,
+      "dex": 31,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 149,
+      "evasion": 132,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Scale Mail",
+    "canonical_name": "Scale Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 37,
+      "str": 34,
+      "dex": 34,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 164,
+      "evasion": 147,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Knight Armour",
+    "canonical_name": "Knight Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 45,
+      "str": 41,
+      "dex": 41,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 195,
+      "evasion": 176,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Ancestral Mail",
+    "canonical_name": "Ancestral Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 50,
+      "str": 44,
+      "dex": 44,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 214,
+      "evasion": 194,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Lamellar Mail",
+    "canonical_name": "Lamellar Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 52,
+      "str": 46,
+      "dex": 46,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 222,
+      "evasion": 201,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Gladiator Armour",
+    "canonical_name": "Gladiator Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 58,
+      "str": 51,
+      "dex": 51,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 245,
+      "evasion": 223,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Heroic Armour",
+    "canonical_name": "Heroic Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 273,
+      "evasion": 248,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Tournament Mail",
+    "canonical_name": "Tournament Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 68,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 273,
+      "evasion": 248,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Slayer Armour",
+    "canonical_name": "Slayer Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 73,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 273,
+      "evasion": 248,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Pilgrim Vestments",
+    "canonical_name": "Pilgrim Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 25,
+      "evasion": null,
+      "energy_shield": 16,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Pelt Mantle",
+    "canonical_name": "Pelt Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 10,
+      "str": 12,
+      "dex": null,
+      "int": 12
+    },
+    "base_defences": {
+      "armour": 59,
+      "evasion": null,
+      "energy_shield": 24,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Mail Vestments",
+    "canonical_name": "Mail Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": 17,
+      "dex": null,
+      "int": 17
+    },
+    "base_defences": {
+      "armour": 83,
+      "evasion": null,
+      "energy_shield": 30,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Shaman Mantle",
+    "canonical_name": "Shaman Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 28,
+      "str": 26,
+      "dex": null,
+      "int": 26
+    },
+    "base_defences": {
+      "armour": 129,
+      "evasion": null,
+      "energy_shield": 41,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Ironclad Vestments",
+    "canonical_name": "Ironclad Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": 31,
+      "dex": null,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": 149,
+      "evasion": null,
+      "energy_shield": 46,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Sacrificial Mantle",
+    "canonical_name": "Sacrificial Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 36,
+      "str": 33,
+      "dex": null,
+      "int": 33
+    },
+    "base_defences": {
+      "armour": 160,
+      "evasion": null,
+      "energy_shield": 48,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Cleric Vestments",
+    "canonical_name": "Cleric Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 41,
+      "dex": null,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": 195,
+      "evasion": null,
+      "energy_shield": 57,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Tideseer Mantle",
+    "canonical_name": "Tideseer Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": 45,
+      "dex": null,
+      "int": 45
+    },
+    "base_defences": {
+      "armour": 218,
+      "evasion": null,
+      "energy_shield": 63,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Gilded Vestments",
+    "canonical_name": "Gilded Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": 46,
+      "dex": null,
+      "int": 46
+    },
+    "base_defences": {
+      "armour": 222,
+      "evasion": null,
+      "energy_shield": 63,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Venerated Mantle",
+    "canonical_name": "Venerated Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": 48,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": 230,
+      "evasion": null,
+      "energy_shield": 65,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Revered Vestments",
+    "canonical_name": "Revered Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 273,
+      "evasion": null,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Corvus Mantle",
+    "canonical_name": "Corvus Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 68,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 273,
+      "evasion": null,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Zenith Vestments",
+    "canonical_name": "Zenith Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 73,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 273,
+      "evasion": null,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Ornate Ringmail",
+    "canonical_name": "Ornate Ringmail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 43,
+      "str": 45,
+      "dex": null,
+      "int": 45
+    },
+    "base_defences": {
+      "armour": 749,
+      "evasion": null,
+      "energy_shield": 220,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Ancient Mail",
+    "canonical_name": "Ancient Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 273,
+      "evasion": null,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Hermit Garb",
+    "canonical_name": "Hermit Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 16,
+      "energy_shield": 16,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Waxed Jacket",
+    "canonical_name": "Waxed Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": 13,
+      "int": 13
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 53,
+      "energy_shield": 25,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Marabout Garb",
+    "canonical_name": "Marabout Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 17,
+      "int": 17
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 71,
+      "energy_shield": 30,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Wayfarer Jacket",
+    "canonical_name": "Wayfarer Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 28,
+      "str": null,
+      "dex": 26,
+      "int": 26
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 114,
+      "energy_shield": 41,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Anchorite Garb",
+    "canonical_name": "Anchorite Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 31,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 132,
+      "energy_shield": 46,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Scalper's Jacket",
+    "canonical_name": "Scalper's Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 39,
+      "str": null,
+      "dex": 35,
+      "int": 35
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 154,
+      "energy_shield": 51,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Scoundrel Jacket",
+    "canonical_name": "Scoundrel Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 41,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 176,
+      "energy_shield": 57,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Ascetic Garb",
+    "canonical_name": "Ascetic Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 45,
+      "int": 45
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 197,
+      "energy_shield": 63,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Clandestine Jacket",
+    "canonical_name": "Clandestine Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 46,
+      "int": 46
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 201,
+      "energy_shield": 63,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Monastic Garb",
+    "canonical_name": "Monastic Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 56,
+      "str": null,
+      "dex": 50,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 216,
+      "energy_shield": 67,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Torment Jacket",
+    "canonical_name": "Torment Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 248,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Devout Garb",
+    "canonical_name": "Devout Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 68,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 248,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Assassin Garb",
+    "canonical_name": "Assassin Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 73,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 248,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Garment",
+    "canonical_name": "Garment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Grand Regalia",
+    "canonical_name": "Grand Regalia",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 41,
+      "dex": 41,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": 182,
+      "evasion": 165,
+      "energy_shield": 50,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Sacrificial Regalia",
+    "canonical_name": "Sacrificial Regalia",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 72,
+      "dex": 72,
+      "int": 72
+    },
+    "base_defences": {
+      "armour": 273,
+      "evasion": 248,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Grasping Mail",
+    "canonical_name": "Grasping Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 41,
+      "dex": 41,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": 182,
+      "evasion": 165,
+      "energy_shield": 50,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Grasping Mail",
+    "canonical_name": "Runeforged Grasping Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 61,
+      "dex": 61,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 232,
+      "evasion": 211,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Grasping Mail",
+    "canonical_name": "Runemastered Grasping Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 112,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 421,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runefather's Grasping Mail",
+    "canonical_name": "Runefather's Grasping Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 57,
+      "dex": 57,
+      "int": 57
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Golden Plate",
+    "canonical_name": "Golden Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Barbarian Plate",
+    "canonical_name": "Barbarian Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 72,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 355,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Rugged Cuirass",
+    "canonical_name": "Rugged Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 48,
+      "str": 77,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 376,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Sandsworn Cuirass",
+    "canonical_name": "Sandsworn Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 51,
+      "str": 82,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 397,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Elegant Plate",
+    "canonical_name": "Elegant Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 54,
+      "str": 86,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 418,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Heavy Plate",
+    "canonical_name": "Heavy Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 59,
+      "str": 94,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 453,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Stone Cuirass",
+    "canonical_name": "Stone Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 62,
+      "str": 98,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 474,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Patchwork Vest",
+    "canonical_name": "Patchwork Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 72,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 320,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Hunting Coat",
+    "canonical_name": "Hunting Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 48,
+      "str": null,
+      "dex": 77,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 339,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Riding Coat",
+    "canonical_name": "Riding Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 82,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 359,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Layered Vest",
+    "canonical_name": "Layered Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 86,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 379,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runner Vest",
+    "canonical_name": "Runner Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 94,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 412,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Lizardscale Coat",
+    "canonical_name": "Lizardscale Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 62,
+      "str": null,
+      "dex": 98,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 432,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Avian Robe",
+    "canonical_name": "Avian Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 72
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 103,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Cursespeaker's Robe",
+    "canonical_name": "Cursespeaker's Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 48,
+      "str": null,
+      "dex": null,
+      "int": 77
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 109,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Luxurious Robe",
+    "canonical_name": "Luxurious Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": null,
+      "int": 82
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 114,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "River Raiment",
+    "canonical_name": "River Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": null,
+      "int": 86
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 119,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Adherent's Raiment",
+    "canonical_name": "Adherent's Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": null,
+      "int": 94
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 127,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Ceremonial Robe",
+    "canonical_name": "Ceremonial Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 62,
+      "str": null,
+      "dex": null,
+      "int": 98
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 132,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Ring Mail",
+    "canonical_name": "Ring Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 45,
+      "str": 41,
+      "dex": 41,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 195,
+      "evasion": 176,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Scoundrel Armour",
+    "canonical_name": "Scoundrel Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 48,
+      "str": 43,
+      "dex": 43,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 207,
+      "evasion": 187,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Wanderer Armour",
+    "canonical_name": "Wanderer Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 51,
+      "str": 45,
+      "dex": 45,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 218,
+      "evasion": 197,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Mantled Mail",
+    "canonical_name": "Mantled Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 54,
+      "str": 48,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 230,
+      "evasion": 208,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Trailblazer Armour",
+    "canonical_name": "Trailblazer Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 59,
+      "str": 52,
+      "dex": 52,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 249,
+      "evasion": 226,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Golden Mail",
+    "canonical_name": "Golden Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 62,
+      "str": 54,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 261,
+      "evasion": 237,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Templar Vestments",
+    "canonical_name": "Templar Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 41,
+      "dex": null,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": 195,
+      "evasion": null,
+      "energy_shield": 57,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Bearskin Mantle",
+    "canonical_name": "Bearskin Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 48,
+      "str": 43,
+      "dex": null,
+      "int": 43
+    },
+    "base_defences": {
+      "armour": 207,
+      "evasion": null,
+      "energy_shield": 60,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Chain Vestments",
+    "canonical_name": "Chain Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": 45,
+      "dex": null,
+      "int": 45
+    },
+    "base_defences": {
+      "armour": 218,
+      "evasion": null,
+      "energy_shield": 63,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Occultist Mantle",
+    "canonical_name": "Occultist Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": 48,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": 230,
+      "evasion": null,
+      "energy_shield": 65,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Plated Vestments",
+    "canonical_name": "Plated Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": 52,
+      "dex": null,
+      "int": 52
+    },
+    "base_defences": {
+      "armour": 249,
+      "evasion": null,
+      "energy_shield": 70,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Heartcarver Mantle",
+    "canonical_name": "Heartcarver Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 62,
+      "str": 54,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": 261,
+      "evasion": null,
+      "energy_shield": 73,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Oiled Jacket",
+    "canonical_name": "Oiled Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 48,
+      "str": null,
+      "dex": 43,
+      "int": 43
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 187,
+      "energy_shield": 60,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Evangelist Garb",
+    "canonical_name": "Evangelist Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 45,
+      "int": 45
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 197,
+      "energy_shield": 63,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Itinerant Jacket",
+    "canonical_name": "Itinerant Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 48,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 208,
+      "energy_shield": 65,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Hatungo Garb",
+    "canonical_name": "Hatungo Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 52,
+      "int": 52
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 226,
+      "energy_shield": 70,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Hawker's Jacket",
+    "canonical_name": "Hawker's Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 62,
+      "str": null,
+      "dex": 54,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 237,
+      "energy_shield": 73,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Soldier Cuirass",
+    "canonical_name": "Soldier Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 121,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 570,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Ornate Plate",
+    "canonical_name": "Ornate Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 70,
+      "str": 121,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 496,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Utzaal Cuirass",
+    "canonical_name": "Utzaal Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 75,
+      "str": 121,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 496,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Warlord Cuirass",
+    "canonical_name": "Warlord Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 80,
+      "str": 121,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 496,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Swiftstalker Coat",
+    "canonical_name": "Swiftstalker Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 451,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Slipstrike Vest",
+    "canonical_name": "Slipstrike Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 519,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Wyrmscale Coat",
+    "canonical_name": "Wyrmscale Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 451,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Corsair Coat",
+    "canonical_name": "Corsair Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 451,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Vile Robe",
+    "canonical_name": "Vile Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 171,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Flowing Raiment",
+    "canonical_name": "Flowing Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 153,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Sacramental Robe",
+    "canonical_name": "Sacramental Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 153,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Feathered Raiment",
+    "canonical_name": "Feathered Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 153,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Dastard Armour",
+    "canonical_name": "Dastard Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 303,
+      "evasion": 276,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Shrouded Mail",
+    "canonical_name": "Shrouded Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 70,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 273,
+      "evasion": 248,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Death Mail",
+    "canonical_name": "Death Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 75,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 313,
+      "evasion": 285,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Thane Mail",
+    "canonical_name": "Thane Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 80,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 273,
+      "evasion": 248,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Wolfskin Mantle",
+    "canonical_name": "Wolfskin Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 313,
+      "evasion": null,
+      "energy_shield": 87,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Conjurer Mantle",
+    "canonical_name": "Conjurer Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 273,
+      "evasion": null,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Death Mantle",
+    "canonical_name": "Death Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 273,
+      "evasion": null,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Seastorm Mantle",
+    "canonical_name": "Seastorm Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 273,
+      "evasion": null,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Sleek Jacket",
+    "canonical_name": "Sleek Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 285,
+      "energy_shield": 87,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Rambler Jacket",
+    "canonical_name": "Rambler Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 248,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Falconer's Jacket",
+    "canonical_name": "Falconer's Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 248,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Austere Garb",
+    "canonical_name": "Austere Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 248,
+      "energy_shield": 76,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Primal Markings",
+    "canonical_name": "Primal Markings",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 268,
+      "energy_shield": 82,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Rusted Cuirass",
+    "canonical_name": "Runeforged Rusted Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 45,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Fur Plate",
+    "canonical_name": "Runeforged Fur Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 4,
+      "str": 10,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 66,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Iron Cuirass",
+    "canonical_name": "Runeforged Iron Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 11,
+      "str": 21,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 115,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Raider Plate",
+    "canonical_name": "Runeforged Raider Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 16,
+      "str": 28,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 150,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Maraketh Cuirass",
+    "canonical_name": "Runeforged Maraketh Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 20,
+      "str": 34,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 178,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Steel Plate",
+    "canonical_name": "Runeforged Steel Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 27,
+      "str": 45,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 228,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Full Plate",
+    "canonical_name": "Runeforged Full Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 33,
+      "str": 54,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 270,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Vaal Cuirass",
+    "canonical_name": "Runeforged Vaal Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 37,
+      "str": 60,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 298,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Juggernaut Plate",
+    "canonical_name": "Runeforged Juggernaut Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 72,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 355,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Chieftain Cuirass",
+    "canonical_name": "Runeforged Chieftain Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 50,
+      "str": 80,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 390,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Colosseum Plate",
+    "canonical_name": "Runeforged Colosseum Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 83,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Champion Cuirass",
+    "canonical_name": "Runeforged Champion Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 58,
+      "str": 92,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Glorious Plate",
+    "canonical_name": "Runeforged Glorious Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 121,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Conqueror Plate",
+    "canonical_name": "Runeforged Conqueror Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 68,
+      "str": 121,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 595,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Abyssal Cuirass",
+    "canonical_name": "Runeforged Abyssal Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 73,
+      "str": 121,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Leather Vest",
+    "canonical_name": "Runeforged Leather Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 30,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Quilted Vest",
+    "canonical_name": "Runeforged Quilted Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 4,
+      "str": null,
+      "dex": 10,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 49,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Pathfinder Coat",
+    "canonical_name": "Runeforged Pathfinder Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": 21,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 96,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Shrouded Vest",
+    "canonical_name": "Runeforged Shrouded Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 28,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 128,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Rhoahide Coat",
+    "canonical_name": "Runeforged Rhoahide Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 22,
+      "str": null,
+      "dex": 37,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 168,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Studded Vest",
+    "canonical_name": "Runeforged Studded Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 26,
+      "str": null,
+      "dex": 43,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 194,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Scout's Vest",
+    "canonical_name": "Runeforged Scout's Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 240,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Serpentscale Coat",
+    "canonical_name": "Runeforged Serpentscale Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 36,
+      "str": null,
+      "dex": 59,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 260,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Corsair Vest",
+    "canonical_name": "Runeforged Corsair Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 72,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 320,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Smuggler Coat",
+    "canonical_name": "Runeforged Smuggler Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 82,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 359,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Strider Vest",
+    "canonical_name": "Runeforged Strider Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 83,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Hardleather Coat",
+    "canonical_name": "Runeforged Hardleather Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 56,
+      "str": null,
+      "dex": 89,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Exquisite Vest",
+    "canonical_name": "Runeforged Exquisite Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 85,
+      "int": 85
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Mail Coat",
+    "canonical_name": "Runeforged Mail Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 68,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Armoured Vest",
+    "canonical_name": "Runeforged Armoured Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 73,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Tattered Robe",
+    "canonical_name": "Runeforged Tattered Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 28,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Feathered Robe",
+    "canonical_name": "Runeforged Feathered Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 5,
+      "str": null,
+      "dex": null,
+      "int": 11
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 35,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Hexer's Robe",
+    "canonical_name": "Runeforged Hexer's Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": null,
+      "int": 21
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 45,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Bone Raiment",
+    "canonical_name": "Runeforged Bone Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": null,
+      "int": 28
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 54,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Silk Robe",
+    "canonical_name": "Runeforged Silk Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 22,
+      "str": null,
+      "dex": null,
+      "int": 37
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 64,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Keth Raiment",
+    "canonical_name": "Runeforged Keth Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 28,
+      "str": null,
+      "dex": null,
+      "int": 47
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 74,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Votive Raiment",
+    "canonical_name": "Runeforged Votive Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 83,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Altar Robe",
+    "canonical_name": "Runeforged Altar Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": 65
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 95,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Elementalist Robe",
+    "canonical_name": "Runeforged Elementalist Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 72
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 103,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Mystic Raiment",
+    "canonical_name": "Runeforged Mystic Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 49,
+      "str": null,
+      "dex": null,
+      "int": 78
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 110,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Imperial Robe",
+    "canonical_name": "Runeforged Imperial Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": 83
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Plated Raiment",
+    "canonical_name": "Runeforged Plated Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 58,
+      "str": null,
+      "dex": null,
+      "int": 92
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Havoc Raiment",
+    "canonical_name": "Runeforged Havoc Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Enlightened Robe",
+    "canonical_name": "Runeforged Enlightened Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 68,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Arcane Raiment",
+    "canonical_name": "Runeforged Arcane Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 73,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Chain Mail",
+    "canonical_name": "Runeforged Chain Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 25,
+      "evasion": 16,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Rogue Armour",
+    "canonical_name": "Runeforged Rogue Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 11,
+      "str": 13,
+      "dex": 13,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 63,
+      "evasion": 53,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Vagabond Armour",
+    "canonical_name": "Runeforged Vagabond Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 16,
+      "str": 17,
+      "dex": 17,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 83,
+      "evasion": 71,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Cloaked Mail",
+    "canonical_name": "Runeforged Cloaked Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 26,
+      "str": 25,
+      "dex": 25,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 121,
+      "evasion": 107,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Explorer Armour",
+    "canonical_name": "Runeforged Explorer Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 33,
+      "str": 31,
+      "dex": 31,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 149,
+      "evasion": 132,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Scale Mail",
+    "canonical_name": "Runeforged Scale Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 37,
+      "str": 34,
+      "dex": 34,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 164,
+      "evasion": 147,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Knight Armour",
+    "canonical_name": "Runeforged Knight Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 45,
+      "str": 41,
+      "dex": 41,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 195,
+      "evasion": 176,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Ancestral Mail",
+    "canonical_name": "Runeforged Ancestral Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 50,
+      "str": 44,
+      "dex": 44,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 214,
+      "evasion": 194,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Lamellar Mail",
+    "canonical_name": "Runeforged Lamellar Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 46,
+      "dex": 46,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Gladiator Armour",
+    "canonical_name": "Runeforged Gladiator Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 58,
+      "str": 51,
+      "dex": 51,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Heroic Armour",
+    "canonical_name": "Runeforged Heroic Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Tournament Mail",
+    "canonical_name": "Runeforged Tournament Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 68,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Slayer Armour",
+    "canonical_name": "Runeforged Slayer Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 73,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 218,
+      "evasion": 199,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Pilgrim Vestments",
+    "canonical_name": "Runeforged Pilgrim Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 25,
+      "evasion": null,
+      "energy_shield": 16,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Pelt Mantle",
+    "canonical_name": "Runeforged Pelt Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 10,
+      "str": 12,
+      "dex": null,
+      "int": 12
+    },
+    "base_defences": {
+      "armour": 59,
+      "evasion": null,
+      "energy_shield": 24,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Mail Vestments",
+    "canonical_name": "Runeforged Mail Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": 17,
+      "dex": null,
+      "int": 17
+    },
+    "base_defences": {
+      "armour": 83,
+      "evasion": null,
+      "energy_shield": 30,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Shaman Mantle",
+    "canonical_name": "Runeforged Shaman Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 28,
+      "str": 26,
+      "dex": null,
+      "int": 26
+    },
+    "base_defences": {
+      "armour": 129,
+      "evasion": null,
+      "energy_shield": 41,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Ironclad Vestments",
+    "canonical_name": "Runeforged Ironclad Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": 31,
+      "dex": null,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": 149,
+      "evasion": null,
+      "energy_shield": 46,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Sacrificial Mantle",
+    "canonical_name": "Runeforged Sacrificial Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 36,
+      "str": 33,
+      "dex": null,
+      "int": 33
+    },
+    "base_defences": {
+      "armour": 160,
+      "evasion": null,
+      "energy_shield": 48,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Cleric Vestments",
+    "canonical_name": "Runeforged Cleric Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 41,
+      "dex": null,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": 195,
+      "evasion": null,
+      "energy_shield": 57,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Tideseer Mantle",
+    "canonical_name": "Runeforged Tideseer Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": 45,
+      "dex": null,
+      "int": 45
+    },
+    "base_defences": {
+      "armour": 218,
+      "evasion": null,
+      "energy_shield": 63,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Gilded Vestments",
+    "canonical_name": "Runeforged Gilded Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 46,
+      "dex": null,
+      "int": 46
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Venerated Mantle",
+    "canonical_name": "Runeforged Venerated Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 54,
+      "str": 48,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Revered Vestments",
+    "canonical_name": "Runeforged Revered Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Corvus Mantle",
+    "canonical_name": "Runeforged Corvus Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 68,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Zenith Vestments",
+    "canonical_name": "Runeforged Zenith Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 73,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Hermit Garb",
+    "canonical_name": "Runeforged Hermit Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 16,
+      "energy_shield": 16,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Waxed Jacket",
+    "canonical_name": "Runeforged Waxed Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": 13,
+      "int": 13
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 53,
+      "energy_shield": 25,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Marabout Garb",
+    "canonical_name": "Runeforged Marabout Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 17,
+      "int": 17
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 71,
+      "energy_shield": 30,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Wayfarer Jacket",
+    "canonical_name": "Runeforged Wayfarer Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 28,
+      "str": null,
+      "dex": 26,
+      "int": 26
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 114,
+      "energy_shield": 41,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Anchorite Garb",
+    "canonical_name": "Runeforged Anchorite Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 31,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 132,
+      "energy_shield": 46,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Scalper's Jacket",
+    "canonical_name": "Runeforged Scalper's Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 39,
+      "str": null,
+      "dex": 35,
+      "int": 35
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 154,
+      "energy_shield": 51,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Scoundrel Jacket",
+    "canonical_name": "Runeforged Scoundrel Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 41,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 176,
+      "energy_shield": 57,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Ascetic Garb",
+    "canonical_name": "Runeforged Ascetic Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 45,
+      "int": 45
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 197,
+      "energy_shield": 63,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Clandestine Jacket",
+    "canonical_name": "Runeforged Clandestine Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 46,
+      "int": 46
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Monastic Garb",
+    "canonical_name": "Runeforged Monastic Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 56,
+      "str": null,
+      "dex": 50,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Torment Jacket",
+    "canonical_name": "Runeforged Torment Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Devout Garb",
+    "canonical_name": "Runeforged Devout Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 68,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Assassin Garb",
+    "canonical_name": "Runeforged Assassin Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 73,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Garment",
+    "canonical_name": "Runeforged Garment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Grand Regalia",
+    "canonical_name": "Runeforged Grand Regalia",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 41,
+      "dex": 41,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": 182,
+      "evasion": 165,
+      "energy_shield": 50,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Sacrificial Regalia",
+    "canonical_name": "Runeforged Sacrificial Regalia",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 72,
+      "dex": 72,
+      "int": 72
+    },
+    "base_defences": {
+      "armour": 200,
+      "evasion": 182,
+      "energy_shield": 56,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Elegant Plate",
+    "canonical_name": "Runeforged Elegant Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 54,
+      "str": 86,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 401,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Heavy Plate",
+    "canonical_name": "Runeforged Heavy Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 59,
+      "str": 94,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 363,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Stone Cuirass",
+    "canonical_name": "Runeforged Stone Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 62,
+      "str": 98,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 417,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Layered Vest",
+    "canonical_name": "Runeforged Layered Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 86,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 364,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Runner Vest",
+    "canonical_name": "Runeforged Runner Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 94,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 362,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Lizardscale Coat",
+    "canonical_name": "Runeforged Lizardscale Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 62,
+      "str": null,
+      "dex": 98,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 345,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged River Raiment",
+    "canonical_name": "Runeforged River Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": null,
+      "int": 86
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 114,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Adherent's Raiment",
+    "canonical_name": "Runeforged Adherent's Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": null,
+      "int": 94
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 107,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Ceremonial Robe",
+    "canonical_name": "Runeforged Ceremonial Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 62,
+      "str": null,
+      "dex": null,
+      "int": 98
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 117,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Mantled Mail",
+    "canonical_name": "Runeforged Mantled Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 54,
+      "str": 48,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 221,
+      "evasion": 200,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Trailblazer Armour",
+    "canonical_name": "Runeforged Trailblazer Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 59,
+      "str": 52,
+      "dex": 52,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 199,
+      "evasion": 181,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Golden Mail",
+    "canonical_name": "Runeforged Golden Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 62,
+      "str": 54,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 235,
+      "evasion": 214,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Occultist Mantle",
+    "canonical_name": "Runeforged Occultist Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": 48,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": 193,
+      "evasion": null,
+      "energy_shield": 55,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Plated Vestments",
+    "canonical_name": "Runeforged Plated Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": 52,
+      "dex": null,
+      "int": 52
+    },
+    "base_defences": {
+      "armour": 199,
+      "evasion": null,
+      "energy_shield": 56,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Heartcarver Mantle",
+    "canonical_name": "Runeforged Heartcarver Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 62,
+      "str": 54,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": 230,
+      "evasion": null,
+      "energy_shield": 64,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Itinerant Jacket",
+    "canonical_name": "Runeforged Itinerant Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 48,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 192,
+      "energy_shield": 60,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Hatungo Garb",
+    "canonical_name": "Runeforged Hatungo Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 52,
+      "int": 52
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 181,
+      "energy_shield": 56,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Hawker's Jacket",
+    "canonical_name": "Runeforged Hawker's Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 62,
+      "str": null,
+      "dex": 54,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 209,
+      "energy_shield": 64,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Primal Markings",
+    "canonical_name": "Runeforged Primal Markings",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 236,
+      "energy_shield": 72,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Soldier Cuirass",
+    "canonical_name": "Runeforged Soldier Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 121,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 258,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Ornate Plate",
+    "canonical_name": "Runeforged Ornate Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 70,
+      "str": 121,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 327,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Utzaal Cuirass",
+    "canonical_name": "Runeforged Utzaal Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 75,
+      "str": 121,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 446,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Warlord Cuirass",
+    "canonical_name": "Runeforged Warlord Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 80,
+      "str": 121,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 466,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Swiftstalker Coat",
+    "canonical_name": "Runeforged Swiftstalker Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 442,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Slipstrike Vest",
+    "canonical_name": "Runeforged Slipstrike Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 226,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Wyrmscale Coat",
+    "canonical_name": "Runeforged Wyrmscale Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 298,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Corsair Coat",
+    "canonical_name": "Runeforged Corsair Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 406,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Vile Robe",
+    "canonical_name": "Runeforged Vile Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 66,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Flowing Raiment",
+    "canonical_name": "Runeforged Flowing Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 91,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Sacramental Robe",
+    "canonical_name": "Runeforged Sacramental Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 142,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Feathered Raiment",
+    "canonical_name": "Runeforged Feathered Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 132,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Dastard Armour",
+    "canonical_name": "Runeforged Dastard Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 180,
+      "evasion": 164,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Shrouded Mail",
+    "canonical_name": "Runeforged Shrouded Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 70,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 245,
+      "evasion": 223,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Death Mail",
+    "canonical_name": "Runeforged Death Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 75,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 120,
+      "evasion": 109,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Thane Mail",
+    "canonical_name": "Runeforged Thane Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 80,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 267,
+      "evasion": 243,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Wolfskin Mantle",
+    "canonical_name": "Runeforged Wolfskin Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 114,
+      "evasion": null,
+      "energy_shield": 32,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Conjurer Mantle",
+    "canonical_name": "Runeforged Conjurer Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 245,
+      "evasion": null,
+      "energy_shield": 68,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Death Mantle",
+    "canonical_name": "Runeforged Death Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 191,
+      "evasion": null,
+      "energy_shield": 53,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Seastorm Mantle",
+    "canonical_name": "Runeforged Seastorm Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 112,
+      "evasion": null,
+      "energy_shield": 31,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Sleek Jacket",
+    "canonical_name": "Runeforged Sleek Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 114,
+      "energy_shield": 35,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Rambler Jacket",
+    "canonical_name": "Runeforged Rambler Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 223,
+      "energy_shield": 68,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Falconer's Jacket",
+    "canonical_name": "Runeforged Falconer's Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 186,
+      "energy_shield": 57,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runeforged Austere Garb",
+    "canonical_name": "Runeforged Austere Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 246,
+      "energy_shield": 75,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Rusted Cuirass",
+    "canonical_name": "Runemastered Rusted Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 61,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 244,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Iron Cuirass",
+    "canonical_name": "Runemastered Iron Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 61,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 260,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Raider Plate",
+    "canonical_name": "Runemastered Raider Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 61,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 61,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Maraketh Cuirass",
+    "canonical_name": "Runemastered Maraketh Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 61,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 275,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Steel Plate",
+    "canonical_name": "Runemastered Steel Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 40,
+      "str": 65,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 271,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Full Plate",
+    "canonical_name": "Runemastered Full Plate",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 72,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 231,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Vaal Cuirass",
+    "canonical_name": "Runemastered Vaal Cuirass",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 55,
+      "str": 87,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 340,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Leather Vest",
+    "canonical_name": "Runemastered Leather Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 61,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 82,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Quilted Vest",
+    "canonical_name": "Runemastered Quilted Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 61,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 178,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Pathfinder Coat",
+    "canonical_name": "Runemastered Pathfinder Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 61,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 219,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Shrouded Vest",
+    "canonical_name": "Runemastered Shrouded Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 61,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 164,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Rhoahide Coat",
+    "canonical_name": "Runemastered Rhoahide Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 61,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 219,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Studded Vest",
+    "canonical_name": "Runemastered Studded Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": 65,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 301,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Scout's Vest",
+    "canonical_name": "Runemastered Scout's Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 87,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 270,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Serpentscale Coat",
+    "canonical_name": "Runemastered Serpentscale Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 87,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 385,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Smuggler Coat",
+    "canonical_name": "Runemastered Smuggler Coat",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 103,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 406,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Strider Vest",
+    "canonical_name": "Runemastered Strider Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 103,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 384,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Exquisite Vest",
+    "canonical_name": "Runemastered Exquisite Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 338,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Armoured Vest",
+    "canonical_name": "Runemastered Armoured Vest",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 121,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 361,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Tattered Robe",
+    "canonical_name": "Runemastered Tattered Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 61
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 9,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Feathered Robe",
+    "canonical_name": "Runemastered Feathered Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 61
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 55,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Hexer's Robe",
+    "canonical_name": "Runemastered Hexer's Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 61
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 64,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Bone Raiment",
+    "canonical_name": "Runemastered Bone Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 61
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 46,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Silk Robe",
+    "canonical_name": "Runemastered Silk Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 61
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 27,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Keth Raiment",
+    "canonical_name": "Runemastered Keth Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 61
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 73,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Votive Raiment",
+    "canonical_name": "Runemastered Votive Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": null,
+      "int": 87
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 48,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Altar Robe",
+    "canonical_name": "Runemastered Altar Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": null,
+      "int": 87
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 72,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Elementalist Robe",
+    "canonical_name": "Runemastered Elementalist Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": null,
+      "int": 87
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 96,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Plated Raiment",
+    "canonical_name": "Runemastered Plated Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 103
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 124,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Havoc Raiment",
+    "canonical_name": "Runemastered Havoc Raiment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 96,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Enlightened Robe",
+    "canonical_name": "Runemastered Enlightened Robe",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": null,
+      "int": 121
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 124,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Chain Mail",
+    "canonical_name": "Runemastered Chain Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 38,
+      "str": 35,
+      "dex": 35,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 151,
+      "evasion": 135,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Rogue Armour",
+    "canonical_name": "Runemastered Rogue Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 38,
+      "str": 35,
+      "dex": 35,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 118,
+      "evasion": 105,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Vagabond Armour",
+    "canonical_name": "Runemastered Vagabond Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 38,
+      "str": 35,
+      "dex": 35,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 143,
+      "evasion": 128,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Cloaked Mail",
+    "canonical_name": "Runemastered Cloaked Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 40,
+      "str": 36,
+      "dex": 36,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 114,
+      "evasion": 102,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Explorer Armour",
+    "canonical_name": "Runemastered Explorer Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 55,
+      "str": 49,
+      "dex": 49,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 199,
+      "evasion": 180,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Scale Mail",
+    "canonical_name": "Runemastered Scale Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 55,
+      "str": 49,
+      "dex": 49,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 187,
+      "evasion": 170,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Knight Armour",
+    "canonical_name": "Runemastered Knight Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 55,
+      "str": 49,
+      "dex": 49,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 175,
+      "evasion": 159,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Ancestral Mail",
+    "canonical_name": "Runemastered Ancestral Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 57,
+      "dex": 57,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 191,
+      "evasion": 174,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Heroic Armour",
+    "canonical_name": "Runemastered Heroic Armour",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 67,
+      "dex": 67,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 136,
+      "evasion": 124,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Pilgrim Vestments",
+    "canonical_name": "Runemastered Pilgrim Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": 35,
+      "dex": null,
+      "int": 35
+    },
+    "base_defences": {
+      "armour": 202,
+      "evasion": null,
+      "energy_shield": 60,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Mail Vestments",
+    "canonical_name": "Runemastered Mail Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": 35,
+      "dex": null,
+      "int": 35
+    },
+    "base_defences": {
+      "armour": 118,
+      "evasion": null,
+      "energy_shield": 35,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Shaman Mantle",
+    "canonical_name": "Runemastered Shaman Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": 35,
+      "dex": null,
+      "int": 35
+    },
+    "base_defences": {
+      "armour": 141,
+      "evasion": null,
+      "energy_shield": 42,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Ironclad Vestments",
+    "canonical_name": "Runemastered Ironclad Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": 49,
+      "dex": null,
+      "int": 49
+    },
+    "base_defences": {
+      "armour": 210,
+      "evasion": null,
+      "energy_shield": 60,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Sacrificial Mantle",
+    "canonical_name": "Runemastered Sacrificial Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": 49,
+      "dex": null,
+      "int": 49
+    },
+    "base_defences": {
+      "armour": 210,
+      "evasion": null,
+      "energy_shield": 60,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Cleric Vestments",
+    "canonical_name": "Runemastered Cleric Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": 49,
+      "dex": null,
+      "int": 49
+    },
+    "base_defences": {
+      "armour": 187,
+      "evasion": null,
+      "energy_shield": 53,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Tideseer Mantle",
+    "canonical_name": "Runemastered Tideseer Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 57,
+      "dex": null,
+      "int": 57
+    },
+    "base_defences": {
+      "armour": 55,
+      "evasion": null,
+      "energy_shield": 15,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Gilded Vestments",
+    "canonical_name": "Runemastered Gilded Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 57,
+      "dex": null,
+      "int": 57
+    },
+    "base_defences": {
+      "armour": 218,
+      "evasion": null,
+      "energy_shield": 61,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Revered Vestments",
+    "canonical_name": "Runemastered Revered Vestments",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 232,
+      "evasion": null,
+      "energy_shield": 64,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Corvus Mantle",
+    "canonical_name": "Runemastered Corvus Mantle",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 218,
+      "evasion": null,
+      "energy_shield": 61,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Ornate Ringmail",
+    "canonical_name": "Runemastered Ornate Ringmail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": 57,
+      "dex": null,
+      "int": 57
+    },
+    "base_defences": {
+      "armour": 725,
+      "evasion": null,
+      "energy_shield": 206,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Ancient Mail",
+    "canonical_name": "Runemastered Ancient Mail",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": 67,
+      "dex": null,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": 218,
+      "evasion": null,
+      "energy_shield": 61,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Hermit Garb",
+    "canonical_name": "Runemastered Hermit Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 35,
+      "int": 35
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 135,
+      "energy_shield": 45,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Waxed Jacket",
+    "canonical_name": "Runemastered Waxed Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 35,
+      "int": 35
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 113,
+      "energy_shield": 38,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Marabout Garb",
+    "canonical_name": "Runemastered Marabout Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 35,
+      "int": 35
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 90,
+      "energy_shield": 30,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Wayfarer Jacket",
+    "canonical_name": "Runemastered Wayfarer Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": 36,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 134,
+      "energy_shield": 44,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Anchorite Garb",
+    "canonical_name": "Runemastered Anchorite Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 49,
+      "int": 49
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 138,
+      "energy_shield": 43,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Scalper's Jacket",
+    "canonical_name": "Runemastered Scalper's Jacket",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 49,
+      "int": 49
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 170,
+      "energy_shield": 53,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Assassin Garb",
+    "canonical_name": "Runemastered Assassin Garb",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 73,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 223,
+      "energy_shield": 68,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Garment",
+    "canonical_name": "Runemastered Garment",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Grand Regalia",
+    "canonical_name": "Runemastered Grand Regalia",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 41,
+      "dex": 41,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": 145,
+      "evasion": 132,
+      "energy_shield": 40,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Sacrificial Regalia",
+    "canonical_name": "Runemastered Sacrificial Regalia",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "armour_evasion_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 72,
+      "dex": 72,
+      "int": 72
+    },
+    "base_defences": {
+      "armour": 136,
+      "evasion": 124,
+      "energy_shield": 38,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  },
+  {
+    "name": "Runemastered Primal Markings",
+    "canonical_name": "Runemastered Primal Markings",
+    "item_class": "body_armour",
+    "trade_category": "armour.chest",
+    "defence_type": "evasion_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 67,
+      "int": 67
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 223,
+      "energy_shield": 68,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours"
+    }
+  }
+]

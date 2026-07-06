@@ -1,0 +1,1920 @@
+[
+  {
+    "source_id": null,
+    "name": "Charm Slots",
+    "text": "# Charm Slots",
+    "normalized_pattern": "# Charm Slots",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "charm"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 5,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 6,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 7,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 8,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 9,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 10,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 11,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 12,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 13,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 14,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 15,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 16,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 17,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 18,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 19,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 20,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 21,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 22,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 23,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      },
+      {
+        "tier": 24,
+        "item_level": null,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          3
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Life Regeneration Per Second",
+    "text": "# Life Regeneration per second",
+    "normalized_pattern": "# Life Regeneration per second",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          7
+        ],
+        "max_values": [
+          12
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Strength",
+    "text": "# to Strength",
+    "normalized_pattern": "# to Strength",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          -20
+        ],
+        "max_values": [
+          -10
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Charm Charges Gained",
+    "text": "#% increased Charm Charges gained",
+    "normalized_pattern": "#% increased Charm Charges gained",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "charm"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Charm Effect Duration",
+    "text": "#% increased Charm Effect Duration",
+    "normalized_pattern": "#% increased Charm Effect Duration",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "charm"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Corrupted Charms Effect Duration",
+    "text": "#% increased Corrupted Charms effect duration",
+    "normalized_pattern": "#% increased Corrupted Charms effect duration",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "charm"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          25
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Cost Efficiency During Any Flask Effect",
+    "text": "#% increased Cost Efficiency during any Flask Effect",
+    "normalized_pattern": "#% increased Cost Efficiency during any Flask Effect",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Flask Charges Gained",
+    "text": "#% increased Flask Charges gained",
+    "normalized_pattern": "#% increased Flask Charges gained",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 5,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 6,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Flask Life Recovery Rate",
+    "text": "#% increased Flask Life Recovery rate",
+    "normalized_pattern": "#% increased Flask Life Recovery rate",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          35
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Flask Mana Recovery Rate",
+    "text": "#% increased Flask Mana Recovery rate",
+    "normalized_pattern": "#% increased Flask Mana Recovery rate",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Life Recovery From Flasks",
+    "text": "#% increased Life Recovery from Flasks",
+    "normalized_pattern": "#% increased Life Recovery from Flasks",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Life Recovery Rate",
+    "text": "#% increased Life Recovery rate",
+    "normalized_pattern": "#% increased Life Recovery rate",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          25
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Life And Mana Recovery From Flasks",
+    "text": "#% increased Life and Mana Recovery from Flasks",
+    "normalized_pattern": "#% increased Life and Mana Recovery from Flasks",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "life",
+      "mana"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Mana Recovery From Flasks",
+    "text": "#% increased Mana Recovery from Flasks",
+    "normalized_pattern": "#% increased Mana Recovery from Flasks",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Stun Threshold",
+    "text": "#% increased Stun Threshold",
+    "normalized_pattern": "#% increased Stun Threshold",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Bonuses Gained From Left Equipped Ring",
+    "text": "#% increased bonuses gained from left Equipped Ring",
+    "normalized_pattern": "#% increased bonuses gained from left Equipped Ring",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Bonuses Gained From Right Equipped Ring",
+    "text": "#% increased bonuses gained from right Equipped Ring",
+    "normalized_pattern": "#% increased bonuses gained from right Equipped Ring",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Effect Of Socketed Augment Items",
+    "text": "#% increased effect of Socketed Augment Items",
+    "normalized_pattern": "#% increased effect of Socketed Augment Items",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      },
+      {
+        "tier": 5,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Effect Per Duplicate Mage S Legacy You Have",
+    "text": "#% increased effect per duplicate Mage's Legacy you have",
+    "normalized_pattern": "#% increased effect per duplicate Mage's Legacy you have",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          25
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Maximum Life",
+    "text": "#% increased maximum Life",
+    "normalized_pattern": "#% increased maximum Life",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Less Minimum",
+    "text": "#% less minimum",
+    "normalized_pattern": "#% less minimum",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "More Maximum Physical",
+    "text": "#% more maximum Physical",
+    "normalized_pattern": "#% more maximum Physical",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "physical"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Charm Charges Gained",
+    "text": "#% reduced Charm Charges gained",
+    "normalized_pattern": "#% reduced Charm Charges gained",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "charm"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          -20
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Charm Charges Used",
+    "text": "#% reduced Charm Charges used",
+    "normalized_pattern": "#% reduced Charm Charges used",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "charm"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          -10
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Charm Effect Duration",
+    "text": "#% reduced Charm Effect Duration",
+    "normalized_pattern": "#% reduced Charm Effect Duration",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "charm"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Flask Charges Used",
+    "text": "#% reduced Flask Charges used",
+    "normalized_pattern": "#% reduced Flask Charges used",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Flask Effect Duration",
+    "text": "#% reduced Flask Effect Duration",
+    "normalized_pattern": "#% reduced Flask Effect Duration",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Flask Life Recovery Rate",
+    "text": "#% reduced Flask Life Recovery rate",
+    "normalized_pattern": "#% reduced Flask Life Recovery rate",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          -25
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Flask Mana Recovery Rate",
+    "text": "#% reduced Flask Mana Recovery rate",
+    "normalized_pattern": "#% reduced Flask Mana Recovery rate",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          -25
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Charm Slots",
+    "text": "+# Charm Slots",
+    "normalized_pattern": "+# Charm Slots",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "charm"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          2
+        ],
+        "max_values": [
+          2
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Armour",
+    "text": "+# to Armour",
+    "normalized_pattern": "+# to Armour",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "armour"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          100
+        ],
+        "max_values": [
+          150
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          140
+        ],
+        "max_values": [
+          180
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Dexterity",
+    "text": "+# to Dexterity",
+    "normalized_pattern": "+# to Dexterity",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          15
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Intelligence",
+    "text": "+# to Intelligence",
+    "normalized_pattern": "+# to Intelligence",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Strength",
+    "text": "+# to Strength",
+    "normalized_pattern": "+# to Strength",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          40
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Maximum Energy Shield",
+    "text": "+# to maximum Energy Shield",
+    "normalized_pattern": "+# to maximum Energy Shield",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "energy_shield"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          40
+        ],
+        "max_values": [
+          60
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Maximum Life",
+    "text": "+# to maximum Life",
+    "normalized_pattern": "+# to maximum Life",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          80
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          80
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          40
+        ],
+        "max_values": [
+          60
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          120
+        ],
+        "max_values": [
+          200
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Maximum Mana",
+    "text": "+# to maximum Mana",
+    "normalized_pattern": "+# to maximum Mana",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          40
+        ],
+        "max_values": [
+          60
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          80
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Chaos Resistance",
+    "text": "+#% to Chaos Resistance",
+    "normalized_pattern": "+#% to Chaos Resistance",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "chaos",
+      "resistance"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          17
+        ],
+        "max_values": [
+          23
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Cold Resistance",
+    "text": "+#% to Cold Resistance",
+    "normalized_pattern": "+#% to Cold Resistance",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "cold",
+      "cold_resistance",
+      "resistance"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Lightning Resistance",
+    "text": "+#% to Lightning Resistance",
+    "normalized_pattern": "+#% to Lightning Resistance",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "lightning",
+      "lightning_resistance",
+      "resistance"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To All Elemental Resistances",
+    "text": "+#% to all Elemental Resistances",
+    "normalized_pattern": "+#% to all Elemental Resistances",
+    "item_classes": [
+      "belt"
+    ],
+    "tags": [
+      "elemental",
+      "resistance"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Belts"
+    }
+  }
+]

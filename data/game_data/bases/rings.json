@@ -1,0 +1,623 @@
+[
+  {
+    "name": "Golden Hoop",
+    "canonical_name": "Golden Hoop",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 12,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Iron Ring",
+    "canonical_name": "Iron Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Lazuli Ring",
+    "canonical_name": "Lazuli Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Ruby Ring",
+    "canonical_name": "Ruby Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 8,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Sapphire Ring",
+    "canonical_name": "Sapphire Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 12,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Topaz Ring",
+    "canonical_name": "Topaz Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Amethyst Ring",
+    "canonical_name": "Amethyst Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 20,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Emerald Ring",
+    "canonical_name": "Emerald Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 26,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Pearl Ring",
+    "canonical_name": "Pearl Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 32,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Prismatic Ring",
+    "canonical_name": "Prismatic Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 35,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Gold Ring",
+    "canonical_name": "Gold Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Unset Ring",
+    "canonical_name": "Unset Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 44,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Abyssal Signet",
+    "canonical_name": "Abyssal Signet",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Two-Stone Ring",
+    "canonical_name": "Two-Stone Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 35,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Biostatic Ring",
+    "canonical_name": "Biostatic Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Vitalic Ring",
+    "canonical_name": "Vitalic Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Mnemonic Ring",
+    "canonical_name": "Mnemonic Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Kinetic Ring",
+    "canonical_name": "Kinetic Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Oneiric Ring",
+    "canonical_name": "Oneiric Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 47,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Grasping Ring",
+    "canonical_name": "Grasping Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Ring",
+    "canonical_name": "Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Dusk Ring",
+    "canonical_name": "Dusk Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Gloam Ring",
+    "canonical_name": "Gloam Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Penumbra Ring",
+    "canonical_name": "Penumbra Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Tenebrous Ring",
+    "canonical_name": "Tenebrous Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Breach Ring",
+    "canonical_name": "Breach Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  },
+  {
+    "name": "Refined Breach Ring",
+    "canonical_name": "Refined Breach Ring",
+    "item_class": "ring",
+    "trade_category": "accessory.ring",
+    "defence_type": null,
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Rings"
+    }
+  }
+]

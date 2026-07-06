@@ -1,0 +1,240 @@
+[
+  {
+    "source_id": null,
+    "name": "Additional Physical Damage Reduction",
+    "text": "#% additional Physical Damage Reduction",
+    "normalized_pattern": "#% additional Physical Damage Reduction",
+    "item_classes": [
+      "body_armour"
+    ],
+    "tags": [
+      "damage",
+      "physical"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          3
+        ],
+        "max_values": [
+          5
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours_dex"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Thorns Damage",
+    "text": "#% increased Thorns damage",
+    "normalized_pattern": "#% increased Thorns damage",
+    "item_classes": [
+      "body_armour"
+    ],
+    "tags": [
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          40
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours_dex"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Of Damage Taken Recouped As",
+    "text": "#% of Damage taken Recouped as",
+    "normalized_pattern": "#% of Damage taken Recouped as",
+    "item_classes": [
+      "body_armour"
+    ],
+    "tags": [
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": 1,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours_dex"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Attribute Requirements",
+    "text": "#% reduced Attribute Requirements",
+    "normalized_pattern": "#% reduced Attribute Requirements",
+    "item_classes": [
+      "body_armour"
+    ],
+    "tags": [
+      "attribute"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours_dex"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Maximum Life",
+    "text": "+# to maximum Life",
+    "normalized_pattern": "+# to maximum Life",
+    "item_classes": [
+      "body_armour"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours_dex"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Chaos Resistance Chaos Resistance",
+    "text": "+#% to Chaos Resistance Chaos Resistance",
+    "normalized_pattern": "+#% to Chaos Resistance Chaos Resistance",
+    "item_classes": [
+      "body_armour"
+    ],
+    "tags": [
+      "chaos",
+      "resistance"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          13
+        ],
+        "max_values": [
+          19
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours_dex"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To All Maximum Elemental Resistances",
+    "text": "+#% to all Maximum Elemental Resistances",
+    "normalized_pattern": "+#% to all Maximum Elemental Resistances",
+    "item_classes": [
+      "body_armour"
+    ],
+    "tags": [
+      "elemental",
+      "resistance"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": 1,
+        "min_values": [
+          1
+        ],
+        "max_values": [
+          1
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Body_Armours_dex"
+    }
+  }
+]

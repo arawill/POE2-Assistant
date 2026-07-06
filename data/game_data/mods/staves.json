@@ -1,0 +1,682 @@
+[
+  {
+    "source_id": null,
+    "name": "Life Per Enemy Killed",
+    "text": "# Life per enemy killed",
+    "normalized_pattern": "# Life per enemy killed",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Chance To Inflict Gruelling Madness On Hit",
+    "text": "#% chance to inflict Gruelling Madness on Hit",
+    "normalized_pattern": "#% chance to inflict Gruelling Madness on Hit",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Cast",
+    "text": "#% increased Cast",
+    "normalized_pattern": "#% increased Cast",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 5,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 6,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 7,
+        "item_level": null,
+        "min_values": [
+          8
+        ],
+        "max_values": [
+          16
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Damage",
+    "text": "#% increased Damage",
+    "normalized_pattern": "#% increased Damage",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          80
+        ],
+        "max_values": [
+          120
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Desecrated Modifier Magnitudes",
+    "text": "#% increased Desecrated Modifier magnitudes",
+    "normalized_pattern": "#% increased Desecrated Modifier magnitudes",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          60
+        ],
+        "max_values": [
+          80
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Fire",
+    "text": "#% increased Fire",
+    "normalized_pattern": "#% increased Fire",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [
+      "fire"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          80
+        ],
+        "max_values": [
+          120
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Intelligence",
+    "text": "#% increased Intelligence",
+    "normalized_pattern": "#% increased Intelligence",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Mana Regeneration Rate",
+    "text": "#% increased Mana Regeneration Rate",
+    "normalized_pattern": "#% increased Mana Regeneration Rate",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Spell",
+    "text": "#% increased Spell",
+    "normalized_pattern": "#% increased Spell",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          80
+        ],
+        "max_values": [
+          120
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          80
+        ],
+        "max_values": [
+          120
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          80
+        ],
+        "max_values": [
+          120
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          80
+        ],
+        "max_values": [
+          120
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Spirit Reservation Efficiency Of Skills",
+    "text": "#% increased Spirit Reservation Efficiency of Skills",
+    "normalized_pattern": "#% increased Spirit Reservation Efficiency of Skills",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Chance To Shock",
+    "text": "#% increased chance to Shock",
+    "normalized_pattern": "#% increased chance to Shock",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          40
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Maximum Life",
+    "text": "#% increased maximum Life",
+    "normalized_pattern": "#% increased maximum Life",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Of Damage As Extra",
+    "text": "#% of Damage as Extra",
+    "normalized_pattern": "#% of Damage as Extra",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [
+      "damage"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          80
+        ],
+        "max_values": [
+          120
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Reduced Cast",
+    "text": "#% reduced Cast",
+    "normalized_pattern": "#% reduced Cast",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Intelligence",
+    "text": "+# to Intelligence",
+    "normalized_pattern": "+# to Intelligence",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Level Of All Cold Spell Skills",
+    "text": "+# to Level of all Cold Spell Skills",
+    "normalized_pattern": "+# to Level of all Cold Spell Skills",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [
+      "cold"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          7
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Level Of All Corrupted Spell Skill Gems",
+    "text": "+# to Level of all Corrupted Spell Skill Gems",
+    "normalized_pattern": "+# to Level of all Corrupted Spell Skill Gems",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [
+      "gem"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          3
+        ],
+        "max_values": [
+          5
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To All Elemental Resistances",
+    "text": "+#% to all Elemental Resistances",
+    "normalized_pattern": "+#% to all Elemental Resistances",
+    "item_classes": [
+      "staff"
+    ],
+    "tags": [
+      "elemental",
+      "resistance"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Staves"
+    }
+  }
+]

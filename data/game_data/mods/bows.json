@@ -1,0 +1,876 @@
+[
+  {
+    "source_id": null,
+    "name": "Life Per Enemy Killed",
+    "text": "# Life per enemy killed",
+    "normalized_pattern": "# Life per enemy killed",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [
+      "life"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Mana Per Enemy Killed",
+    "text": "# Mana per enemy killed",
+    "normalized_pattern": "# Mana per enemy killed",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          12
+        ],
+        "max_values": [
+          18
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To",
+    "text": "# to #",
+    "normalized_pattern": "# to #",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5,
+          10
+        ],
+        "max_values": [
+          7,
+          12
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          40,
+          65
+        ],
+        "max_values": [
+          48,
+          72
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          76,
+          126
+        ],
+        "max_values": [
+          98,
+          193
+        ],
+        "weight": null
+      },
+      {
+        "tier": 4,
+        "item_level": null,
+        "min_values": [
+          48,
+          75
+        ],
+        "max_values": [
+          59,
+          97
+        ],
+        "weight": null
+      },
+      {
+        "tier": 5,
+        "item_level": null,
+        "min_values": [
+          35,
+          65
+        ],
+        "max_values": [
+          53,
+          80
+        ],
+        "weight": null
+      },
+      {
+        "tier": 6,
+        "item_level": null,
+        "min_values": [
+          1,
+          123
+        ],
+        "max_values": [
+          8,
+          152
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Added Physical Damage Per Block Chance",
+    "text": "# to # Added Physical Damage per #% Block Chance",
+    "normalized_pattern": "# to # Added Physical Damage per #% Block Chance",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [
+      "damage",
+      "physical"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          1,
+          4
+        ],
+        "max_values": [
+          2,
+          5
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Chance To Chain An Additional Time",
+    "text": "#% chance to Chain an additional time",
+    "normalized_pattern": "#% chance to Chain an additional time",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          25
+        ],
+        "max_values": [
+          35
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Arrow",
+    "text": "#% increased Arrow",
+    "normalized_pattern": "#% increased Arrow",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          100
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Attack",
+    "text": "#% increased Attack",
+    "normalized_pattern": "#% increased Attack",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [
+      "attack"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          15
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          8
+        ],
+        "max_values": [
+          14
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Block Chance Per Total Item Armour On Equipped Armour Items",
+    "text": "#% increased Block chance per # total Item Armour on Equipped Armour Items",
+    "normalized_pattern": "#% increased Block chance per # total Item Armour on Equipped Armour Items",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [
+      "armour"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          3
+        ],
+        "max_values": [
+          5
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Flammability Magnitude",
+    "text": "#% increased Flammability Magnitude",
+    "normalized_pattern": "#% increased Flammability Magnitude",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Ignite Magnitude",
+    "text": "#% increased Ignite Magnitude",
+    "normalized_pattern": "#% increased Ignite Magnitude",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Mana Regeneration Rate",
+    "text": "#% increased Mana Regeneration Rate",
+    "normalized_pattern": "#% increased Mana Regeneration Rate",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [
+      "mana"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          30
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Physical",
+    "text": "#% increased Physical",
+    "normalized_pattern": "#% increased Physical",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [
+      "physical"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          120
+        ],
+        "max_values": [
+          160
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          150
+        ],
+        "max_values": [
+          240
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Projectile",
+    "text": "#% increased Projectile",
+    "normalized_pattern": "#% increased Projectile",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Increased Bonuses Gained From Equipped Quiver",
+    "text": "#% increased bonuses gained from Equipped Quiver",
+    "normalized_pattern": "#% increased bonuses gained from Equipped Quiver",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          150
+        ],
+        "max_values": [
+          250
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Of Physical Damage As",
+    "text": "#% of Physical Damage as",
+    "normalized_pattern": "#% of Physical Damage as",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [
+      "damage",
+      "physical"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          5
+        ],
+        "max_values": [
+          8
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          4
+        ],
+        "max_values": [
+          7
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Metres To Dodge Roll Distance If You Haven T Dodge Rolled Recently",
+    "text": "+# metres to Dodge Roll distance if you haven't Dodge Rolled Recently",
+    "normalized_pattern": "+# metres to Dodge Roll distance if you haven't Dodge Rolled Recently",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          2
+        ],
+        "max_values": [
+          2
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Accuracy Rating",
+    "text": "+# to Accuracy Rating",
+    "normalized_pattern": "+# to Accuracy Rating",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          70
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          300
+        ],
+        "max_values": [
+          500
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Armour",
+    "text": "+# to Armour",
+    "normalized_pattern": "+# to Armour",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [
+      "armour"
+    ],
+    "affix_type": "prefix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          100
+        ],
+        "max_values": [
+          150
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Dexterity",
+    "text": "+# to Dexterity",
+    "normalized_pattern": "+# to Dexterity",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          20
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          10
+        ],
+        "max_values": [
+          10
+        ],
+        "weight": null
+      },
+      {
+        "tier": 3,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          30
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "Surpassing Chance To Fire An Additional Arrow",
+    "text": "+#% Surpassing chance to fire an additional Arrow",
+    "normalized_pattern": "+#% Surpassing chance to fire an additional Arrow",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [
+      "fire"
+    ],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          50
+        ],
+        "max_values": [
+          50
+        ],
+        "weight": null
+      },
+      {
+        "tier": 2,
+        "item_level": null,
+        "min_values": [
+          250
+        ],
+        "max_values": [
+          330
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Block Chance",
+    "text": "+#% to Block chance",
+    "normalized_pattern": "+#% to Block chance",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [],
+    "affix_type": null,
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          12
+        ],
+        "max_values": [
+          12
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Critical Damage Bonus",
+    "text": "+#% to Critical Damage Bonus",
+    "normalized_pattern": "+#% to Critical Damage Bonus",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [
+      "critical",
+      "damage"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          20
+        ],
+        "max_values": [
+          25
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  },
+  {
+    "source_id": null,
+    "name": "To Critical Hit Chance",
+    "text": "+#% to Critical Hit Chance",
+    "normalized_pattern": "+#% to Critical Hit Chance",
+    "item_classes": [
+      "bow"
+    ],
+    "tags": [
+      "critical"
+    ],
+    "affix_type": "suffix",
+    "generation_type": "explicit",
+    "domain": "item",
+    "tiers": [
+      {
+        "tier": 1,
+        "item_level": null,
+        "min_values": [
+          4
+        ],
+        "max_values": [
+          6
+        ],
+        "weight": null
+      }
+    ],
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bows"
+    }
+  }
+]

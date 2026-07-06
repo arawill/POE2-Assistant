@@ -1,0 +1,5913 @@
+[
+  {
+    "name": "Golden Flame",
+    "canonical_name": "Golden Flame",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 15,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Splintered Tower Shield",
+    "canonical_name": "Splintered Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 18,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Painted Tower Shield",
+    "canonical_name": "Painted Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 6,
+      "str": 11,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 33,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Braced Tower Shield",
+    "canonical_name": "Braced Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 12,
+      "str": 19,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 50,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Barricade Tower Shield",
+    "canonical_name": "Barricade Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 16,
+      "str": 25,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 62,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Effigial Tower Shield",
+    "canonical_name": "Effigial Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 21,
+      "str": 32,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 76,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Rampart Tower Shield",
+    "canonical_name": "Rampart Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 28,
+      "str": 42,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 96,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Heraldric Tower Shield",
+    "canonical_name": "Heraldric Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 33,
+      "str": 48,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 111,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Stone Tower Shield",
+    "canonical_name": "Stone Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 36,
+      "str": 52,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 119,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Crucible Tower Shield",
+    "canonical_name": "Crucible Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 64,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 145,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Ancestor Tower Shield",
+    "canonical_name": "Ancestor Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 50,
+      "str": 71,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 160,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Phalanx Tower Shield",
+    "canonical_name": "Phalanx Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 52,
+      "str": 74,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 166,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Defiant Tower Shield",
+    "canonical_name": "Defiant Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 58,
+      "str": 82,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 183,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Blacksteel Tower Shield",
+    "canonical_name": "Blacksteel Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 91,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 203,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Hardwood Targe",
+    "canonical_name": "Hardwood Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 10,
+      "evasion": 7,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Pelage Targe",
+    "canonical_name": "Pelage Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 8,
+      "str": 9,
+      "dex": 9,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 21,
+      "evasion": 17,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Studded Targe",
+    "canonical_name": "Studded Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "dex": 15,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 34,
+      "evasion": 29,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Crescent Targe",
+    "canonical_name": "Crescent Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 26,
+      "str": 22,
+      "dex": 22,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 50,
+      "evasion": 44,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Chiseled Targe",
+    "canonical_name": "Chiseled Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "dex": 27,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 61,
+      "evasion": 54,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Feathered Targe",
+    "canonical_name": "Feathered Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 37,
+      "str": 30,
+      "dex": 30,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 67,
+      "evasion": 60,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Stratified Targe",
+    "canonical_name": "Stratified Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 46,
+      "str": 37,
+      "dex": 37,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 82,
+      "evasion": 74,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Carved Targe",
+    "canonical_name": "Carved Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 51,
+      "str": 40,
+      "dex": 40,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 89,
+      "evasion": 81,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Mosaic Targe",
+    "canonical_name": "Mosaic Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "dex": 41,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 91,
+      "evasion": 82,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Aureate Targe",
+    "canonical_name": "Aureate Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 57,
+      "str": 45,
+      "dex": 45,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 99,
+      "evasion": 90,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Grand Targe",
+    "canonical_name": "Grand Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 112,
+      "evasion": 102,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Blazon Crest Shield",
+    "canonical_name": "Blazon Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 10,
+      "evasion": null,
+      "energy_shield": 6,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Sigil Crest Shield",
+    "canonical_name": "Sigil Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 7,
+      "str": 8,
+      "dex": null,
+      "int": 8
+    },
+    "base_defences": {
+      "armour": 20,
+      "evasion": null,
+      "energy_shield": 9,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Emblem Crest Shield",
+    "canonical_name": "Emblem Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "dex": null,
+      "int": 15
+    },
+    "base_defences": {
+      "armour": 34,
+      "evasion": null,
+      "energy_shield": 12,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Jingling Crest Shield",
+    "canonical_name": "Jingling Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 28,
+      "str": 23,
+      "dex": null,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": 53,
+      "evasion": null,
+      "energy_shield": 17,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Sectarian Crest Shield",
+    "canonical_name": "Sectarian Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "dex": null,
+      "int": 27
+    },
+    "base_defences": {
+      "armour": 61,
+      "evasion": null,
+      "energy_shield": 19,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Omen Crest Shield",
+    "canonical_name": "Omen Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 36,
+      "str": 30,
+      "dex": null,
+      "int": 30
+    },
+    "base_defences": {
+      "armour": 66,
+      "evasion": null,
+      "energy_shield": 20,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Wayward Crest Shield",
+    "canonical_name": "Wayward Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "dex": null,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": 80,
+      "evasion": null,
+      "energy_shield": 23,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Seer Crest Shield",
+    "canonical_name": "Seer Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 50,
+      "str": 39,
+      "dex": null,
+      "int": 39
+    },
+    "base_defences": {
+      "armour": 88,
+      "evasion": null,
+      "energy_shield": 25,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Stoic Crest Shield",
+    "canonical_name": "Stoic Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "dex": null,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": 91,
+      "evasion": null,
+      "energy_shield": 26,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Empyreal Crest Shield",
+    "canonical_name": "Empyreal Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 57,
+      "str": 45,
+      "dex": null,
+      "int": 45
+    },
+    "base_defences": {
+      "armour": 99,
+      "evasion": null,
+      "energy_shield": 28,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Deified Crest Shield",
+    "canonical_name": "Deified Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": null,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": 112,
+      "evasion": null,
+      "energy_shield": 31,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Golden Shield",
+    "canonical_name": "Golden Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Aged Tower Shield",
+    "canonical_name": "Aged Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 64,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 145,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Metalworked Tower Shield",
+    "canonical_name": "Metalworked Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 48,
+      "str": 69,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 154,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Cultist Tower Shield",
+    "canonical_name": "Cultist Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 51,
+      "str": 73,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 163,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Bulwark Tower Shield",
+    "canonical_name": "Bulwark Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 54,
+      "str": 77,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 171,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Noble Tower Shield",
+    "canonical_name": "Noble Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 59,
+      "str": 83,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 186,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Goldworked Tower Shield",
+    "canonical_name": "Goldworked Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 61,
+      "str": 86,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 192,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Ironwood Targe",
+    "canonical_name": "Ironwood Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "dex": 36,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 80,
+      "evasion": 72,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Fur-lined Targe",
+    "canonical_name": "Fur-lined Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 48,
+      "str": 38,
+      "dex": 38,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 85,
+      "evasion": 76,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Mercenary Targe",
+    "canonical_name": "Mercenary Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 51,
+      "str": 40,
+      "dex": 40,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 89,
+      "evasion": 81,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Polished Targe",
+    "canonical_name": "Polished Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "dex": 42,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 94,
+      "evasion": 85,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Stone Targe",
+    "canonical_name": "Stone Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "dex": 46,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 102,
+      "evasion": 93,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Avian Targe",
+    "canonical_name": "Avian Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 62,
+      "str": 48,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 107,
+      "evasion": 97,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Painted Crest Shield",
+    "canonical_name": "Painted Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "dex": null,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": 80,
+      "evasion": null,
+      "energy_shield": 23,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Engraved Crest Shield",
+    "canonical_name": "Engraved Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 48,
+      "str": 38,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": 85,
+      "evasion": null,
+      "energy_shield": 24,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Descry Crest Shield",
+    "canonical_name": "Descry Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": 40,
+      "dex": null,
+      "int": 40
+    },
+    "base_defences": {
+      "armour": 89,
+      "evasion": null,
+      "energy_shield": 26,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Dekharan Crest Shield",
+    "canonical_name": "Dekharan Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "dex": null,
+      "int": 42
+    },
+    "base_defences": {
+      "armour": 94,
+      "evasion": null,
+      "energy_shield": 27,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Quartered Crest Shield",
+    "canonical_name": "Quartered Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "dex": null,
+      "int": 46
+    },
+    "base_defences": {
+      "armour": 102,
+      "evasion": null,
+      "energy_shield": 29,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Glowering Crest Shield",
+    "canonical_name": "Glowering Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 62,
+      "str": 48,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": 107,
+      "evasion": null,
+      "energy_shield": 30,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Royal Tower Shield",
+    "canonical_name": "Royal Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 91,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 203,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Fortress Tower Shield",
+    "canonical_name": "Fortress Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 70,
+      "str": 99,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 223,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Vaal Tower Shield",
+    "canonical_name": "Vaal Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 75,
+      "str": 107,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 244,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Tawhoan Tower Shield",
+    "canonical_name": "Tawhoan Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 80,
+      "str": 115,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 264,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Glacial Fortress",
+    "canonical_name": "Glacial Fortress",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 70,
+      "str": 99,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 223,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Mammoth Targe",
+    "canonical_name": "Mammoth Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 112,
+      "evasion": 102,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Baroque Targe",
+    "canonical_name": "Baroque Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 123,
+      "evasion": 112,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Soaring Targe",
+    "canonical_name": "Soaring Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "dex": 59,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 134,
+      "evasion": 122,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Golden Targe",
+    "canonical_name": "Golden Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "dex": 63,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 145,
+      "evasion": 132,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Venerable Defender",
+    "canonical_name": "Venerable Defender",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 62,
+      "str": 64,
+      "dex": 64,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 107,
+      "evasion": 97,
+      "energy_shield": null,
+      "block": 28
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Intricate Crest Shield",
+    "canonical_name": "Intricate Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": null,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": 112,
+      "evasion": null,
+      "energy_shield": 31,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Sekheman Crest Shield",
+    "canonical_name": "Sekheman Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": 123,
+      "evasion": null,
+      "energy_shield": 34,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Vaal Crest Shield",
+    "canonical_name": "Vaal Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "dex": null,
+      "int": 59
+    },
+    "base_defences": {
+      "armour": 134,
+      "evasion": null,
+      "energy_shield": 37,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Blacksteel Crest Shield",
+    "canonical_name": "Blacksteel Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "dex": null,
+      "int": 63
+    },
+    "base_defences": {
+      "armour": 145,
+      "evasion": null,
+      "energy_shield": 40,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Splintered Tower Shield",
+    "canonical_name": "Runeforged Splintered Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 18,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Painted Tower Shield",
+    "canonical_name": "Runeforged Painted Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 6,
+      "str": 11,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 33,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Braced Tower Shield",
+    "canonical_name": "Runeforged Braced Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 12,
+      "str": 19,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 50,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Barricade Tower Shield",
+    "canonical_name": "Runeforged Barricade Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 16,
+      "str": 25,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 62,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Effigial Tower Shield",
+    "canonical_name": "Runeforged Effigial Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 21,
+      "str": 32,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 76,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Rampart Tower Shield",
+    "canonical_name": "Runeforged Rampart Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 28,
+      "str": 42,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 96,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Heraldric Tower Shield",
+    "canonical_name": "Runeforged Heraldric Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 33,
+      "str": 48,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 111,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Stone Tower Shield",
+    "canonical_name": "Runeforged Stone Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 36,
+      "str": 52,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 119,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Crucible Tower Shield",
+    "canonical_name": "Runeforged Crucible Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 45,
+      "str": 64,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 145,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Ancestor Tower Shield",
+    "canonical_name": "Runeforged Ancestor Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 50,
+      "str": 71,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Phalanx Tower Shield",
+    "canonical_name": "Runeforged Phalanx Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 74,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Defiant Tower Shield",
+    "canonical_name": "Runeforged Defiant Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 58,
+      "str": 82,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Blacksteel Tower Shield",
+    "canonical_name": "Runeforged Blacksteel Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 91,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Hardwood Targe",
+    "canonical_name": "Runeforged Hardwood Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 10,
+      "evasion": 7,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Pelage Targe",
+    "canonical_name": "Runeforged Pelage Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 8,
+      "str": 9,
+      "dex": 9,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 21,
+      "evasion": 17,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Studded Targe",
+    "canonical_name": "Runeforged Studded Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "dex": 15,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 34,
+      "evasion": 29,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Crescent Targe",
+    "canonical_name": "Runeforged Crescent Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 26,
+      "str": 22,
+      "dex": 22,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 50,
+      "evasion": 44,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Chiseled Targe",
+    "canonical_name": "Runeforged Chiseled Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "dex": 27,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 61,
+      "evasion": 54,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Feathered Targe",
+    "canonical_name": "Runeforged Feathered Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 37,
+      "str": 30,
+      "dex": 30,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 67,
+      "evasion": 60,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Stratified Targe",
+    "canonical_name": "Runeforged Stratified Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 46,
+      "str": 37,
+      "dex": 37,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 82,
+      "evasion": 74,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Carved Targe",
+    "canonical_name": "Runeforged Carved Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 51,
+      "str": 40,
+      "dex": 40,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 89,
+      "evasion": 81,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Mosaic Targe",
+    "canonical_name": "Runeforged Mosaic Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "dex": 41,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Aureate Targe",
+    "canonical_name": "Runeforged Aureate Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 57,
+      "str": 45,
+      "dex": 45,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Grand Targe",
+    "canonical_name": "Runeforged Grand Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Blazon Crest Shield",
+    "canonical_name": "Runeforged Blazon Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 10,
+      "evasion": null,
+      "energy_shield": 6,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Sigil Crest Shield",
+    "canonical_name": "Runeforged Sigil Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 7,
+      "str": 8,
+      "dex": null,
+      "int": 8
+    },
+    "base_defences": {
+      "armour": 20,
+      "evasion": null,
+      "energy_shield": 9,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Emblem Crest Shield",
+    "canonical_name": "Runeforged Emblem Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "dex": null,
+      "int": 15
+    },
+    "base_defences": {
+      "armour": 34,
+      "evasion": null,
+      "energy_shield": 12,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Jingling Crest Shield",
+    "canonical_name": "Runeforged Jingling Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 28,
+      "str": 23,
+      "dex": null,
+      "int": 23
+    },
+    "base_defences": {
+      "armour": 53,
+      "evasion": null,
+      "energy_shield": 17,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Sectarian Crest Shield",
+    "canonical_name": "Runeforged Sectarian Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "dex": null,
+      "int": 27
+    },
+    "base_defences": {
+      "armour": 61,
+      "evasion": null,
+      "energy_shield": 19,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Omen Crest Shield",
+    "canonical_name": "Runeforged Omen Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 36,
+      "str": 30,
+      "dex": null,
+      "int": 30
+    },
+    "base_defences": {
+      "armour": 66,
+      "evasion": null,
+      "energy_shield": 20,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Wayward Crest Shield",
+    "canonical_name": "Runeforged Wayward Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "dex": null,
+      "int": 36
+    },
+    "base_defences": {
+      "armour": 80,
+      "evasion": null,
+      "energy_shield": 23,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Seer Crest Shield",
+    "canonical_name": "Runeforged Seer Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 50,
+      "str": 39,
+      "dex": null,
+      "int": 39
+    },
+    "base_defences": {
+      "armour": 88,
+      "evasion": null,
+      "energy_shield": 25,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Stoic Crest Shield",
+    "canonical_name": "Runeforged Stoic Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "dex": null,
+      "int": 41
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Empyreal Crest Shield",
+    "canonical_name": "Runeforged Empyreal Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 57,
+      "str": 45,
+      "dex": null,
+      "int": 45
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Deified Crest Shield",
+    "canonical_name": "Runeforged Deified Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": null,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Bulwark Tower Shield",
+    "canonical_name": "Runeforged Bulwark Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 54,
+      "str": 77,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 144,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Noble Tower Shield",
+    "canonical_name": "Runeforged Noble Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 59,
+      "str": 83,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 171,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Goldworked Tower Shield",
+    "canonical_name": "Runeforged Goldworked Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 61,
+      "str": 86,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 153,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Polished Targe",
+    "canonical_name": "Runeforged Polished Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "dex": 42,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 79,
+      "evasion": 72,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Stone Targe",
+    "canonical_name": "Runeforged Stone Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "dex": 46,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 94,
+      "evasion": 85,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Avian Targe",
+    "canonical_name": "Runeforged Avian Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 62,
+      "str": 48,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 86,
+      "evasion": 78,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Dekharan Crest Shield",
+    "canonical_name": "Runeforged Dekharan Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "dex": null,
+      "int": 42
+    },
+    "base_defences": {
+      "armour": 79,
+      "evasion": null,
+      "energy_shield": 22,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Quartered Crest Shield",
+    "canonical_name": "Runeforged Quartered Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "dex": null,
+      "int": 46
+    },
+    "base_defences": {
+      "armour": 94,
+      "evasion": null,
+      "energy_shield": 26,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Glowering Crest Shield",
+    "canonical_name": "Runeforged Glowering Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 62,
+      "str": 48,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": 86,
+      "evasion": null,
+      "energy_shield": 24,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Royal Tower Shield",
+    "canonical_name": "Runeforged Royal Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 91,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 193,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Fortress Tower Shield",
+    "canonical_name": "Runeforged Fortress Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 70,
+      "str": 99,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 156,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Vaal Tower Shield",
+    "canonical_name": "Runeforged Vaal Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 75,
+      "str": 107,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 221,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Tawhoan Tower Shield",
+    "canonical_name": "Runeforged Tawhoan Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 80,
+      "str": 115,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 112,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Mammoth Targe",
+    "canonical_name": "Runeforged Mammoth Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 106,
+      "evasion": 97,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Baroque Targe",
+    "canonical_name": "Runeforged Baroque Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 86,
+      "evasion": 78,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Soaring Targe",
+    "canonical_name": "Runeforged Soaring Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "dex": 59,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 113,
+      "evasion": 103,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Golden Targe",
+    "canonical_name": "Runeforged Golden Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "dex": 63,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 57,
+      "evasion": 52,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Intricate Crest Shield",
+    "canonical_name": "Runeforged Intricate Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": null,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": 106,
+      "evasion": null,
+      "energy_shield": 29,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Sekheman Crest Shield",
+    "canonical_name": "Runeforged Sekheman Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": 86,
+      "evasion": null,
+      "energy_shield": 24,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Vaal Crest Shield",
+    "canonical_name": "Runeforged Vaal Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "dex": null,
+      "int": 59
+    },
+    "base_defences": {
+      "armour": 126,
+      "evasion": null,
+      "energy_shield": 35,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runeforged Blacksteel Crest Shield",
+    "canonical_name": "Runeforged Blacksteel Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "dex": null,
+      "int": 63
+    },
+    "base_defences": {
+      "armour": 52,
+      "evasion": null,
+      "energy_shield": 15,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Splintered Tower Shield",
+    "canonical_name": "Runemastered Splintered Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 54,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 100,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Painted Tower Shield",
+    "canonical_name": "Runemastered Painted Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 54,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 63,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Braced Tower Shield",
+    "canonical_name": "Runemastered Braced Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 54,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 88,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Barricade Tower Shield",
+    "canonical_name": "Runemastered Barricade Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 38,
+      "str": 54,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 94,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Effigial Tower Shield",
+    "canonical_name": "Runemastered Effigial Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 38,
+      "str": 54,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Rampart Tower Shield",
+    "canonical_name": "Runemastered Rampart Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 40,
+      "str": 58,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 98,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Heraldric Tower Shield",
+    "canonical_name": "Runemastered Heraldric Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 50,
+      "str": 71,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 96,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Crucible Tower Shield",
+    "canonical_name": "Runemastered Crucible Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": 91,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Blacksteel Tower Shield",
+    "canonical_name": "Runemastered Blacksteel Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 91,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 102,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Vaal Tower Shield",
+    "canonical_name": "Runemastered Vaal Tower Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 75,
+      "str": 107,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 203,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Glacial Fortress",
+    "canonical_name": "Runemastered Glacial Fortress",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 70,
+      "str": 99,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 203,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Hardwood Targe",
+    "canonical_name": "Runemastered Hardwood Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": 31,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 55,
+      "evasion": 49,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Crescent Targe",
+    "canonical_name": "Runemastered Crescent Targe",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_evasion",
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": 31,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 52,
+      "evasion": 46,
+      "energy_shield": null,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Blazon Crest Shield",
+    "canonical_name": "Runemastered Blazon Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 40,
+      "str": 32,
+      "dex": null,
+      "int": 32
+    },
+    "base_defences": {
+      "armour": 43,
+      "evasion": null,
+      "energy_shield": 13,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Sigil Crest Shield",
+    "canonical_name": "Runemastered Sigil Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 40,
+      "str": 32,
+      "dex": null,
+      "int": 32
+    },
+    "base_defences": {
+      "armour": 65,
+      "evasion": null,
+      "energy_shield": 19,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Emblem Crest Shield",
+    "canonical_name": "Runemastered Emblem Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": null,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": 48,
+      "evasion": null,
+      "energy_shield": 14,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Jingling Crest Shield",
+    "canonical_name": "Runemastered Jingling Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": null,
+      "int": 31
+    },
+    "base_defences": {
+      "armour": 41,
+      "evasion": null,
+      "energy_shield": 12,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Omen Crest Shield",
+    "canonical_name": "Runemastered Omen Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 48,
+      "str": 38,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": 42,
+      "evasion": null,
+      "energy_shield": 12,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Venerable Defender",
+    "canonical_name": "Runemastered Venerable Defender",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour",
+    "requirements": {
+      "level": 65,
+      "str": 107,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": 203,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 26
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Runemastered Intricate Crest Shield",
+    "canonical_name": "Runemastered Intricate Crest Shield",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": "armour_energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": null,
+      "int": 50
+    },
+    "base_defences": {
+      "armour": 78,
+      "evasion": null,
+      "energy_shield": 22,
+      "block": 25
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Carved Mischief",
+    "canonical_name": "Carved Mischief",
+    "item_class": "shield",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 60,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Shields"
+    }
+  },
+  {
+    "name": "Leather Buckler",
+    "canonical_name": "Leather Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 10,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Wooden Buckler",
+    "canonical_name": "Wooden Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 5,
+      "str": null,
+      "dex": 10,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 18,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Plated Buckler",
+    "canonical_name": "Plated Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": 18,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 31,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Iron Buckler",
+    "canonical_name": "Iron Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 25,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 42,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Ridged Buckler",
+    "canonical_name": "Ridged Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 22,
+      "str": null,
+      "dex": 33,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 55,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Spiked Buckler",
+    "canonical_name": "Spiked Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 26,
+      "str": null,
+      "dex": 38,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 64,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Ringed Buckler",
+    "canonical_name": "Ringed Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 79,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Edged Buckler",
+    "canonical_name": "Edged Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 39,
+      "str": null,
+      "dex": 56,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 92,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Laminate Buckler",
+    "canonical_name": "Laminate Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 64,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 105,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Pearl Buckler",
+    "canonical_name": "Pearl Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 50,
+      "str": null,
+      "dex": 71,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 116,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Ornate Buckler",
+    "canonical_name": "Ornate Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 74,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 120,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Array Buckler",
+    "canonical_name": "Array Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 78,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 126,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Aegis Buckler",
+    "canonical_name": "Aegis Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 91,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 148,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Oak Buckler",
+    "canonical_name": "Oak Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 64,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 105,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Painted Buckler",
+    "canonical_name": "Painted Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 48,
+      "str": null,
+      "dex": 69,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 111,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Coiled Buckler",
+    "canonical_name": "Coiled Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": 73,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 118,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Spikeward Buckler",
+    "canonical_name": "Spikeward Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 77,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 124,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Jingling Buckler",
+    "canonical_name": "Jingling Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 83,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 135,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Bladeguard Buckler",
+    "canonical_name": "Bladeguard Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 61,
+      "str": null,
+      "dex": 86,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 139,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Gutspike Buckler",
+    "canonical_name": "Gutspike Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 99,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 163,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Ancient Buckler",
+    "canonical_name": "Ancient Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 107,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 178,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Desert Buckler",
+    "canonical_name": "Desert Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 115,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 192,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Leather Buckler",
+    "canonical_name": "Runeforged Leather Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 10,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Wooden Buckler",
+    "canonical_name": "Runeforged Wooden Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 5,
+      "str": null,
+      "dex": 10,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 18,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Plated Buckler",
+    "canonical_name": "Runeforged Plated Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 11,
+      "str": null,
+      "dex": 18,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 31,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Iron Buckler",
+    "canonical_name": "Runeforged Iron Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": 25,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 42,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Ridged Buckler",
+    "canonical_name": "Runeforged Ridged Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 22,
+      "str": null,
+      "dex": 33,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 55,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Spiked Buckler",
+    "canonical_name": "Runeforged Spiked Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 26,
+      "str": null,
+      "dex": 38,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 64,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Ringed Buckler",
+    "canonical_name": "Runeforged Ringed Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": 48,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 79,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Edged Buckler",
+    "canonical_name": "Runeforged Edged Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 39,
+      "str": null,
+      "dex": 56,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 92,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Laminate Buckler",
+    "canonical_name": "Runeforged Laminate Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": 64,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 105,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Pearl Buckler",
+    "canonical_name": "Runeforged Pearl Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 50,
+      "str": null,
+      "dex": 71,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 116,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Ornate Buckler",
+    "canonical_name": "Runeforged Ornate Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": 74,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Array Buckler",
+    "canonical_name": "Runeforged Array Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 78,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Aegis Buckler",
+    "canonical_name": "Runeforged Aegis Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": 91,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Spikeward Buckler",
+    "canonical_name": "Runeforged Spikeward Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": 77,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 104,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Jingling Buckler",
+    "canonical_name": "Runeforged Jingling Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": 83,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 124,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Bladeguard Buckler",
+    "canonical_name": "Runeforged Bladeguard Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 61,
+      "str": null,
+      "dex": 86,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 111,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Gutspike Buckler",
+    "canonical_name": "Runeforged Gutspike Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": 99,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 114,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Ancient Buckler",
+    "canonical_name": "Runeforged Ancient Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": 107,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 155,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runeforged Desert Buckler",
+    "canonical_name": "Runeforged Desert Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": 115,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 87,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runemastered Leather Buckler",
+    "canonical_name": "Runemastered Leather Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 108,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runemastered Wooden Buckler",
+    "canonical_name": "Runemastered Wooden Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 90,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runemastered Plated Buckler",
+    "canonical_name": "Runemastered Plated Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 67,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runemastered Iron Buckler",
+    "canonical_name": "Runemastered Iron Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": 54,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 45,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runemastered Ridged Buckler",
+    "canonical_name": "Runemastered Ridged Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": 58,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 66,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runemastered Spiked Buckler",
+    "canonical_name": "Runemastered Spiked Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": 58,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 61,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runemastered Ornate Buckler",
+    "canonical_name": "Runemastered Ornate Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": 78,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 114,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Runemastered Array Buckler",
+    "canonical_name": "Runemastered Array Buckler",
+    "item_class": "buckler",
+    "trade_category": "armour.shield",
+    "defence_type": "evasion",
+    "requirements": {
+      "level": 60,
+      "str": null,
+      "dex": 85,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": 103,
+      "energy_shield": null,
+      "block": 20
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Bucklers"
+    }
+  },
+  {
+    "name": "Twig Focus",
+    "canonical_name": "Twig Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 12,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Woven Focus",
+    "canonical_name": "Woven Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 6,
+      "str": null,
+      "dex": null,
+      "int": 11
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 15,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Antler Focus",
+    "canonical_name": "Antler Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 10,
+      "str": null,
+      "dex": null,
+      "int": 17
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 18,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Engraved Focus",
+    "canonical_name": "Engraved Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": null,
+      "int": 25
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 22,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Tonal Focus",
+    "canonical_name": "Tonal Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 22,
+      "str": null,
+      "dex": null,
+      "int": 33
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 26,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Crystal Focus",
+    "canonical_name": "Crystal Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 26,
+      "str": null,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 29,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Voodoo Focus",
+    "canonical_name": "Voodoo Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 34,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Plumed Focus",
+    "canonical_name": "Plumed Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 36,
+      "str": null,
+      "dex": null,
+      "int": 52
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 36,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runed Focus",
+    "canonical_name": "Runed Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 64
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 42,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Whorl Focus",
+    "canonical_name": "Whorl Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": null,
+      "int": 73
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 47,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Elegant Focus",
+    "canonical_name": "Elegant Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": 74
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 47,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Attuned Focus",
+    "canonical_name": "Attuned Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 57,
+      "str": null,
+      "dex": null,
+      "int": 81
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 51,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Magus Focus",
+    "canonical_name": "Magus Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 91
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 56,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Wreath Focus",
+    "canonical_name": "Wreath Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 64
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 42,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Staghorn Focus",
+    "canonical_name": "Staghorn Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 48,
+      "str": null,
+      "dex": null,
+      "int": 69
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 45,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Jingling Focus",
+    "canonical_name": "Jingling Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": null,
+      "int": 73
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 47,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Arrayed Focus",
+    "canonical_name": "Arrayed Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": null,
+      "int": 77
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 49,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Cultist Focus",
+    "canonical_name": "Cultist Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": null,
+      "int": 83
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 52,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Hallowed Focus",
+    "canonical_name": "Hallowed Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 61,
+      "str": null,
+      "dex": null,
+      "int": 86
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 57,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Druidic Focus",
+    "canonical_name": "Druidic Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 91
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 62,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Leyline Focus",
+    "canonical_name": "Leyline Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": null,
+      "int": 99
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 71,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Sacred Focus",
+    "canonical_name": "Sacred Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": null,
+      "int": 107
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 81,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Tasalian Focus",
+    "canonical_name": "Tasalian Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": null,
+      "int": 115
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 91,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Twig Focus",
+    "canonical_name": "Runeforged Twig Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 12,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Woven Focus",
+    "canonical_name": "Runeforged Woven Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 6,
+      "str": null,
+      "dex": null,
+      "int": 11
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 15,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Antler Focus",
+    "canonical_name": "Runeforged Antler Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 10,
+      "str": null,
+      "dex": null,
+      "int": 17
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 18,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Engraved Focus",
+    "canonical_name": "Runeforged Engraved Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": null,
+      "int": 25
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 22,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Tonal Focus",
+    "canonical_name": "Runeforged Tonal Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 22,
+      "str": null,
+      "dex": null,
+      "int": 33
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 26,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Crystal Focus",
+    "canonical_name": "Runeforged Crystal Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 26,
+      "str": null,
+      "dex": null,
+      "int": 38
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 29,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Voodoo Focus",
+    "canonical_name": "Runeforged Voodoo Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": null,
+      "int": 48
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 34,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Plumed Focus",
+    "canonical_name": "Runeforged Plumed Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 36,
+      "str": null,
+      "dex": null,
+      "int": 52
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 36,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Runed Focus",
+    "canonical_name": "Runeforged Runed Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 45,
+      "str": null,
+      "dex": null,
+      "int": 64
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 42,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Whorl Focus",
+    "canonical_name": "Runeforged Whorl Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": null,
+      "int": 73
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 47,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Elegant Focus",
+    "canonical_name": "Runeforged Elegant Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": null,
+    "requirements": {
+      "level": 52,
+      "str": null,
+      "dex": null,
+      "int": 74
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Attuned Focus",
+    "canonical_name": "Runeforged Attuned Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": null,
+    "requirements": {
+      "level": 57,
+      "str": null,
+      "dex": null,
+      "int": 81
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Magus Focus",
+    "canonical_name": "Runeforged Magus Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 91
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Arrayed Focus",
+    "canonical_name": "Runeforged Arrayed Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 54,
+      "str": null,
+      "dex": null,
+      "int": 77
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 43,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Cultist Focus",
+    "canonical_name": "Runeforged Cultist Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 59,
+      "str": null,
+      "dex": null,
+      "int": 83
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 50,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Hallowed Focus",
+    "canonical_name": "Runeforged Hallowed Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 61,
+      "str": null,
+      "dex": null,
+      "int": 86
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 43,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Druidic Focus",
+    "canonical_name": "Runeforged Druidic Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": 91
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 55,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Leyline Focus",
+    "canonical_name": "Runeforged Leyline Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 70,
+      "str": null,
+      "dex": null,
+      "int": 99
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 47,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Sacred Focus",
+    "canonical_name": "Runeforged Sacred Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": null,
+      "int": 107
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 68,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runeforged Tasalian Focus",
+    "canonical_name": "Runeforged Tasalian Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 80,
+      "str": null,
+      "dex": null,
+      "int": 115
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 36,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runemastered Twig Focus",
+    "canonical_name": "Runemastered Twig Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 38,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runemastered Woven Focus",
+    "canonical_name": "Runemastered Woven Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 23,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runemastered Antler Focus",
+    "canonical_name": "Runemastered Antler Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 23,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runemastered Engraved Focus",
+    "canonical_name": "Runemastered Engraved Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 38,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runemastered Tonal Focus",
+    "canonical_name": "Runemastered Tonal Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 38,
+      "str": null,
+      "dex": null,
+      "int": 54
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 19,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runemastered Crystal Focus",
+    "canonical_name": "Runemastered Crystal Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 40,
+      "str": null,
+      "dex": null,
+      "int": 58
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 23,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runemastered Voodoo Focus",
+    "canonical_name": "Runemastered Voodoo Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": null,
+      "int": 78
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 40,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Runemastered Plumed Focus",
+    "canonical_name": "Runemastered Plumed Focus",
+    "item_class": "focus",
+    "trade_category": "armour.focus",
+    "defence_type": "energy_shield",
+    "requirements": {
+      "level": 75,
+      "str": null,
+      "dex": null,
+      "int": 91
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": 23,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Foci"
+    }
+  },
+  {
+    "name": "Broadhead Quiver",
+    "canonical_name": "Broadhead Quiver",
+    "item_class": "quiver",
+    "trade_category": "weapon.quiver",
+    "defence_type": null,
+    "requirements": {
+      "level": null,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "name": "Fire Quiver",
+    "canonical_name": "Fire Quiver",
+    "item_class": "quiver",
+    "trade_category": "weapon.quiver",
+    "defence_type": null,
+    "requirements": {
+      "level": 8,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "name": "Sacral Quiver",
+    "canonical_name": "Sacral Quiver",
+    "item_class": "quiver",
+    "trade_category": "weapon.quiver",
+    "defence_type": null,
+    "requirements": {
+      "level": 16,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "name": "Two-Point Quiver",
+    "canonical_name": "Two-Point Quiver",
+    "item_class": "quiver",
+    "trade_category": "weapon.quiver",
+    "defence_type": null,
+    "requirements": {
+      "level": 24,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "name": "Blunt Quiver",
+    "canonical_name": "Blunt Quiver",
+    "item_class": "quiver",
+    "trade_category": "weapon.quiver",
+    "defence_type": null,
+    "requirements": {
+      "level": 33,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "name": "Toxic Quiver",
+    "canonical_name": "Toxic Quiver",
+    "item_class": "quiver",
+    "trade_category": "weapon.quiver",
+    "defence_type": null,
+    "requirements": {
+      "level": 39,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "name": "Serrated Quiver",
+    "canonical_name": "Serrated Quiver",
+    "item_class": "quiver",
+    "trade_category": "weapon.quiver",
+    "defence_type": null,
+    "requirements": {
+      "level": 44,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "name": "Primed Quiver",
+    "canonical_name": "Primed Quiver",
+    "item_class": "quiver",
+    "trade_category": "weapon.quiver",
+    "defence_type": null,
+    "requirements": {
+      "level": 51,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "name": "Penetrating Quiver",
+    "canonical_name": "Penetrating Quiver",
+    "item_class": "quiver",
+    "trade_category": "weapon.quiver",
+    "defence_type": null,
+    "requirements": {
+      "level": 55,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "name": "Volant Quiver",
+    "canonical_name": "Volant Quiver",
+    "item_class": "quiver",
+    "trade_category": "weapon.quiver",
+    "defence_type": null,
+    "requirements": {
+      "level": 61,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  },
+  {
+    "name": "Visceral Quiver",
+    "canonical_name": "Visceral Quiver",
+    "item_class": "quiver",
+    "trade_category": "weapon.quiver",
+    "defence_type": null,
+    "requirements": {
+      "level": 65,
+      "str": null,
+      "dex": null,
+      "int": null
+    },
+    "base_defences": {
+      "armour": null,
+      "evasion": null,
+      "energy_shield": null,
+      "block": null
+    },
+    "source": {
+      "site": "poe2db",
+      "url": "https://poe2db.tw/us/Quivers"
+    }
+  }
+]
