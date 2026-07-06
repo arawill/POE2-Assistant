@@ -256,3 +256,4 @@ if __name__ == "__main__":
     print(
         "Reporte guardado en inventory_report.json"
     )
+    print("pancho panchet")
