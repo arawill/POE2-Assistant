@@ -3,10 +3,12 @@
 from __future__ import annotations
 
 import json
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
 import cv2
+import numpy as np
 
 from .config import ConfigError, load_zones
 from .currency import ordered_currency_names
@@ -23,7 +25,16 @@ from .preprocessing import (
     crop_roi,
     extract_amount_region,
     generate_preprocessing_variants,
+    image_changed,
 )
+
+
+@dataclass
+class InventoryScanState:
+    results: dict[str, int] = field(default_factory=dict)
+    amount_regions: dict[str, np.ndarray] = field(default_factory=dict)
+    rescanned: int = 0
+    reused: int = 0
 
 
 class InventoryReader:
@@ -36,6 +47,7 @@ class InventoryReader:
         debug_dir: str | Path = "debug",
         ocr_engine: Any | None = None,
         use_gpu: bool = False,
+        ocr_profile: str = "accurate",
         max_digits: int = MAX_DIGITS_DEFAULT,
         max_amount: int = MAX_AMOUNT_DEFAULT,
     ) -> None:
@@ -44,6 +56,7 @@ class InventoryReader:
         self.debug_writer = DebugWriter(debug_dir, enabled=debug)
         self.ocr_engine = ocr_engine
         self.use_gpu = use_gpu
+        self.ocr_profile = ocr_profile
         self.max_digits = max_digits
         self.max_amount = max_amount
 
@@ -64,11 +77,28 @@ class InventoryReader:
         if image is None:
             raise FileNotFoundError(f"No se pudo abrir la imagen: {image_path}")
 
+        return self.scan_image(
+            image=image,
+            output_path=output_path,
+            verbose=verbose,
+        )
+
+    def scan_image(
+        self,
+        image: np.ndarray,
+        output_path: str | Path | None = None,
+        verbose: bool = True,
+        scan_state: InventoryScanState | None = None,
+        change_threshold: float | None = None,
+    ) -> dict[str, int]:
+        """Read inventory amounts from an already captured OpenCV BGR image."""
+
         zones = load_zones(self.config_path, image_shape=image.shape, strict=False)
         if not zones:
             raise ConfigError(f"No hay zonas validas en {self.config_path}")
 
         results: dict[str, int] = {}
+        new_amount_regions: dict[str, np.ndarray] = {}
         debug_report: dict[str, Any] = {}
 
         if verbose:
@@ -90,6 +120,26 @@ class InventoryReader:
                 continue
 
             amount_region = extract_amount_region(roi)
+            new_amount_regions[currency] = amount_region.copy()
+
+            if (
+                scan_state is not None
+                and change_threshold is not None
+                and not image_changed(
+                    scan_state.amount_regions.get(currency),
+                    amount_region,
+                    threshold=change_threshold,
+                )
+            ):
+                results[currency] = scan_state.results.get(currency, 0)
+                if self.debug:
+                    debug_report[currency] = {
+                        "roi": list(zones[currency]),
+                        "final_amount": results[currency],
+                        "reused_previous_result": True,
+                    }
+                continue
+
             roi_path = self.debug_writer.save_image(currency, "roi_original", roi)
             amount_region_path = self.debug_writer.save_image(
                 currency,
@@ -97,7 +147,10 @@ class InventoryReader:
                 amount_region,
             )
 
-            variants = generate_preprocessing_variants(amount_region)
+            variants = generate_preprocessing_variants(
+                amount_region,
+                profile=self.ocr_profile,
+            )
             attempts: list[OCRAttempt] = []
 
             for variant in variants:
@@ -152,6 +205,22 @@ class InventoryReader:
             if verbose:
                 print(f"{currency:<35}: {best.parsed}")
 
+        if scan_state is not None:
+            scan_state.reused = sum(
+                1
+                for currency, amount in results.items()
+                if scan_state.results.get(currency) == amount
+                and currency in scan_state.amount_regions
+                and not image_changed(
+                    scan_state.amount_regions.get(currency),
+                    new_amount_regions.get(currency, np.empty(0, dtype=np.uint8)),
+                    threshold=change_threshold or 0,
+                )
+            )
+            scan_state.rescanned = len(results) - scan_state.reused
+            scan_state.results = dict(results)
+            scan_state.amount_regions = new_amount_regions
+
         if output_path is not None:
             self.write_inventory_report(results, output_path)
 
@@ -175,6 +244,7 @@ def leer_inventario(
     debug: bool = False,
     debug_dir: str | Path = "debug",
     use_gpu: bool = False,
+    ocr_profile: str = "accurate",
 ) -> dict[str, int]:
     """Convenience API for reading an inventory image."""
 
@@ -183,6 +253,7 @@ def leer_inventario(
         debug=debug,
         debug_dir=debug_dir,
         use_gpu=use_gpu,
+        ocr_profile=ocr_profile,
     )
     return reader.scan_inventory(
         image_path=image_path,
@@ -198,6 +269,7 @@ def scan_inventory(
     debug: bool = False,
     debug_dir: str | Path = "debug",
     use_gpu: bool = False,
+    ocr_profile: str = "accurate",
 ) -> dict[str, int]:
     """English alias for ``leer_inventario``."""
 
@@ -208,4 +280,5 @@ def scan_inventory(
         debug=debug,
         debug_dir=debug_dir,
         use_gpu=use_gpu,
+        ocr_profile=ocr_profile,
     )

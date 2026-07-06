@@ -11,6 +11,35 @@ from .config import ROI
 
 
 DEFAULT_UPSCALE_FACTOR = 6
+OCR_PROFILES = {"fast", "balanced", "accurate"}
+
+PROFILE_METHODS: dict[str, set[str] | None] = {
+    "fast": {
+        "fixed_238_clean",
+        "fixed_238_clean_inverted",
+        "fixed_238_aggressive",
+        "bright_mask_clean",
+        "bright_mask_clean_inverted",
+    },
+    "balanced": {
+        "fixed_238_clean",
+        "fixed_238_clean_inverted",
+        "fixed_238_aggressive",
+        "fixed_225_clean",
+        "fixed_225_clean_inverted",
+        "otsu_clean",
+        "otsu_clean_inverted",
+        "otsu_aggressive",
+        "clahe_otsu_clean",
+        "clahe_otsu_clean_inverted",
+        "tophat_otsu_clean",
+        "tophat_otsu_clean_inverted",
+        "bright_mask_clean",
+        "bright_mask_clean_inverted",
+        "bright_mask_aggressive",
+    },
+    "accurate": None,
+}
 
 
 @dataclass(frozen=True)
@@ -249,11 +278,14 @@ def _prepare_binary(
 def generate_preprocessing_variants(
     amount_region: np.ndarray,
     upscale_factor: int = DEFAULT_UPSCALE_FACTOR,
+    profile: str = "accurate",
 ) -> list[PreprocessedVariant]:
     """Build OCR attempts with complementary threshold and cleanup strategies."""
 
     if amount_region.size == 0:
         return []
+    if profile not in OCR_PROFILES:
+        raise ValueError(f"Perfil OCR desconocido: {profile}")
 
     gray = _upscale(_to_gray(amount_region), factor=upscale_factor)
     variants: list[PreprocessedVariant] = []
@@ -274,4 +306,28 @@ def generate_preprocessing_variants(
             variants.append(candidate)
             seen.add(signature)
 
+    allowed_methods = PROFILE_METHODS[profile]
+    if allowed_methods is not None:
+        variants = [variant for variant in variants if variant.method in allowed_methods]
+
     return variants
+
+
+def image_changed(
+    previous: np.ndarray | None,
+    current: np.ndarray,
+    threshold: float = 2.5,
+) -> bool:
+    """Return True when two amount regions differ enough to justify OCR again."""
+
+    if previous is None:
+        return True
+    if previous.shape != current.shape:
+        return True
+    if previous.size == 0 or current.size == 0:
+        return previous.size != current.size
+
+    prev_gray = _to_gray(previous)
+    current_gray = _to_gray(current)
+    diff = cv2.absdiff(prev_gray, current_gray)
+    return float(diff.mean()) > threshold

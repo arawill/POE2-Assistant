@@ -4,7 +4,9 @@ import argparse
 import json
 
 from poe2_assistant.calibrator import run_calibrator
-from poe2_assistant.inventory_reader import leer_inventario
+from poe2_assistant.inventory_reader import InventoryReader, leer_inventario
+from poe2_assistant.live_scanner import LiveInventoryScanner
+from poe2_assistant.screen_capture import ScreenCapture, list_monitors, parse_region
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -18,6 +20,12 @@ def build_parser() -> argparse.ArgumentParser:
     scan.add_argument("--debug", action="store_true", help="Guardar imagenes e informe debug")
     scan.add_argument("--debug-dir", default="debug", help="Directorio de debug")
     scan.add_argument("--gpu", action="store_true", help="Usar GPU si PaddleOCR/Paddle lo soportan")
+    scan.add_argument(
+        "--profile",
+        choices=["fast", "balanced", "accurate"],
+        default="accurate",
+        help="Cantidad de variantes OCR a probar",
+    )
 
     calibrate = subparsers.add_parser("calibrate", help="Calibrar zonas manualmente")
     calibrate.add_argument("--image", default="data/inventario.png", help="Ruta de la imagen")
@@ -28,6 +36,48 @@ def build_parser() -> argparse.ArgumentParser:
         help="Abrir el calibrador en ventana en vez de pantalla completa",
     )
 
+    subparsers.add_parser("monitors", help="Listar monitores detectados por MSS")
+
+    screenshot = subparsers.add_parser("screenshot", help="Guardar captura de pantalla")
+    screenshot.add_argument("--output", default="data/inventario.png", help="PNG de salida")
+    screenshot.add_argument("--monitor", type=int, default=1, help="Monitor MSS: 1 es el primero")
+    screenshot.add_argument("--region", help="Region x,y,w,h relativa al escritorio")
+
+    scan_screen = subparsers.add_parser("scan-screen", help="Escanear una captura actual de pantalla")
+    scan_screen.add_argument("--config", default="data/config_zonas.json", help="Ruta de ROIs")
+    scan_screen.add_argument("--output", default="inventory_report.json", help="JSON de salida")
+    scan_screen.add_argument("--monitor", type=int, default=1, help="Monitor MSS: 1 es el primero")
+    scan_screen.add_argument("--region", help="Region x,y,w,h relativa al escritorio")
+    scan_screen.add_argument("--debug", action="store_true", help="Guardar imagenes e informe debug")
+    scan_screen.add_argument("--debug-dir", default="debug", help="Directorio de debug")
+    scan_screen.add_argument("--gpu", action="store_true", help="Usar GPU si PaddleOCR/Paddle lo soportan")
+    scan_screen.add_argument(
+        "--profile",
+        choices=["fast", "balanced", "accurate"],
+        default="fast",
+        help="Cantidad de variantes OCR a probar",
+    )
+
+    live = subparsers.add_parser("live", help="Leer pantalla en bucle sin overlay")
+    live.add_argument("--config", default="data/config_zonas.json", help="Ruta de ROIs")
+    live.add_argument("--output", default="inventory_report.json", help="JSON de salida")
+    live.add_argument("--monitor", type=int, default=1, help="Monitor MSS: 1 es el primero")
+    live.add_argument("--region", help="Region x,y,w,h relativa al escritorio")
+    live.add_argument("--interval", type=float, default=0.75, help="Segundos entre capturas")
+    live.add_argument(
+        "--change-threshold",
+        type=float,
+        default=2.5,
+        help="Diferencia media de pixeles para releer una ROI",
+    )
+    live.add_argument("--gpu", action="store_true", help="Usar GPU si PaddleOCR/Paddle lo soportan")
+    live.add_argument(
+        "--profile",
+        choices=["fast", "balanced", "accurate"],
+        default="fast",
+        help="Cantidad de variantes OCR a probar cuando una ROI cambia",
+    )
+
     return parser
 
 
@@ -35,30 +85,84 @@ def main() -> None:
     parser = build_parser()
     args = parser.parse_args()
 
-    if args.command == "scan":
-        result = leer_inventario(
-            image_path=args.image,
-            config_path=args.config,
-            output_path=args.output,
-            debug=args.debug,
-            debug_dir=args.debug_dir,
-            use_gpu=args.gpu,
-        )
-        print()
-        print("==============================")
-        print("REPORTE FINAL")
-        print("==============================")
-        print(json.dumps(result, indent=4, ensure_ascii=False))
-        print()
-        print(f"Reporte guardado en {args.output}")
-        if args.debug:
-            print(f"Debug guardado en {args.debug_dir}")
-    elif args.command == "calibrate":
-        run_calibrator(
-            image_path=args.image,
-            config_path=args.config,
-            fullscreen=not args.windowed,
-        )
+    try:
+        if args.command == "scan":
+            result = leer_inventario(
+                image_path=args.image,
+                config_path=args.config,
+                output_path=args.output,
+                debug=args.debug,
+                debug_dir=args.debug_dir,
+                use_gpu=args.gpu,
+                ocr_profile=args.profile,
+            )
+            print()
+            print("==============================")
+            print("REPORTE FINAL")
+            print("==============================")
+            print(json.dumps(result, indent=4, ensure_ascii=False))
+            print()
+            print(f"Reporte guardado en {args.output}")
+            if args.debug:
+                print(f"Debug guardado en {args.debug_dir}")
+        elif args.command == "calibrate":
+            run_calibrator(
+                image_path=args.image,
+                config_path=args.config,
+                fullscreen=not args.windowed,
+            )
+        elif args.command == "monitors":
+            for index, monitor in enumerate(list_monitors()):
+                name = monitor.get("name", "")
+                print(
+                    f"{index}: left={monitor['left']} top={monitor['top']} "
+                    f"width={monitor['width']} height={monitor['height']} {name}"
+                )
+        elif args.command == "screenshot":
+            capture = ScreenCapture(
+                monitor=args.monitor,
+                region=parse_region(args.region),
+            )
+            path = capture.save(args.output)
+            print(f"Captura guardada en {path}")
+        elif args.command == "scan-screen":
+            capture = ScreenCapture(
+                monitor=args.monitor,
+                region=parse_region(args.region),
+            )
+            reader = InventoryReader(
+                config_path=args.config,
+                debug=args.debug,
+                debug_dir=args.debug_dir,
+                use_gpu=args.gpu,
+                ocr_profile=args.profile,
+            )
+            result = reader.scan_image(
+                image=capture.grab(),
+                output_path=args.output,
+                verbose=True,
+            )
+            print()
+            print("==============================")
+            print("REPORTE FINAL")
+            print("==============================")
+            print(json.dumps(result, indent=4, ensure_ascii=False))
+            print()
+            print(f"Reporte guardado en {args.output}")
+        elif args.command == "live":
+            scanner = LiveInventoryScanner(
+                config_path=args.config,
+                output_path=args.output,
+                monitor=args.monitor,
+                region=parse_region(args.region),
+                interval=args.interval,
+                change_threshold=args.change_threshold,
+                ocr_profile=args.profile,
+                use_gpu=args.gpu,
+            )
+            scanner.run()
+    except (RuntimeError, ValueError) as exc:
+        parser.exit(1, f"Error: {exc}\n")
 
 
 if __name__ == "__main__":
