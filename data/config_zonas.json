@@ -1,0 +1,224 @@
+{
+    "orb_of_augmentation": [
+        48,
+        294,
+        119,
+        364
+    ],
+    "greater_orb_of_augmentation": [
+        128,
+        293,
+        200,
+        364
+    ],
+    "perfect_orb_of_augmentation": [
+        208,
+        293,
+        284,
+        367
+    ],
+    "orb_of_transmutation": [
+        48,
+        203,
+        120,
+        274
+    ],
+    "greater_orb_of_transmutation": [
+        129,
+        203,
+        201,
+        274
+    ],
+    "perfect_orb_of_transmutation": [
+        210,
+        202,
+        281,
+        273
+    ],
+    "regal_orb": [
+        46,
+        382,
+        121,
+        454
+    ],
+    "greater_regal_orb": [
+        129,
+        382,
+        204,
+        455
+    ],
+    "perfect_regal_orb": [
+        211,
+        385,
+        283,
+        455
+    ],
+    "exalted_orb": [
+        50,
+        474,
+        120,
+        548
+    ],
+    "greater_exalted_orb": [
+        129,
+        473,
+        198,
+        545
+    ],
+    "perfect_exalted_orb": [
+        213,
+        472,
+        283,
+        544
+    ],
+    "chaos_orb": [
+        48,
+        562,
+        122,
+        632
+    ],
+    "greater_chaos_orb": [
+        130,
+        562,
+        204,
+        636
+    ],
+    "perfect_chaos_orb": [
+        210,
+        564,
+        283,
+        635
+    ],
+    "vaal_orb": [
+        408,
+        202,
+        483,
+        274
+    ],
+    "orb_of_alchemy": [
+        318,
+        203,
+        390,
+        274
+    ],
+    "divine_orb": [
+        499,
+        293,
+        572,
+        365
+    ],
+    "orb_of_chance": [
+        320,
+        295,
+        389,
+        363
+    ],
+    "orb_of_annulment": [
+        498,
+        204,
+        570,
+        277
+    ],
+    "artificers_orb": [
+        769,
+        293,
+        842,
+        363
+    ],
+    "fracturing_orb": [
+        409,
+        294,
+        481,
+        365
+    ],
+    "hinekoras_lock": [
+        455,
+        383,
+        528,
+        454
+    ],
+    "mirror_of_kalandra": [
+        364,
+        384,
+        437,
+        454
+    ],
+    "lesser_jewellers_orb": [
+        606,
+        203,
+        677,
+        274
+    ],
+    "greater_jewellers_orb": [
+        687,
+        203,
+        760,
+        273
+    ],
+    "perfect_jewellers_orb": [
+        768,
+        204,
+        840,
+        272
+    ],
+    "transmutation_shard": [
+        274,
+        734,
+        346,
+        804
+    ],
+    "regal_shard": [
+        363,
+        732,
+        435,
+        808
+    ],
+    "artificers_shard": [
+        543,
+        734,
+        617,
+        807
+    ],
+    "chance_shard": [
+        454,
+        733,
+        525,
+        805
+    ],
+    "armourers_scrap": [
+        678,
+        410,
+        750,
+        480
+    ],
+    "blacksmith_whetstone": [
+        768,
+        408,
+        841,
+        480
+    ],
+    "arcanists_etcher": [
+        587,
+        410,
+        661,
+        480
+    ],
+    "glassblowers_bauble": [
+        677,
+        499,
+        750,
+        571
+    ],
+    "gemcutters_prism": [
+        768,
+        500,
+        844,
+        574
+    ],
+    "scroll_of_wisdom": [
+        766,
+        615,
+        841,
+        688
+    ]
+}
