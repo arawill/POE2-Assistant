@@ -8,6 +8,7 @@ import cv2
 import numpy as np
 
 from .config import ConfigError, ROI, clamp_roi, load_zones, save_zones
+from .context_validator import DEFAULT_CONTEXT_ZONE_NAMES
 from .currency import DEFAULT_CURRENCY_LIST
 
 
@@ -202,4 +203,23 @@ def run_calibrator(
         config_path=config_path,
         fullscreen=fullscreen,
     )
+    calibrator.run()
+
+
+def run_context_calibrator(
+    image_path: str | Path = "data/inventario.png",
+    config_path: str | Path = "data/context_zones.json",
+    fullscreen: bool = True,
+) -> None:
+    calibrator = InventoryCalibrator(
+        image_path=image_path,
+        config_path=config_path,
+        currencies=DEFAULT_CONTEXT_ZONE_NAMES,
+        fullscreen=fullscreen,
+    )
+    calibrator.zones = {
+        name: roi
+        for name, roi in calibrator.zones.items()
+        if name in DEFAULT_CONTEXT_ZONE_NAMES
+    }
     calibrator.run()

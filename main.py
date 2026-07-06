@@ -3,7 +3,8 @@ from __future__ import annotations
 import argparse
 import json
 
-from poe2_assistant.calibrator import run_calibrator
+from poe2_assistant.calibrator import run_calibrator, run_context_calibrator
+from poe2_assistant.context_validator import build_context_templates
 from poe2_assistant.inventory_reader import InventoryReader, leer_inventario
 from poe2_assistant.live_scanner import LiveInventoryScanner
 from poe2_assistant.screen_capture import ScreenCapture, list_monitors, parse_region
@@ -27,13 +28,53 @@ def build_parser() -> argparse.ArgumentParser:
         help="Cantidad de variantes OCR a probar",
     )
 
-    calibrate = subparsers.add_parser("calibrate", help="Calibrar zonas manualmente")
+    calibrate = subparsers.add_parser("calibrate", help="Calibrar zonas de currencies")
     calibrate.add_argument("--image", default="data/inventario.png", help="Ruta de la imagen")
     calibrate.add_argument("--config", default="data/config_zonas.json", help="Ruta de ROIs")
     calibrate.add_argument(
         "--windowed",
         action="store_true",
         help="Abrir el calibrador en ventana en vez de pantalla completa",
+    )
+
+    calibrate_context = subparsers.add_parser(
+        "calibrate-context",
+        help="Calibrar la zona visual currency_tab_full",
+    )
+    calibrate_context.add_argument(
+        "--image",
+        default="data/inventario.png",
+        help="Captura valida con la pestaña de currency abierta",
+    )
+    calibrate_context.add_argument(
+        "--config",
+        default="data/context_zones.json",
+        help="Ruta de zonas de contexto",
+    )
+    calibrate_context.add_argument(
+        "--windowed",
+        action="store_true",
+        help="Abrir el calibrador en ventana en vez de pantalla completa",
+    )
+
+    build_context = subparsers.add_parser(
+        "build-context-templates",
+        help="Guardar la plantilla visual currency_tab_full",
+    )
+    build_context.add_argument(
+        "--image",
+        default="data/inventario.png",
+        help="Captura valida con la pestaña de currency abierta",
+    )
+    build_context.add_argument(
+        "--config",
+        default="data/context_zones.json",
+        help="Ruta de zonas de contexto",
+    )
+    build_context.add_argument(
+        "--output-dir",
+        default="data/context_templates",
+        help="Directorio donde guardar plantillas",
     )
 
     subparsers.add_parser("monitors", help="Listar monitores detectados por MSS")
@@ -71,6 +112,32 @@ def build_parser() -> argparse.ArgumentParser:
         help="Diferencia media de pixeles para releer una ROI",
     )
     live.add_argument("--gpu", action="store_true", help="Usar GPU si PaddleOCR/Paddle lo soportan")
+    live.add_argument(
+        "--context-config",
+        default="data/context_zones.json",
+        help="Ruta de zonas visuales de contexto",
+    )
+    live.add_argument(
+        "--context-template-dir",
+        default="data/context_templates",
+        help="Directorio de plantillas visuales de contexto",
+    )
+    live.add_argument(
+        "--context-threshold",
+        type=float,
+        default=0.80,
+        help="Score minimo para validar currency_tab_full",
+    )
+    live.add_argument(
+        "--disable-context-validation",
+        action="store_true",
+        help="Ejecutar live sin proteger contra pestaña incorrecta",
+    )
+    live.add_argument(
+        "--context-debug",
+        action="store_true",
+        help="Guardar recorte y diff de contexto en debug/context",
+    )
     live.add_argument(
         "--profile",
         choices=["fast", "balanced", "accurate"],
@@ -111,6 +178,21 @@ def main() -> None:
                 config_path=args.config,
                 fullscreen=not args.windowed,
             )
+        elif args.command == "calibrate-context":
+            run_context_calibrator(
+                image_path=args.image,
+                config_path=args.config,
+                fullscreen=not args.windowed,
+            )
+        elif args.command == "build-context-templates":
+            saved = build_context_templates(
+                image_path=args.image,
+                config_path=args.config,
+                output_dir=args.output_dir,
+            )
+            print("Plantillas de contexto guardadas:")
+            for name, path in saved.items():
+                print(f"{name}: {path}")
         elif args.command == "monitors":
             for index, monitor in enumerate(list_monitors()):
                 name = monitor.get("name", "")
@@ -159,6 +241,11 @@ def main() -> None:
                 change_threshold=args.change_threshold,
                 ocr_profile=args.profile,
                 use_gpu=args.gpu,
+                context_config=args.context_config,
+                context_template_dir=args.context_template_dir,
+                context_threshold=args.context_threshold,
+                disable_context_validation=args.disable_context_validation,
+                context_debug=args.context_debug,
             )
             scanner.run()
     except (RuntimeError, ValueError) as exc:

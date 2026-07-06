@@ -6,6 +6,7 @@ import json
 import time
 from pathlib import Path
 
+from .context_validator import ContextValidationError, CurrencyTabValidator
 from .inventory_reader import InventoryReader, InventoryScanState
 from .screen_capture import ScreenCapture, ScreenRegion
 
@@ -21,6 +22,11 @@ class LiveInventoryScanner:
         change_threshold: float = 2.5,
         ocr_profile: str = "fast",
         use_gpu: bool = False,
+        context_config: str | Path = "data/context_zones.json",
+        context_template_dir: str | Path = "data/context_templates",
+        context_threshold: float = 0.80,
+        disable_context_validation: bool = False,
+        context_debug: bool = False,
     ) -> None:
         self.output_path = Path(output_path)
         self.interval = max(0.05, interval)
@@ -34,15 +40,54 @@ class LiveInventoryScanner:
         )
         self.state = InventoryScanState()
         self.last_printed: dict[str, int] | None = None
+        self.context_validator: CurrencyTabValidator | None = None
+        self.was_waiting_for_context = False
+
+        if disable_context_validation:
+            print("Aviso: validacion de contexto desactivada.")
+        else:
+            try:
+                self.context_validator = CurrencyTabValidator(
+                    context_config=context_config,
+                    template_dir=context_template_dir,
+                    threshold=context_threshold,
+                    debug=context_debug,
+                )
+            except ContextValidationError as exc:
+                raise ContextValidationError(
+                    f"{exc} Usa --disable-context-validation si quieres ejecutar sin proteccion."
+                ) from exc
 
     def run(self) -> None:
         print("Escaneo en vivo iniciado. Pulsa Ctrl+C para salir.")
         print("Consejo: calibra usando una captura con la misma region/monitor.")
+        if self.context_validator is not None:
+            print("Validacion de contexto activa.")
 
         try:
             while True:
                 started = time.perf_counter()
                 image = self.capture.grab()
+
+                if self.context_validator is not None:
+                    validation = self.context_validator.validate(image)
+                    if not validation.is_valid:
+                        self.was_waiting_for_context = True
+                        print(
+                            f"\r{time.strftime('[%H:%M:%S]')} esperando pestaña de currency "
+                            f"(score={validation.score:.3f})",
+                            end="",
+                            flush=True,
+                        )
+                        elapsed = time.perf_counter() - started
+                        time.sleep(max(0.0, self.interval - elapsed))
+                        continue
+
+                    if self.was_waiting_for_context:
+                        print()
+                        print(f"{time.strftime('[%H:%M:%S]')} pestaña de currency detectada")
+                        self.was_waiting_for_context = False
+
                 results = self.reader.scan_image(
                     image=image,
                     verbose=False,

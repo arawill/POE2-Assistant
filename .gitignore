@@ -5,3 +5,4 @@ __pycache__/
 .pytest_cache/
 debug/
 inventory_report.json
+context_status.json
