@@ -2,13 +2,27 @@ from __future__ import annotations
 
 import argparse
 import json
+import time
 
-from poe2_assistant.calibrator import run_calibrator, run_context_calibrator
+from poe2_assistant.assistant_live import AssistantLive
+from poe2_assistant.calibrator import (
+    run_calibrator,
+    run_context_calibrator,
+    run_item_zones_calibrator,
+)
 from poe2_assistant.context_validator import build_context_templates
 from poe2_assistant.inventory_reader import InventoryReader, leer_inventario
+from poe2_assistant.item_clipboard_reader import (
+    copy_hovered_item,
+    read_current_clipboard,
+    require_valid_clipboard_item,
+)
+from poe2_assistant.item_report_printer import print_clipboard_item_report
 from poe2_assistant.item_scanner import ItemScanner
+from poe2_assistant.item_summary import format_item_summary
 from poe2_assistant.live_scanner import LiveInventoryScanner
 from poe2_assistant.screen_capture import ScreenCapture, list_monitors, parse_region
+from poe2_assistant.zones_config import merge_zone_files
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -58,6 +72,26 @@ def build_parser() -> argparse.ArgumentParser:
         help="Abrir el calibrador en ventana en vez de pantalla completa",
     )
 
+    calibrate_item_zones = subparsers.add_parser(
+        "calibrate-item-zones",
+        help="Calibrar zonas permitidas para items en hover",
+    )
+    calibrate_item_zones.add_argument(
+        "--image",
+        default="data/screen_items.png",
+        help="Captura donde se vean equipo, inventario o stash",
+    )
+    calibrate_item_zones.add_argument(
+        "--config",
+        default="data/item_zones.json",
+        help="Ruta de zonas de items",
+    )
+    calibrate_item_zones.add_argument(
+        "--windowed",
+        action="store_true",
+        help="Abrir el calibrador en ventana en vez de pantalla completa",
+    )
+
     build_context = subparsers.add_parser(
         "build-context-templates",
         help="Guardar la plantilla visual currency_tab_full",
@@ -77,6 +111,15 @@ def build_parser() -> argparse.ArgumentParser:
         default="data/context_templates",
         help="Directorio donde guardar plantillas",
     )
+
+    merge_zones = subparsers.add_parser(
+        "merge-zones",
+        help="Juntar zonas de currency, contexto e items en data/zones.json",
+    )
+    merge_zones.add_argument("--output", default="data/zones.json", help="JSON unificado de salida")
+    merge_zones.add_argument("--currency-config", default="data/config_zonas.json")
+    merge_zones.add_argument("--context-config", default="data/context_zones.json")
+    merge_zones.add_argument("--item-zones", default="data/item_zones.json")
 
     subparsers.add_parser("monitors", help="Listar monitores detectados por MSS")
 
@@ -100,7 +143,7 @@ def build_parser() -> argparse.ArgumentParser:
         help="Cantidad de variantes OCR a probar",
     )
 
-    scan_item = subparsers.add_parser("scan-item", help="Escanear tooltip de item desde una imagen")
+    scan_item = subparsers.add_parser("scan-item", help="LEGACY OCR: escanear tooltip de item desde una imagen")
     scan_item.add_argument("--image", default="data/item_tooltip.png", help="Imagen con tooltip visible")
     scan_item.add_argument("--output", default="item_report.json", help="JSON de salida")
     scan_item.add_argument("--debug", action="store_true", help="Guardar debug del tooltip")
@@ -125,7 +168,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     scan_hover_item = subparsers.add_parser(
         "scan-hover-item",
-        help="Capturar pantalla y escanear el item bajo hover",
+        help="LEGACY OCR: capturar pantalla y escanear el item bajo hover",
     )
     scan_hover_item.add_argument("--monitor", type=int, default=1, help="Monitor MSS: 1 es el primero")
     scan_hover_item.add_argument("--region", help="Region de captura x,y,w,h relativa al escritorio")
@@ -149,6 +192,56 @@ def build_parser() -> argparse.ArgumentParser:
         "--tooltip-region",
         help="ROI manual del tooltip en formato x,y,w,h si la deteccion falla",
     )
+
+    scan_copied_item = subparsers.add_parser(
+        "scan-copied-item",
+        help="Leer y parsear un item ya copiado con Ctrl+C en POE2",
+    )
+    scan_copied_item.add_argument("--output", default="item_report.json", help="JSON de salida")
+    scan_copied_item.add_argument(
+        "--raw-output",
+        default="copied_item.txt",
+        help="TXT donde guardar el texto exacto del portapapeles",
+    )
+    scan_copied_item.add_argument("--mods-dir", default="data/mods", help="Directorio de base local de mods")
+    scan_copied_item.add_argument(
+        "--base-types",
+        default="data/items/base_types.json",
+        help="JSON local de base types",
+    )
+    scan_copied_item.add_argument("--quiet", action="store_true", help="No imprimir resumen bonito")
+    scan_copied_item.add_argument("--print-raw", action="store_true", help="Imprimir tambien el texto raw")
+
+    copy_hover_item = subparsers.add_parser(
+        "copy-hover-item",
+        help="Esperar, enviar Ctrl+C al item en hover y parsear el clipboard",
+    )
+    copy_hover_item.add_argument("--delay", type=float, default=3.0, help="Segundos antes de enviar Ctrl+C")
+    copy_hover_item.add_argument(
+        "--restore-clipboard",
+        action="store_true",
+        help="Restaurar el portapapeles anterior tras leer el item",
+    )
+    copy_hover_item.add_argument(
+        "--copy-timeout",
+        type=float,
+        default=1.0,
+        help="Segundos maximos esperando a que cambie el clipboard",
+    )
+    copy_hover_item.add_argument("--output", default="item_report.json", help="JSON de salida")
+    copy_hover_item.add_argument(
+        "--raw-output",
+        default="copied_item.txt",
+        help="TXT donde guardar el texto exacto del portapapeles",
+    )
+    copy_hover_item.add_argument("--mods-dir", default="data/mods", help="Directorio de base local de mods")
+    copy_hover_item.add_argument(
+        "--base-types",
+        default="data/items/base_types.json",
+        help="JSON local de base types",
+    )
+    copy_hover_item.add_argument("--quiet", action="store_true", help="No imprimir resumen bonito")
+    copy_hover_item.add_argument("--print-raw", action="store_true", help="Imprimir tambien el texto raw")
 
     live = subparsers.add_parser("live", help="Leer pantalla en bucle sin overlay")
     live.add_argument("--config", default="data/config_zonas.json", help="Ruta de ROIs")
@@ -196,6 +289,122 @@ def build_parser() -> argparse.ArgumentParser:
         help="Cantidad de variantes OCR a probar cuando una ROI cambia",
     )
 
+    assistant_live = subparsers.add_parser(
+        "assistant-live",
+        help="Modo vivo general: currencies + items en hover con ALT",
+    )
+    assistant_live.add_argument("--monitor", type=int, default=1, help="Monitor MSS: 1 es el primero")
+    assistant_live.add_argument("--region", help="Region de captura x,y,w,h relativa al escritorio")
+    assistant_live.add_argument("--interval", type=float, default=0.20, help="Segundos entre ticks")
+    assistant_live.add_argument(
+        "--zones",
+        default="data/zones.json",
+        help="JSON unificado con secciones currency/context/items",
+    )
+    assistant_live.add_argument(
+        "--currency-scan-interval",
+        type=float,
+        default=1.5,
+        help="Segundos minimos entre lecturas de currencies",
+    )
+    assistant_live.add_argument(
+        "--currency-config",
+        default="data/config_zonas.json",
+        help="Ruta de ROIs de currencies",
+    )
+    assistant_live.add_argument(
+        "--context-config",
+        default="data/context_zones.json",
+        help="Ruta de zona currency_tab_full",
+    )
+    assistant_live.add_argument(
+        "--context-template-dir",
+        default="data/context_templates",
+        help="Directorio de plantilla currency_tab_full",
+    )
+    assistant_live.add_argument(
+        "--context-threshold",
+        type=float,
+        default=0.80,
+        help="Score minimo para validar currency_tab_full",
+    )
+    assistant_live.add_argument(
+        "--disable-context-validation",
+        action="store_true",
+        help="Ejecutar currencies sin validar currency_tab_full",
+    )
+    assistant_live.add_argument(
+        "--inventory-output",
+        default="inventory_report.json",
+        help="JSON de salida de currencies",
+    )
+    assistant_live.add_argument(
+        "--item-zones",
+        default="data/item_zones.json",
+        help="Ruta de zonas permitidas para items",
+    )
+    assistant_live.add_argument(
+        "--item-sources",
+        default="equipped",
+        help="Fuentes permitidas: equipped, inventory, stash, all, none",
+    )
+    assistant_live.add_argument(
+        "--item-output",
+        default="item_report.json",
+        help="JSON de salida de item",
+    )
+    assistant_live.add_argument(
+        "--item-summary-output",
+        default="item_summary.txt",
+        help="TXT con el ultimo resumen bonito de item",
+    )
+    assistant_live.add_argument(
+        "--item-history-output",
+        default="item_history.jsonl",
+        help="Historial JSONL de items detectados",
+    )
+    assistant_live.add_argument("--mods-dir", default="data/mods", help="Directorio de base local de mods")
+    assistant_live.add_argument(
+        "--base-types",
+        default="data/items/base_types.json",
+        help="JSON local de base types",
+    )
+    assistant_live.add_argument(
+        "--item-scan-cooldown",
+        type=float,
+        default=1.0,
+        help="Segundos minimos entre escaneos de item",
+    )
+    assistant_live.add_argument(
+        "--tooltip-region",
+        help="ROI manual del tooltip en formato x,y,w,h si la deteccion falla",
+    )
+    assistant_live.add_argument(
+        "--change-threshold",
+        type=float,
+        default=8.0,
+        help="Diferencia media para releer una ROI de currency",
+    )
+    assistant_live.add_argument(
+        "--disable-currency-watch",
+        action="store_true",
+        help="Desactivar lectura de currencies",
+    )
+    assistant_live.add_argument(
+        "--disable-item-watch",
+        action="store_true",
+        help="Desactivar lectura de items con ALT",
+    )
+    assistant_live.add_argument("--debug", action="store_true", help="Guardar debug de contexto/item")
+    assistant_live.add_argument("--debug-dir", default="debug/assistant_live", help="Directorio de debug")
+    assistant_live.add_argument("--gpu", action="store_true", help="Usar GPU si PaddleOCR/Paddle lo soportan")
+    assistant_live.add_argument(
+        "--profile",
+        choices=["fast", "balanced", "accurate"],
+        default="fast",
+        help="Perfil OCR para currencies",
+    )
+
     return parser
 
 
@@ -235,6 +444,12 @@ def main() -> None:
                 config_path=args.config,
                 fullscreen=not args.windowed,
             )
+        elif args.command == "calibrate-item-zones":
+            run_item_zones_calibrator(
+                image_path=args.image,
+                config_path=args.config,
+                fullscreen=not args.windowed,
+            )
         elif args.command == "build-context-templates":
             saved = build_context_templates(
                 image_path=args.image,
@@ -244,6 +459,20 @@ def main() -> None:
             print("Plantillas de contexto guardadas:")
             for name, path in saved.items():
                 print(f"{name}: {path}")
+        elif args.command == "merge-zones":
+            payload = merge_zone_files(
+                output_path=args.output,
+                currency_config=args.currency_config,
+                context_config=args.context_config,
+                item_zones=args.item_zones,
+            )
+            print(f"Zonas unificadas guardadas en {args.output}")
+            print(
+                "Secciones: "
+                f"currency={len(payload['currency'])}, "
+                f"context={len(payload['context'])}, "
+                f"items={len(payload['items'])}"
+            )
         elif args.command == "monitors":
             for index, monitor in enumerate(list_monitors()):
                 name = monitor.get("name", "")
@@ -296,8 +525,7 @@ def main() -> None:
                 debug_dir=args.debug_dir,
                 source_mode="image",
             )
-            print(json.dumps(result, indent=2, ensure_ascii=False))
-            print(f"Reporte guardado en {args.output}")
+            print(format_item_summary(result, output_path=args.output))
         elif args.command == "scan-hover-item":
             scanner = ItemScanner(
                 mods_dir=args.mods_dir,
@@ -312,8 +540,50 @@ def main() -> None:
                 debug=args.debug,
                 debug_dir=args.debug_dir,
             )
-            print(json.dumps(result, indent=2, ensure_ascii=False))
-            print(f"Reporte guardado en {args.output}")
+            print(format_item_summary(result, output_path=args.output))
+        elif args.command == "scan-copied-item":
+            clipboard_item = require_valid_clipboard_item(read_current_clipboard())
+            scanner = ItemScanner(
+                mods_dir=args.mods_dir,
+                base_types_path=args.base_types,
+            )
+            result = scanner.scan_clipboard_text(
+                clipboard_item=clipboard_item,
+                output_path=args.output,
+                raw_output_path=args.raw_output,
+            )
+            if not args.quiet:
+                print_clipboard_item_report(
+                    result,
+                    output_path=args.output,
+                    raw_output_path=args.raw_output,
+                    include_raw=args.print_raw,
+                )
+        elif args.command == "copy-hover-item":
+            _print_copy_countdown(args.delay)
+            clipboard_item = require_valid_clipboard_item(
+                copy_hovered_item(
+                    delay=0,
+                    restore_clipboard=args.restore_clipboard,
+                    copy_timeout=args.copy_timeout,
+                )
+            )
+            scanner = ItemScanner(
+                mods_dir=args.mods_dir,
+                base_types_path=args.base_types,
+            )
+            result = scanner.scan_clipboard_text(
+                clipboard_item=clipboard_item,
+                output_path=args.output,
+                raw_output_path=args.raw_output,
+            )
+            if not args.quiet:
+                print_clipboard_item_report(
+                    result,
+                    output_path=args.output,
+                    raw_output_path=args.raw_output,
+                    include_raw=args.print_raw,
+                )
         elif args.command == "live":
             scanner = LiveInventoryScanner(
                 config_path=args.config,
@@ -331,8 +601,55 @@ def main() -> None:
                 context_debug=args.context_debug,
             )
             scanner.run()
+        elif args.command == "assistant-live":
+            assistant = AssistantLive(
+                monitor=args.monitor,
+                region=parse_region(args.region),
+                interval=args.interval,
+                currency_scan_interval=args.currency_scan_interval,
+                currency_config=args.currency_config,
+                inventory_output=args.inventory_output,
+                context_config=args.context_config,
+                context_template_dir=args.context_template_dir,
+                context_threshold=args.context_threshold,
+                disable_context_validation=args.disable_context_validation,
+                item_zones=args.item_zones,
+                item_sources=args.item_sources,
+                item_output=args.item_output,
+                item_summary_output=args.item_summary_output,
+                item_history_output=args.item_history_output,
+                zones_config=args.zones,
+                mods_dir=args.mods_dir,
+                base_types_path=args.base_types,
+                item_scan_cooldown=args.item_scan_cooldown,
+                disable_currency_watch=args.disable_currency_watch,
+                disable_item_watch=args.disable_item_watch,
+                tooltip_region=parse_region(args.tooltip_region),
+                change_threshold=args.change_threshold,
+                ocr_profile=args.profile,
+                use_gpu=args.gpu,
+                debug=args.debug,
+                debug_dir=args.debug_dir,
+            )
+            assistant.run()
     except (OSError, RuntimeError, ValueError) as exc:
         parser.exit(1, f"Error: {exc}\n")
+
+
+def _print_copy_countdown(delay: float) -> None:
+    if delay <= 0:
+        print("Enviando Ctrl+C ahora...")
+        return
+    print("Cambia a POE2, pon el raton encima del item y no lo muevas.")
+    remaining = int(delay)
+    while remaining > 0:
+        print(f"Copiando en {remaining}...")
+        time.sleep(1)
+        remaining -= 1
+    fractional = delay - int(delay)
+    if fractional > 0:
+        time.sleep(fractional)
+    print("Enviando Ctrl+C...")
 
 
 if __name__ == "__main__":

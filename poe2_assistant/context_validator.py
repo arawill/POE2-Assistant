@@ -107,7 +107,7 @@ def _template_path(template_dir: str | Path) -> Path:
 
 
 def _load_context_roi(config_path: str | Path, image_shape: tuple[int, ...] | None = None) -> ROI:
-    zones = load_zones(config_path, image_shape=image_shape, strict=True)
+    zones = load_zones(config_path, image_shape=image_shape, strict=True, section="context")
     if CONTEXT_ZONE_NAME not in zones:
         raise ContextValidationError(
             f"Falta la zona '{CONTEXT_ZONE_NAME}' en {config_path}. "

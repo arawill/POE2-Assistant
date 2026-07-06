@@ -122,17 +122,17 @@ def build_trade_search_candidate(item: dict[str, object], trade_category: str | 
         "filters": {
             "defences": {
                 "energy_shield": {
-                    "min": defences.get("energy_shield") if isinstance(defences, dict) else None,
+                    "min": _value_from_property(defences.get("energy_shield")) if isinstance(defences, dict) else None,
                     "max": None,
                     "enabled": False,
                 },
                 "armour": {
-                    "min": defences.get("armour") if isinstance(defences, dict) else None,
+                    "min": _value_from_property(defences.get("armour")) if isinstance(defences, dict) else None,
                     "max": None,
                     "enabled": False,
                 },
                 "evasion": {
-                    "min": defences.get("evasion") if isinstance(defences, dict) else None,
+                    "min": _value_from_property(defences.get("evasion")) if isinstance(defences, dict) else None,
                     "max": None,
                     "enabled": False,
                 },
@@ -144,20 +144,7 @@ def build_trade_search_candidate(item: dict[str, object], trade_category: str | 
                     "enabled": False,
                 }
             },
-            "stats": [
-                {
-                    "id": modifier.get("trade_stat_id"),
-                    "internal_stat_id": modifier.get("stat_id"),
-                    "text": modifier.get("normalized_text"),
-                    "value": {
-                        "min": modifier.get("values", [None])[0] if modifier.get("values") else None,
-                        "max": None,
-                    },
-                    "enabled": True,
-                    "confidence": modifier.get("confidence"),
-                }
-                for modifier in explicit_modifiers
-            ],
+            "stats": _trade_stats_from_modifiers(explicit_modifiers),
         },
         "pricing_strategy": {
             "mode": "similar_items",
@@ -166,3 +153,67 @@ def build_trade_search_candidate(item: dict[str, object], trade_category: str | 
             "disabled_by_default": ["defences", "requirements"],
         },
     }
+
+
+def _value_from_property(value: object) -> object:
+    if isinstance(value, dict):
+        return value.get("value")
+    return value
+
+
+def _trade_stats_from_modifiers(explicit_modifiers: object) -> list[dict[str, object]]:
+    if not isinstance(explicit_modifiers, list):
+        return []
+
+    trade_stats: list[dict[str, object]] = []
+    for modifier in explicit_modifiers:
+        if not isinstance(modifier, dict):
+            continue
+
+        nested_stats = modifier.get("stats")
+        if isinstance(nested_stats, list):
+            for stat in nested_stats:
+                if not isinstance(stat, dict):
+                    continue
+                value = _first_stat_value(stat)
+                trade_stats.append(
+                    {
+                        "id": stat.get("trade_stat_id"),
+                        "internal_stat_id": stat.get("stat_id"),
+                        "text": stat.get("text"),
+                        "value": {
+                            "min": value,
+                            "max": None,
+                        },
+                        "enabled": True,
+                        "confidence": stat.get("confidence"),
+                        "source_modifier_name": modifier.get("modifier_name"),
+                        "source_tier": modifier.get("tier"),
+                    }
+                )
+            continue
+
+        trade_stats.append(
+            {
+                "id": modifier.get("trade_stat_id"),
+                "internal_stat_id": modifier.get("stat_id"),
+                "text": modifier.get("normalized_text"),
+                "value": {
+                    "min": modifier.get("values", [None])[0] if modifier.get("values") else None,
+                    "max": None,
+                },
+                "enabled": True,
+                "confidence": modifier.get("confidence"),
+            }
+        )
+    return trade_stats
+
+
+def _first_stat_value(stat: dict[str, object]) -> object:
+    values = stat.get("values")
+    if not isinstance(values, list) or not values:
+        return None
+    first = values[0]
+    if isinstance(first, dict):
+        return first.get("value")
+    return first

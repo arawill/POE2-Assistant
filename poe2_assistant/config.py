@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Any
 
 ROI = tuple[int, int, int, int]
+UNIFIED_ZONE_SECTIONS = {"currency", "context", "items"}
 
 
 class ConfigError(ValueError):
@@ -62,6 +63,7 @@ def load_zones(
     config_path: str | Path,
     image_shape: tuple[int, ...] | None = None,
     strict: bool = False,
+    section: str | None = None,
 ) -> dict[str, ROI]:
     """Load calibrated zones from JSON.
 
@@ -78,6 +80,14 @@ def load_zones(
     if not isinstance(raw, dict):
         raise ConfigError(f"La configuracion debe ser un objeto JSON: {path}")
 
+    if section is not None:
+        if section in raw and isinstance(raw[section], dict):
+            raw = raw[section]
+        elif any(name in raw for name in UNIFIED_ZONE_SECTIONS):
+            raw = {}
+    elif "currency" in raw and isinstance(raw["currency"], dict):
+        raw = raw["currency"]
+
     zones: dict[str, ROI] = {}
     for name, coords in raw.items():
         try:
@@ -89,7 +99,11 @@ def load_zones(
     return zones
 
 
-def save_zones(config_path: str | Path, zones: dict[str, ROI | list[int]]) -> None:
+def save_zones(
+    config_path: str | Path,
+    zones: dict[str, ROI | list[int]],
+    section: str | None = None,
+) -> None:
     """Write ROI configuration as stable, readable JSON."""
 
     path = Path(config_path)
@@ -100,6 +114,19 @@ def save_zones(config_path: str | Path, zones: dict[str, ROI | list[int]]) -> No
         for name, coords in zones.items()
     }
 
+    if section is not None:
+        if path.exists():
+            with path.open("r", encoding="utf-8") as file:
+                existing = json.load(file)
+            if not isinstance(existing, dict):
+                existing = {}
+        else:
+            existing = {}
+        existing[section] = normalized
+        normalized_payload: dict[str, Any] = existing
+    else:
+        normalized_payload = normalized
+
     with path.open("w", encoding="utf-8") as file:
-        json.dump(normalized, file, indent=4, ensure_ascii=False)
+        json.dump(normalized_payload, file, indent=4, ensure_ascii=False)
         file.write("\n")

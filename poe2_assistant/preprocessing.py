@@ -17,9 +17,7 @@ PROFILE_METHODS: dict[str, set[str] | None] = {
     "fast": {
         "fixed_238_clean",
         "fixed_238_clean_inverted",
-        "fixed_238_aggressive",
         "bright_mask_clean",
-        "bright_mask_clean_inverted",
     },
     "balanced": {
         "fixed_238_clean",

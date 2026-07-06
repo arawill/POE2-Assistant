@@ -1,0 +1,20 @@
+{
+    "equipped_items_area": [
+        1685,
+        126,
+        2543,
+        778
+    ],
+    "inventory_items_area": [
+        1694,
+        787,
+        2548,
+        1140
+    ],
+    "stash_items_area": [
+        22,
+        166,
+        866,
+        1013
+    ]
+}

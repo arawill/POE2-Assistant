@@ -3,3 +3,5 @@ opencv-python
 paddleocr
 paddlepaddle
 mss
+pyperclip
+pyautogui

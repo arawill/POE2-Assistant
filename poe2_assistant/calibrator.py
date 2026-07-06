@@ -10,6 +10,7 @@ import numpy as np
 from .config import ConfigError, ROI, clamp_roi, load_zones, save_zones
 from .context_validator import DEFAULT_CONTEXT_ZONE_NAMES
 from .currency import DEFAULT_CURRENCY_LIST
+from .item_zone_validator import DEFAULT_ITEM_ZONE_NAMES
 
 
 WINDOW_NAME = "POE2 Assistant - Calibrador"
@@ -22,11 +23,13 @@ class InventoryCalibrator:
         config_path: str | Path = "data/config_zonas.json",
         currencies: list[str] | None = None,
         fullscreen: bool = True,
+        config_section: str | None = None,
     ) -> None:
         self.image_path = Path(image_path)
         self.config_path = Path(config_path)
         self.currencies = currencies or DEFAULT_CURRENCY_LIST
         self.fullscreen = fullscreen
+        self.config_section = config_section
 
         self.image = cv2.imread(str(self.image_path))
         if self.image is None:
@@ -36,6 +39,7 @@ class InventoryCalibrator:
             self.config_path,
             image_shape=self.image.shape,
             strict=False,
+            section=self.config_section,
         )
         self.current_index = 0
         self.current_rect: ROI | None = None
@@ -73,7 +77,7 @@ class InventoryCalibrator:
         self.current_rect = self.zones.get(self.current_currency)
 
     def _save(self) -> None:
-        save_zones(self.config_path, self.zones)
+        save_zones(self.config_path, self.zones, section=self.config_section)
 
     def _set_current_rect(self, coords: list[int] | tuple[int, int, int, int]) -> None:
         try:
@@ -221,5 +225,24 @@ def run_context_calibrator(
         name: roi
         for name, roi in calibrator.zones.items()
         if name in DEFAULT_CONTEXT_ZONE_NAMES
+    }
+    calibrator.run()
+
+
+def run_item_zones_calibrator(
+    image_path: str | Path = "data/screen_items.png",
+    config_path: str | Path = "data/item_zones.json",
+    fullscreen: bool = True,
+) -> None:
+    calibrator = InventoryCalibrator(
+        image_path=image_path,
+        config_path=config_path,
+        currencies=DEFAULT_ITEM_ZONE_NAMES,
+        fullscreen=fullscreen,
+    )
+    calibrator.zones = {
+        name: roi
+        for name, roi in calibrator.zones.items()
+        if name in DEFAULT_ITEM_ZONE_NAMES
     }
     calibrator.run()

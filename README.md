@@ -2,7 +2,7 @@
 
 Lee currencies de Path of Exile 2 desde pantalla usando OCR. Antes de leer currencies en vivo, valida visualmente que la pestana de currency esta abierta usando una zona grande: `currency_tab_full`.
 
-Tambien puede escanear el tooltip de un item en hover y generar un JSON preparado para una futura busqueda en POE2 Trade.
+Para items, la via recomendada es el texto exacto que POE2 copia al portapapeles con `Ctrl+C` mientras haces hover sobre un item. Ese texto trae item level, requisitos, defensas, sockets, modifiers, tiers y rangos sin usar OCR.
 
 ## 1. Preparar Entorno
 
@@ -66,6 +66,32 @@ data/context_zones.json
 data/context_templates/currency_tab_full.png
 ```
 
+## 4.1. Unificar Zonas
+
+Para trabajar con un solo fichero de zonas, junta currencies, contexto e items en:
+
+```text
+data/zones.json
+```
+
+Comando:
+
+```powershell
+python main.py merge-zones --output data/zones.json --currency-config data/config_zonas.json --context-config data/context_zones.json --item-zones data/item_zones.json
+```
+
+Estructura:
+
+```json
+{
+  "currency": {},
+  "context": {},
+  "items": {}
+}
+```
+
+`assistant-live` usa `data/zones.json` automaticamente si existe. Los ficheros antiguos siguen funcionando para compatibilidad.
+
 ## 5. Ejecutar Currencies En Vivo
 
 ```powershell
@@ -80,9 +106,72 @@ esperando pestana de currency
 
 Mientras espera, no ejecuta OCR y no modifica `inventory_report.json`. El ultimo resultado valido queda intacto.
 
-## Escanear Item En Hover
+## Escanear Item Desde Clipboard
 
-Esta funcion es independiente del lector de currencies. No consulta POE2 Trade todavia: solo identifica el tooltip y genera `item_report.json` preparado para una futura busqueda.
+Esta es la via principal para items. En POE2, haz hover sobre un item y pulsa `Ctrl+C`: el juego copia el item completo como texto.
+
+Ese texto incluye:
+
+- item class,
+- rarity,
+- item level,
+- requisitos,
+- defensas,
+- sockets,
+- modifiers,
+- tiers,
+- rangos de rolls.
+
+### Uso Manual
+
+1. Haz hover sobre el item en POE2.
+2. Pulsa `Ctrl+C`.
+3. Ejecuta:
+
+```powershell
+python main.py scan-copied-item --output item_report.json --raw-output copied_item.txt
+```
+
+Esto guarda:
+
+- `copied_item.txt`: texto exacto copiado por POE2.
+- `item_report.json`: JSON estructurado para futura busqueda en trade.
+
+Tambien imprime una ficha legible en terminal con nombre, base, defensas, requisitos, sockets, modifiers, tiers y rangos.
+
+Opciones utiles:
+
+```powershell
+python main.py scan-copied-item --print-raw
+python main.py scan-copied-item --quiet
+```
+
+### Uso Automatico
+
+Este comando espera unos segundos, envia `Ctrl+C` y parsea el item copiado:
+
+```powershell
+python main.py copy-hover-item --delay 3 --output item_report.json --raw-output copied_item.txt
+```
+
+Flujo:
+
+1. Ejecuta el comando.
+2. Cambia a POE2.
+3. Pon el raton encima del item antes de que termine la cuenta atras.
+4. El programa envia `Ctrl+C`, lee el clipboard y genera los ficheros.
+
+Si quieres restaurar el portapapeles anterior despues de leer:
+
+```powershell
+python main.py copy-hover-item --delay 3 --restore-clipboard
+```
+
+Importante: estos comandos no usan OCR ni fallback visual para items.
+
+## Items Por OCR (Legacy)
+
+Estos comandos antiguos siguen existiendo para compatibilidad, pero no son la via recomendada para items. La lectura buena de items es por clipboard con `scan-copied-item` o `copy-hover-item`.
 
 ### Desde Imagen Fija
 
@@ -141,6 +230,127 @@ debug/item_tooltip/ocr_lines.txt
 debug/item_tooltip/parse_debug.json
 debug/item_tooltip/item_report.json
 ```
+
+## Assistant Live: Currencies + Items Con ALT
+
+`assistant-live` mantiene activo el lector de currencies y, ademas, permite leer items cuando mantienes `ALT` encima de un item dentro de una zona permitida.
+
+Nota: la parte de items de `assistant-live` pertenece al flujo legacy por tooltip/OCR. Para items, usa preferiblemente `scan-copied-item` o `copy-hover-item`, que leen el texto exacto del portapapeles.
+
+Primero captura una pantalla donde se vean las zonas que quieres permitir:
+
+```powershell
+python main.py screenshot --monitor 1 --output data/screen_items.png
+```
+
+Luego calibra las zonas de items:
+
+```powershell
+python main.py calibrate-item-zones --image data/screen_items.png --config data/item_zones.json
+```
+
+Zonas disponibles:
+
+- `equipped_items_area`: zona donde estan los items equipados.
+- `inventory_items_area`: inventario del personaje.
+- `stash_items_area`: stash.
+
+Cada zona es opcional. Puedes saltar una zona con `SPACE`. Estas zonas se guardan en `data/item_zones.json` y no se mezclan con `data/config_zonas.json` ni con `data/context_zones.json`.
+
+Ejecutar el asistente general:
+
+```powershell
+python main.py assistant-live --monitor 1 --zones data/zones.json --context-template-dir data/context_templates --item-sources equipped --inventory-output inventory_report.json --item-output item_report.json --item-summary-output item_summary.txt --item-history-output item_history.jsonl --profile fast
+```
+
+Comportamiento:
+
+- Las currencies se leen solo si `currency_tab_full` valida la pestana de currency.
+- Si cierras el stash o cambias de pestana, no se actualiza `inventory_report.json`.
+- Los items se leen solo cuando `ALT` esta pulsado.
+- El raton debe estar dentro de una zona calibrada y permitida.
+- Por defecto solo se leen items equipados: `--item-sources equipped`.
+- Para permitir equipo, inventario y stash:
+
+```powershell
+python main.py assistant-live --monitor 1 --item-zones data/item_zones.json --item-sources equipped,inventory,stash
+```
+
+Tambien puedes usar:
+
+```powershell
+python main.py assistant-live --item-sources all
+python main.py assistant-live --item-sources none
+```
+
+El JSON de item incluye metadata de origen:
+
+```json
+{
+  "source": {
+    "mode": "hover",
+    "item_source": "equipped",
+    "owned": true,
+    "mouse_position": [1450, 320],
+    "tooltip_bbox": [900, 250, 1420, 950],
+    "ocr_confidence": 0.87
+  }
+}
+```
+
+Cada item detectado actualiza tres ficheros:
+
+- `item_report.json`: ultimo item completo en JSON.
+- `item_summary.txt`: ultimo item en formato legible.
+- `item_history.jsonl`: historial de items detectados, una linea JSON por item.
+
+Por defecto se guardan en la raiz del proyecto:
+
+```text
+C:\Users\felix\Documents\POE2 Assistant\item_report.json
+C:\Users\felix\Documents\POE2 Assistant\item_summary.txt
+C:\Users\felix\Documents\POE2 Assistant\item_history.jsonl
+```
+
+Si no aparece `item_report.json`, significa que todavia no se ha llegado a escanear ningun item. Mira la consola: si pulsas `ALT` fuera de zona o no se detecta tooltip, `assistant-live` ahora lo avisa.
+
+Cuando detecta un item, la consola muestra una ficha resumida:
+
+```text
+================================================================
+[12:34:10] ITEM EQUIPADO
+----------------------------------------------------------------
+Spirit Glance
+Ancestral Tiara
+rare | quality 20% | corrupted
+Defensas: ES 401
+Requisitos: Lvl 80, Int 115
+----------------------------------------------------------------
+Mods identificados:
+  - T2 +120 to maximum Energy Shield [prefix, maximum_energy_shield, 84%]
+  - T? +18% to Fire Resistance [suffix, fire_resistance, 84%]
+Mods sin identificar:
+  - 10% increased Rarity of Items found
+----------------------------------------------------------------
+OCR 87% | guardado en item_report.json
+================================================================
+```
+
+Para evitar lecturas repetidas, `assistant-live` usa cooldown y hash del tooltip:
+
+```powershell
+python main.py assistant-live --item-scan-cooldown 1.0
+```
+
+Para aligerar currencies, `assistant-live` no ejecuta OCR de currencies en cada tick. Puedes ajustar:
+
+```powershell
+python main.py assistant-live --currency-scan-interval 1.5 --change-threshold 8 --profile fast
+```
+
+- `--currency-scan-interval`: cada cuantos segundos intenta leer currencies.
+- `--change-threshold`: cuanto debe cambiar visualmente una ROI para releerla con OCR.
+- `--profile fast`: usa menos variantes OCR y es el modo recomendado en vivo.
 
 ## Actualizar Datos Locales De POE2DB
 

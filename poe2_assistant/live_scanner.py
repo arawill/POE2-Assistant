@@ -2,11 +2,11 @@
 
 from __future__ import annotations
 
-import json
 import time
 from pathlib import Path
 
 from .context_validator import ContextValidationError, CurrencyTabValidator
+from .currency_summary import format_currency_summary
 from .inventory_reader import InventoryReader, InventoryScanState
 from .screen_capture import ScreenCapture, ScreenRegion
 
@@ -97,14 +97,17 @@ class LiveInventoryScanner:
 
                 if results != self.last_printed:
                     self.reader.write_inventory_report(results, self.output_path)
+                    previous = self.last_printed
                     self.last_printed = dict(results)
-                    print()
-                    print(time.strftime("[%H:%M:%S]"), end=" ")
                     print(
-                        f"actualizado: {self.state.rescanned} ROIs leidas, "
-                        f"{self.state.reused} reutilizadas"
+                        format_currency_summary(
+                            results,
+                            previous=previous,
+                            output_path=self.output_path,
+                            rescanned=self.state.rescanned,
+                            reused=self.state.reused,
+                        )
                     )
-                    print(json.dumps(results, indent=4, ensure_ascii=False))
                 else:
                     print(
                         f"\r{time.strftime('[%H:%M:%S]')} sin cambios "

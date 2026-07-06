@@ -69,6 +69,17 @@ class ScreenCapture:
             )
         return monitors[self.monitor]
 
+    def target(self) -> dict[str, int]:
+        """Return the absolute desktop rectangle used for captures."""
+
+        return dict(self._target())
+
+    def screen_to_image_position(self, position: tuple[int, int]) -> tuple[int, int]:
+        """Convert absolute desktop coordinates into capture-image coordinates."""
+
+        target = self._target()
+        return position[0] - target["left"], position[1] - target["top"]
+
     def grab(self) -> np.ndarray:
         """Capture the configured monitor/region as an OpenCV BGR image."""
 

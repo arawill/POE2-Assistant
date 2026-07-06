@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -11,6 +12,7 @@ import cv2
 import numpy as np
 
 from .config import ConfigError, load_zones
+from .config import ROI
 from .currency import ordered_currency_names
 from .debug_utils import DebugWriter, attempt_to_dict
 from .ocr import (
@@ -27,6 +29,15 @@ from .preprocessing import (
     generate_preprocessing_variants,
     image_changed,
 )
+
+
+def _looks_confident_for_fast(raw_text: str, confidence: float | None, parsed: int) -> bool:
+    if parsed <= 0:
+        return False
+    if confidence is None or confidence < 0.92:
+        return False
+    compact = re.sub(r"\s+", "", raw_text or "")
+    return bool(re.fullmatch(r"\d+", compact))
 
 
 @dataclass
@@ -50,6 +61,7 @@ class InventoryReader:
         ocr_profile: str = "accurate",
         max_digits: int = MAX_DIGITS_DEFAULT,
         max_amount: int = MAX_AMOUNT_DEFAULT,
+        config_section: str = "currency",
     ) -> None:
         self.config_path = Path(config_path)
         self.debug = debug
@@ -59,6 +71,18 @@ class InventoryReader:
         self.ocr_profile = ocr_profile
         self.max_digits = max_digits
         self.max_amount = max_amount
+        self.config_section = config_section
+        self._zones_cache: dict[str, ROI] | None = None
+
+    def _zones(self, image_shape: tuple[int, ...]) -> dict[str, ROI]:
+        if self._zones_cache is None:
+            self._zones_cache = load_zones(
+                self.config_path,
+                image_shape=image_shape,
+                strict=False,
+                section=self.config_section,
+            )
+        return self._zones_cache
 
     def _ocr(self) -> Any:
         if self.ocr_engine is None:
@@ -93,7 +117,7 @@ class InventoryReader:
     ) -> dict[str, int]:
         """Read inventory amounts from an already captured OpenCV BGR image."""
 
-        zones = load_zones(self.config_path, image_shape=image.shape, strict=False)
+        zones = self._zones(image.shape)
         if not zones:
             raise ConfigError(f"No hay zonas validas en {self.config_path}")
 
@@ -108,7 +132,7 @@ class InventoryReader:
             print("================================")
             print()
 
-        ocr_engine = self._ocr()
+        ocr_engine: Any | None = None
 
         for currency in ordered_currency_names(zones.keys()):
             if currency not in zones:
@@ -152,6 +176,8 @@ class InventoryReader:
                 profile=self.ocr_profile,
             )
             attempts: list[OCRAttempt] = []
+            if ocr_engine is None:
+                ocr_engine = self._ocr()
 
             for variant in variants:
                 variant_path = self.debug_writer.save_image(
@@ -181,6 +207,13 @@ class InventoryReader:
                     image_path=variant_path,
                 )
                 attempts.append(attempt)
+
+                if self.ocr_profile == "fast" and _looks_confident_for_fast(
+                    raw_text,
+                    confidence,
+                    attempt.parsed,
+                ):
+                    break
 
             best = select_best_attempt(
                 attempts,
