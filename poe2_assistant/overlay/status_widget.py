@@ -15,11 +15,13 @@ class StatusWidget(QWidget):
         self.voice = QLabel("Voz: desactivada")
         self.conversation = QLabel("Chat: idle")
         self.overlay = QLabel("Overlay bloqueado")
+        self.capture = QLabel("Capturas: Modo privado")
         layout.addWidget(self.title)
         layout.addWidget(self.status)
         layout.addWidget(self.voice)
         layout.addWidget(self.conversation)
         layout.addWidget(self.overlay)
+        layout.addWidget(self.capture)
 
     def update_from_state(self, snapshot: dict[str, object]) -> None:
         self.status.setText(f"* {snapshot.get('assistant_status', 'idle')}")
@@ -28,3 +30,6 @@ class StatusWidget(QWidget):
 
     def set_overlay_status(self, text: str) -> None:
         self.overlay.setText(text)
+
+    def set_capture_status(self, text: str) -> None:
+        self.capture.setText(text)

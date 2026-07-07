@@ -33,7 +33,15 @@ DEFAULT_SETTINGS: dict[str, Any] = {
             "toggle_lock": "f8",
             "toggle_chat": "f10",
             "scan_item": "f11",
+            "toggle_capture_mode": "ctrl+shift+f12",
         },
+    },
+    "game_detection": {
+        "enabled": True,
+        "window_title_patterns": [
+            "Path of Exile 2",
+            "Path of Exile",
+        ],
     },
     "voice": {
         "enabled": False,

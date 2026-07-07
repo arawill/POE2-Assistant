@@ -30,6 +30,7 @@ _VK_BY_NAME = {
     "f9": 0x78,
     "f10": 0x79,
     "f11": 0x7A,
+    "f12": 0x7B,
 }
 
 _MOD_BY_NAME = {

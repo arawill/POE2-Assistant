@@ -4,26 +4,34 @@
   "personality": "concise",
   "overlay": {
     "enabled": true,
-    "visible": false,
-    "locked": true,
+    "visible": true,
+    "locked": false,
     "opacity": 0.9,
     "monitor": 1,
     "scale": 1.0,
-    "exclude_from_capture": true,
+    "exclude_from_capture": false,
     "position": {
-      "x": 1007,
-      "y": 393
+      "x": 777,
+      "y": 335
     },
     "size": {
-      "width": 760,
+      "width": 858,
       "height": 914
     },
     "hotkeys": {
       "toggle_visibility": "shift+space",
       "toggle_lock": "f8",
       "toggle_chat": "f10",
-      "scan_item": "f11"
+      "scan_item": "f11",
+      "toggle_capture_mode": "ctrl+shift+f12"
     }
+  },
+  "game_detection": {
+    "enabled": true,
+    "window_title_patterns": [
+      "Path of Exile 2",
+      "Path of Exile"
+    ]
   },
   "voice": {
     "enabled": false,

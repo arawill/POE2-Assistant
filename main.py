@@ -128,6 +128,60 @@ def build_parser() -> argparse.ArgumentParser:
 
     subparsers.add_parser("monitors", help="Listar monitores detectados por MSS")
 
+    currencies = subparsers.add_parser(
+        "currencies",
+        help="Principal: leer currencies en vivo sin overlay",
+    )
+    currencies.add_argument("--config", default="data/zones.json", help="Ruta de ROIs o zonas unificadas")
+    currencies.add_argument("--output", default="inventory_report.json", help="JSON de salida")
+    currencies.add_argument("--monitor", type=int, default=1, help="Monitor MSS: 1 es el primero")
+    currencies.add_argument("--region", help="Region x,y,w,h relativa al escritorio")
+    currencies.add_argument("--interval", type=float, default=0.75, help="Segundos entre capturas")
+    currencies.add_argument("--change-threshold", type=float, default=2.5)
+    currencies.add_argument("--profile", choices=["fast", "balanced", "accurate"], default="fast")
+    currencies.add_argument("--gpu", action="store_true")
+    currencies.add_argument("--disable-context-validation", action="store_true")
+
+    currencies_image = subparsers.add_parser(
+        "currencies-image",
+        help="Principal: leer currencies desde una imagen fija",
+    )
+    currencies_image.add_argument("image", nargs="?", default="data/inventario.png")
+    currencies_image.add_argument("--config", default="data/zones.json", help="Ruta de ROIs o zonas unificadas")
+    currencies_image.add_argument("--output", default="inventory_report.json", help="JSON de salida")
+    currencies_image.add_argument("--debug", action="store_true")
+    currencies_image.add_argument("--debug-dir", default="debug")
+    currencies_image.add_argument("--profile", choices=["fast", "balanced", "accurate"], default="accurate")
+    currencies_image.add_argument("--gpu", action="store_true")
+
+    item = subparsers.add_parser(
+        "item",
+        help="Principal: leer el item ya copiado con Ctrl+C",
+    )
+    item.add_argument("--output", default="item_report.json")
+    item.add_argument("--raw-output", default="copied_item.txt")
+    item.add_argument("--mods-dir", default="data/mods")
+    item.add_argument("--base-types", default="data/items/base_types.json")
+    item.add_argument("--quiet", action="store_true")
+    item.add_argument("--print-raw", action="store_true")
+
+    item_hover = subparsers.add_parser(
+        "item-hover",
+        help="Principal: esperar, copiar el item en hover y parsearlo",
+    )
+    item_hover.add_argument("--delay", type=float, default=3.0)
+    item_hover.add_argument("--restore-clipboard", action="store_true")
+    item_hover.add_argument("--copy-timeout", type=float, default=1.0)
+    item_hover.add_argument("--output", default="item_report.json")
+    item_hover.add_argument("--raw-output", default="copied_item.txt")
+    item_hover.add_argument("--mods-dir", default="data/mods")
+    item_hover.add_argument("--base-types", default="data/items/base_types.json")
+    item_hover.add_argument("--quiet", action="store_true")
+    item_hover.add_argument("--print-raw", action="store_true")
+
+    diagnose = subparsers.add_parser("diagnose", help="Principal: diagnostico rapido de Clanker")
+    diagnose.add_argument("--monitor", type=int, default=None)
+
     screenshot = subparsers.add_parser("screenshot", help="Guardar captura de pantalla")
     screenshot.add_argument("--output", default="data/inventario.png", help="PNG de salida")
     screenshot.add_argument("--monitor", type=int, default=1, help="Monitor MSS: 1 es el primero")
@@ -432,7 +486,7 @@ def build_parser() -> argparse.ArgumentParser:
     clanker.add_argument("--voice", dest="voice", action="store_true", default=None)
     clanker.add_argument("--no-voice", dest="voice", action="store_false")
     clanker.add_argument("--mock-ai", action="store_true", help="Usar proveedor IA mock aunque haya API key")
-    clanker.add_argument("--monitor", type=int, default=1, help="Monitor MSS: 1 es el primero")
+    clanker.add_argument("--monitor", type=int, default=None, help="Monitor MSS: 1 es el primero; si se omite, se intenta detectar POE2")
     clanker.add_argument("--region", help="Region de captura x,y,w,h relativa al escritorio")
     clanker.add_argument("--debug", action="store_true", help="Activar logs/debug")
 
@@ -542,6 +596,76 @@ def main() -> None:
             print(json.dumps(result, indent=4, ensure_ascii=False))
             print()
             print(f"Reporte guardado en {args.output}")
+        elif args.command == "currencies":
+            scanner = LiveInventoryScanner(
+                config_path=args.config,
+                output_path=args.output,
+                monitor=args.monitor,
+                region=parse_region(args.region),
+                interval=args.interval,
+                change_threshold=args.change_threshold,
+                ocr_profile=args.profile,
+                use_gpu=args.gpu,
+                disable_context_validation=args.disable_context_validation,
+            )
+            scanner.run()
+        elif args.command == "currencies-image":
+            result = leer_inventario(
+                image_path=args.image,
+                config_path=args.config,
+                output_path=args.output,
+                debug=args.debug,
+                debug_dir=args.debug_dir,
+                use_gpu=args.gpu,
+                ocr_profile=args.profile,
+            )
+            print(json.dumps(result, indent=4, ensure_ascii=False))
+            print(f"Reporte guardado en {args.output}")
+        elif args.command == "item":
+            clipboard_item = require_valid_clipboard_item(read_current_clipboard())
+            scanner = ItemScanner(
+                mods_dir=args.mods_dir,
+                base_types_path=args.base_types,
+            )
+            result = scanner.scan_clipboard_text(
+                clipboard_item=clipboard_item,
+                output_path=args.output,
+                raw_output_path=args.raw_output,
+            )
+            if not args.quiet:
+                print_clipboard_item_report(
+                    result,
+                    output_path=args.output,
+                    raw_output_path=args.raw_output,
+                    include_raw=args.print_raw,
+                )
+        elif args.command == "item-hover":
+            _print_copy_countdown(args.delay)
+            clipboard_item = require_valid_clipboard_item(
+                copy_hovered_item(
+                    delay=0,
+                    restore_clipboard=args.restore_clipboard,
+                    copy_timeout=args.copy_timeout,
+                )
+            )
+            scanner = ItemScanner(
+                mods_dir=args.mods_dir,
+                base_types_path=args.base_types,
+            )
+            result = scanner.scan_clipboard_text(
+                clipboard_item=clipboard_item,
+                output_path=args.output,
+                raw_output_path=args.raw_output,
+            )
+            if not args.quiet:
+                print_clipboard_item_report(
+                    result,
+                    output_path=args.output,
+                    raw_output_path=args.raw_output,
+                    include_raw=args.print_raw,
+                )
+        elif args.command == "diagnose":
+            _run_diagnose(args.monitor)
         elif args.command == "scan-item":
             scanner = ItemScanner(
                 mods_dir=args.mods_dir,
@@ -720,6 +844,39 @@ def _write_json_file(path: str, payload: object) -> str:
         json.dump(payload, file, indent=2, ensure_ascii=False)
         file.write("\n")
     return str(output_path)
+
+
+def _run_diagnose(monitor: int | None) -> None:
+    from pathlib import Path
+
+    from poe2_assistant.core.settings import SettingsStore
+    from poe2_assistant.game_window import detect_game_monitor
+
+    settings = SettingsStore().load()
+    monitors = list_monitors()
+    detection = detect_game_monitor(
+        monitor_override=monitor,
+        settings=settings,
+        monitors=monitors,
+    )
+    checks = {
+        "monitor_selected": detection.monitor,
+        "game_detection_reason": detection.reason,
+        "game_window_title": detection.window.title if detection.window else None,
+        "zones": Path("data/zones.json").exists(),
+        "currency_zones": Path("data/config_zonas.json").exists(),
+        "context_zones": Path("data/context_zones.json").exists(),
+        "context_template": Path("data/context_templates/currency_tab_full.png").exists(),
+        "item_report": Path("item_report.json").exists(),
+        "inventory_report": Path("inventory_report.json").exists(),
+        "openai_api_key": bool(__import__("os").getenv("OPENAI_API_KEY")),
+        "capture_mode": (
+            "privado"
+            if settings.get("overlay", {}).get("exclude_from_capture", True)
+            else "retransmision"
+        ),
+    }
+    print(json.dumps(checks, indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":

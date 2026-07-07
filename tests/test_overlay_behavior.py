@@ -106,16 +106,18 @@ def _settings() -> dict:
                 "toggle_lock": "f8",
                 "toggle_chat": "f10",
                 "scan_item": "f11",
+                "toggle_capture_mode": "ctrl+shift+f12",
             },
         }
     }
 
 
-def _controller(monkeypatch):
+def _controller(monkeypatch, capture_callback=None):
     app = _app()
+    callback = capture_callback or (lambda widget, enabled: True)
     monkeypatch.setattr(
         "poe2_assistant.overlay.overlay_window.set_excluded_from_capture",
-        lambda widget, enabled: True,
+        callback,
     )
     window = OverlayWindow()
     state = AppState()
@@ -195,6 +197,44 @@ def test_f11_scans_clipboard(monkeypatch) -> None:
     assert state.snapshot()["last_item"]["item"]["name"] == "Test Item"
 
 
+def test_ctrl_shift_f12_toggles_capture_mode(monkeypatch) -> None:
+    calls = []
+    app = _app()
+    controller, window, *_rest, store, _currency = _controller(
+        monkeypatch,
+        capture_callback=lambda widget, enabled: calls.append(enabled) or True,
+    )
+
+    controller.handle_hotkey("toggle_capture_mode")
+    app.processEvents()
+
+    assert window.capture_exclusion_requested is False
+    assert calls[-1] is False
+    assert store.saved["overlay"]["exclude_from_capture"] is False
+
+    controller.handle_hotkey("toggle_capture_mode")
+    app.processEvents()
+
+    assert window.capture_exclusion_requested is True
+    assert calls[-1] is True
+    assert store.saved["overlay"]["exclude_from_capture"] is True
+
+
+def test_close_clanker_stops_runtime_and_clears_capture(monkeypatch) -> None:
+    calls = []
+    controller, window, *_rest = _controller(
+        monkeypatch,
+        capture_callback=lambda widget, enabled: calls.append(enabled) or True,
+    )
+
+    controller.close_clanker()
+
+    assert controller.hotkey_manager.stopped is True
+    assert controller.currency_thread is None
+    assert window.capture_exclusion_active is False
+    assert calls[-1] is False
+
+
 def test_hotkeys_released_on_stop(monkeypatch) -> None:
     controller, *_ = _controller(monkeypatch)
     fake = controller.hotkey_manager
@@ -208,10 +248,10 @@ def test_currency_worker_can_start_and_stop(monkeypatch) -> None:
     controller, *_ = _controller(monkeypatch)
 
     controller._start_currency_worker()
-    assert controller.currency_thread is not None
-    assert controller.currency_thread.isRunning()
+    assert controller.currency_timer is not None
 
     controller._stop_currency_worker()
+    assert controller.currency_timer is None
     assert controller.currency_thread is None
     assert controller.currency_worker is None
 
@@ -302,6 +342,7 @@ def test_overlay_hidden_visible_and_moved_do_not_change_currencies(monkeypatch) 
 def test_parse_hotkey_and_mock_registration() -> None:
     parsed = parse_hotkey("shift+space")
     assert parsed.vk == 0x20
+    assert parse_hotkey("ctrl+shift+f12").vk == 0x7B
 
     registered = []
     unregistered = []

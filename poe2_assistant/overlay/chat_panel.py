@@ -41,6 +41,11 @@ class ChatPanel(QWidget):
     def add_message(self, role: str, content: str) -> None:
         self.history.append(f"<b>{role}</b>: {content}")
 
+    def set_draft(self, content: str) -> None:
+        self.input.setText(content)
+        self.input.setFocus()
+        self.input.selectAll()
+
     def _send(self) -> None:
         text = self.input.text().strip()
         if not text:

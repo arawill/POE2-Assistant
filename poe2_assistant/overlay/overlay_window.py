@@ -6,7 +6,7 @@ import logging
 
 from PySide6.QtCore import QPoint, QRect, Qt, Signal
 from PySide6.QtGui import QCursor, QKeySequence, QMouseEvent, QShortcut
-from PySide6.QtWidgets import QFrame, QGridLayout, QLabel, QWidget
+from PySide6.QtWidgets import QFrame, QGridLayout, QLabel, QPushButton, QWidget
 
 from .capture_exclusion import set_excluded_from_capture
 from .chat_panel import ChatPanel
@@ -37,14 +37,28 @@ class DragBar(QFrame):
         self.label = QLabel("CLANKER - arrastrar para mover")
         self.state = QLabel("")
         self.state.setAlignment(Qt.AlignRight | Qt.AlignVCenter)
+        self.capture_button = QPushButton("")
+        self.capture_button.setObjectName("dragBarButton")
+        self.close_button = QPushButton("CLOSE CLANKER")
+        self.close_button.setObjectName("dragBarButton")
         layout.addWidget(self.label, 0, 0)
         layout.addWidget(self.state, 0, 1)
+        layout.addWidget(self.capture_button, 0, 2)
+        layout.addWidget(self.close_button, 0, 3)
+        self.capture_button.clicked.connect(lambda _checked=False: window.capture_mode_toggle_requested.emit())
+        self.close_button.clicked.connect(lambda _checked=False: window.close_requested.emit())
 
     def set_locked(self, locked: bool) -> None:
         self.setCursor(QCursor(Qt.ArrowCursor if locked else Qt.SizeAllCursor))
 
     def set_state_text(self, text: str) -> None:
         self.state.setText(text)
+
+    def set_capture_mode(self, private_mode: bool) -> None:
+        if private_mode:
+            self.capture_button.setText("Capturas: Modo privado")
+        else:
+            self.capture_button.setText("Capturas: Modo retransmision")
 
     def mousePressEvent(self, event: QMouseEvent) -> None:
         if self.window.locked or event.button() != Qt.LeftButton:
@@ -75,6 +89,8 @@ class OverlayWindow(QWidget):
     overlay_state_changed = Signal()
     transition_started = Signal(str)
     transition_finished = Signal(str)
+    capture_mode_toggle_requested = Signal()
+    close_requested = Signal()
 
     def __init__(
         self,
@@ -126,6 +142,7 @@ class OverlayWindow(QWidget):
         self.shortcut_lock = QShortcut(QKeySequence("F8"), self)
         self.shortcut_chat = QShortcut(QKeySequence("F10"), self)
         self.shortcut_item = QShortcut(QKeySequence("F11"), self)
+        self.shortcut_capture_mode = QShortcut(QKeySequence("Ctrl+Shift+F12"), self)
         self.shortcut_escape = QShortcut(QKeySequence("Esc"), self)
 
     @property
@@ -167,6 +184,7 @@ class OverlayWindow(QWidget):
             return
         self.transition_started.emit("hiding")
         self.overlay_visible = False
+        self.clear_capture_exclusion()
         self.capture_exclusion_active = False
         self.hide()
         self._update_overlay_labels()
@@ -185,9 +203,22 @@ class OverlayWindow(QWidget):
     def set_capture_exclusion_requested(self, enabled: bool) -> None:
         self.capture_exclusion_requested = bool(enabled)
         self.apply_capture_exclusion()
+        self._update_overlay_labels()
+
+    def clear_capture_exclusion(self) -> bool:
+        if not self.isVisible():
+            self.capture_exclusion_active = False
+            return False
+        cleared = set_excluded_from_capture(self, False)
+        self.capture_exclusion_active = False
+        return cleared
 
     def apply_capture_exclusion(self) -> bool:
-        if not self.overlay_visible or not self.isVisible() or not self.capture_exclusion_requested:
+        if not self.overlay_visible or not self.isVisible():
+            self.capture_exclusion_active = False
+            return False
+        if not self.capture_exclusion_requested:
+            self.clear_capture_exclusion()
             self.capture_exclusion_active = False
             return False
         self.capture_exclusion_active = set_excluded_from_capture(self, True)
@@ -228,9 +259,16 @@ class OverlayWindow(QWidget):
         else:
             text = "Overlay interactivo | Arrastra desde la barra superior | F8 para bloquear"
             bar = "Interactivo"
+        capture_text = (
+            "Capturas: Modo privado"
+            if self.capture_exclusion_requested
+            else "Capturas: Modo retransmision"
+        )
         self.drag_bar.set_locked(self.locked)
         self.drag_bar.set_state_text(bar)
+        self.drag_bar.set_capture_mode(self.capture_exclusion_requested)
         self.status_widget.set_overlay_status(text)
+        self.status_widget.set_capture_status(capture_text)
 
     def _apply_style(self) -> None:
         self.setStyleSheet(
@@ -243,6 +281,13 @@ class OverlayWindow(QWidget):
             #dragBar {
                 background: rgba(16, 34, 48, 180);
                 border-radius: 5px;
+            }
+            #dragBarButton {
+                background: rgba(25, 70, 95, 190);
+                color: #dcecff;
+                border: 1px solid rgba(120, 180, 220, 120);
+                border-radius: 4px;
+                padding: 4px 8px;
             }
             QLabel, QTextEdit, QLineEdit {
                 color: #dcecff;
@@ -270,6 +315,15 @@ class OverlayWindow(QWidget):
                 background: rgba(60, 48, 10, 190);
                 border-radius: 4px;
                 padding: 8px;
+            }
+            #itemSection {
+                background: rgba(0, 0, 0, 70);
+                border: 1px solid rgba(120, 160, 190, 70);
+                border-radius: 5px;
+            }
+            #itemSectionTitle, #itemCardTitle {
+                color: #7ed4ff;
+                font-weight: 700;
             }
             """
         )

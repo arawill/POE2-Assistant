@@ -3,9 +3,11 @@
 from __future__ import annotations
 
 import logging
+import threading
+from collections import deque
 from typing import Any
 
-from PySide6.QtCore import QObject, QMetaObject, QThread, QRect, QSize, QTimer, Qt, Signal, Slot
+from PySide6.QtCore import QObject, QRect, QSize, QTimer, Qt, Signal
 from PySide6.QtWidgets import QApplication
 
 from poe2_assistant.ai.conversation_service import ConversationService
@@ -27,44 +29,6 @@ class OverlayEventBridge(QObject):
     notification = Signal(str, str)
     chat_message = Signal(str, str)
     error = Signal(str)
-
-
-class CurrencyWorker(QObject):
-    result = Signal(dict)
-    status = Signal(str)
-    error = Signal(str)
-
-    def __init__(self, service: CurrencyService, interval_ms: int = 1500) -> None:
-        super().__init__()
-        self.service = service
-        self.interval_ms = interval_ms
-        self.timer: QTimer | None = None
-
-    @Slot()
-    def start(self) -> None:
-        self.timer = QTimer(self)
-        self.timer.setInterval(self.interval_ms)
-        self.timer.timeout.connect(self.scan_once)
-        self.timer.start()
-        self.scan_once()
-
-    @Slot()
-    def stop(self) -> None:
-        if self.timer is not None:
-            self.timer.stop()
-            self.timer.deleteLater()
-            self.timer = None
-
-    @Slot()
-    def scan_once(self) -> None:
-        try:
-            result = self.service.scan_once()
-            if result is not None:
-                self.result.emit(dict(result))
-            else:
-                self.status.emit(str(self.service.state.snapshot().get("currency_status", "idle")))
-        except Exception as exc:
-            self.error.emit(str(exc))
 
 
 class OverlayController:
@@ -90,8 +54,13 @@ class OverlayController:
         self.settings = settings
         self.settings_store = settings_store
         self.currency_service = currency_service
-        self.currency_thread: QThread | None = None
-        self.currency_worker: CurrencyWorker | None = None
+        self.currency_timer: QTimer | None = None
+        self.currency_thread: threading.Thread | None = None
+        self.currency_worker: object | None = None
+        self._currency_lock = threading.Lock()
+        self._currency_pending: deque[tuple[str, Any]] = deque()
+        self._currency_running = False
+        self._currency_stop = threading.Event()
         self.bridge = OverlayEventBridge()
         self.capture_zone_rects: list[QRect] = []
         self._last_overlay_blocked = False
@@ -113,11 +82,15 @@ class OverlayController:
 
         self.window.chat_panel.send_message.connect(self.send_chat_message)
         self.window.chat_panel.toggle_mute.connect(self.toggle_voice_reserved)
+        self.window.item_card.ask_clanker_requested.connect(self.prepare_item_question)
         self.window.shortcut_visibility.activated.connect(self.toggle_overlay_visibility)
         self.window.shortcut_lock.activated.connect(self.toggle_lock)
         self.window.shortcut_chat.activated.connect(self.toggle_chat)
         self.window.shortcut_item.activated.connect(self.scan_copied_item)
+        self.window.shortcut_capture_mode.activated.connect(self.toggle_capture_mode)
         self.window.shortcut_escape.activated.connect(self.close_interactive_panel)
+        self.window.capture_mode_toggle_requested.connect(self.toggle_capture_mode)
+        self.window.close_requested.connect(self.close_clanker)
         self.window.overlay_state_changed.connect(self._sync_overlay_state)
         self.window.transition_started.connect(self._on_overlay_transition_started)
         self.window.transition_finished.connect(self._on_overlay_transition_finished)
@@ -160,6 +133,7 @@ class OverlayController:
             return
         self._stopped = True
         self._persist_overlay_settings()
+        self.window.clear_capture_exclusion()
         self.hotkey_manager.stop()
         self._stop_currency_worker()
         self.refresh_timer.stop()
@@ -167,6 +141,7 @@ class OverlayController:
 
     def refresh(self) -> None:
         try:
+            self._drain_currency_events()
             self.window.update_from_state(self.app_state.snapshot())
             self._evaluate_overlay_capture_guard()
         except Exception as exc:
@@ -184,6 +159,8 @@ class OverlayController:
             self.toggle_chat()
         elif action == "scan_item":
             self.scan_copied_item()
+        elif action == "toggle_capture_mode":
+            self.toggle_capture_mode()
 
     def toggle_overlay_visibility(self) -> None:
         was_visible = self.window.overlay_visible and self.window.isVisible()
@@ -211,6 +188,29 @@ class OverlayController:
         self.window.toggle_chat()
         self._persist_overlay_settings()
 
+    def toggle_capture_mode(self) -> None:
+        enabled = not self.window.capture_exclusion_requested
+        self.window.set_capture_exclusion_requested(enabled)
+        self._sync_overlay_state()
+        self._persist_overlay_settings()
+        if enabled:
+            self.event_bus.publish(
+                "overlay_notification",
+                {
+                    "title": "Modo privado activado",
+                    "message": "Clanker no aparecera en capturas compatibles.",
+                },
+            )
+        else:
+            self.event_bus.publish(
+                "overlay_notification",
+                {
+                    "title": "Modo retransmision activado",
+                    "message": "Clanker sera visible en Discord y OBS.",
+                },
+            )
+        self._evaluate_overlay_capture_guard()
+
     def toggle_voice_reserved(self) -> None:
         self.event_bus.publish(
             "overlay_notification",
@@ -221,8 +221,20 @@ class OverlayController:
         if self.window.chat_panel.isVisible():
             self.window.chat_panel.hide()
 
+    def close_clanker(self) -> None:
+        LOGGER.info("clanker_close_requested")
+        self.stop()
+        self.window.close()
+        self.app.quit()
+
     def send_chat_message(self, message: str) -> None:
         self.conversation.send_user_message(message)
+
+    def prepare_item_question(self, message: str) -> None:
+        if not self.window.chat_panel.isVisible():
+            self.window.chat_panel.show()
+        self.window.chat_panel.set_draft(message)
+        self._persist_overlay_settings()
 
     def scan_copied_item(self) -> None:
         try:
@@ -302,28 +314,82 @@ class OverlayController:
         return blocked
 
     def _start_currency_worker(self) -> None:
-        if self.currency_service is None or self.currency_thread is not None:
+        if self.currency_service is None or self.currency_timer is not None:
             return
-        self.currency_thread = QThread()
-        self.currency_worker = CurrencyWorker(self.currency_service)
-        self.currency_worker.moveToThread(self.currency_thread)
-        self.currency_thread.started.connect(self.currency_worker.start)
-        self.currency_thread.finished.connect(self.currency_worker.deleteLater)
-        self.currency_worker.result.connect(self._on_currency_result)
-        self.currency_worker.status.connect(lambda _status: self.refresh())
-        self.currency_worker.error.connect(self._on_currency_worker_error)
-        self.currency_thread.start()
+        self._currency_stop.clear()
+        self.currency_timer = QTimer()
+        self.currency_timer.setInterval(1500)
+        self.currency_timer.timeout.connect(self._request_currency_scan)
+        self.currency_timer.start()
+        self._request_currency_scan()
 
     def _stop_currency_worker(self) -> None:
-        if self.currency_worker is not None:
-            if self.currency_thread is not None and self.currency_thread.isRunning():
-                QMetaObject.invokeMethod(self.currency_worker, "stop", Qt.QueuedConnection)
-            else:
-                self.currency_worker.stop()
-            self.currency_worker = None
-        if self.currency_thread is not None:
-            self.currency_thread.quit()
-            self.currency_thread.wait(3000)
+        self._currency_stop.set()
+        if self.currency_timer is not None:
+            self.currency_timer.stop()
+            self.currency_timer.deleteLater()
+            self.currency_timer = None
+        thread = self.currency_thread
+        if thread is not None and thread.is_alive():
+            thread.join(timeout=3.0)
+            if thread.is_alive():
+                LOGGER.warning("currency_thread_stop_timeout")
+        with self._currency_lock:
+            self._currency_pending.clear()
+            if thread is None or not thread.is_alive():
+                self._currency_running = False
+                self.currency_thread = None
+        self.currency_worker = None
+
+    def _request_currency_scan(self) -> None:
+        if self.currency_service is None or self._currency_stop.is_set():
+            return
+        with self._currency_lock:
+            if self._currency_running:
+                return
+            self._currency_running = True
+        thread = threading.Thread(
+            target=self._run_currency_scan,
+            name="clanker-currency-scan",
+            daemon=True,
+        )
+        self.currency_thread = thread
+        thread.start()
+
+    def _run_currency_scan(self) -> None:
+        try:
+            if self.currency_service is None:
+                return
+            result = self.currency_service.scan_once()
+            with self._currency_lock:
+                if not self._currency_stop.is_set():
+                    if result is not None:
+                        self._currency_pending.append(("result", dict(result)))
+                    else:
+                        status = str(self.currency_service.state.snapshot().get("currency_status", "idle"))
+                        self._currency_pending.append(("status", status))
+        except Exception as exc:
+            with self._currency_lock:
+                if not self._currency_stop.is_set():
+                    self._currency_pending.append(("error", str(exc)))
+        finally:
+            with self._currency_lock:
+                self._currency_running = False
+
+    def _drain_currency_events(self) -> None:
+        events: list[tuple[str, Any]] = []
+        with self._currency_lock:
+            while self._currency_pending:
+                events.append(self._currency_pending.popleft())
+            if self.currency_thread is not None and not self.currency_thread.is_alive():
+                self.currency_thread = None
+        for event_name, payload in events:
+            if event_name == "result":
+                self._on_currency_result(payload)
+            elif event_name == "status":
+                continue
+            elif event_name == "error":
+                self._on_currency_worker_error(str(payload))
             self.currency_thread = None
 
     def _on_currency_worker_error(self, message: str) -> None:

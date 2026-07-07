@@ -12,10 +12,11 @@ from .core.app_state import AppState
 from .core.event_bus import EventBus
 from .core.logging_config import configure_logging
 from .core.settings import SettingsStore
+from .game_window import detect_game_monitor
 from .inventory_reader import InventoryReader, InventoryScanState
 from .item_scanner import ItemScanner
 from .mod_database import ModDatabase
-from .screen_capture import ScreenCapture, ScreenRegion
+from .screen_capture import ScreenCapture, ScreenRegion, list_monitors
 from .services.currency_service import CurrencyService
 from .services.item_service import ItemService
 from .zones_config import is_unified_zones_file
@@ -25,19 +26,20 @@ def run_clanker(
     overlay: bool = True,
     voice: bool | None = None,
     mock_ai: bool = False,
-    monitor: int = 1,
+    monitor: int | None = None,
     region: ScreenRegion | None = None,
     debug: bool = False,
 ) -> int:
     configure_logging(debug=debug)
     settings_store = SettingsStore()
     settings = settings_store.load()
-    settings["overlay"]["monitor"] = monitor
     if voice is not None:
         settings["voice"]["enabled"] = bool(voice)
 
     event_bus = EventBus()
     app_state = AppState()
+    selected_monitor = _resolve_monitor(monitor=monitor, region=region, settings=settings)
+    settings["overlay"]["monitor"] = selected_monitor
     mod_database = ModDatabase.load("data/mods")
     item_scanner = ItemScanner(mods_dir="data/mods", base_types_path="data/items/base_types.json")
     item_service = ItemService(item_scanner, app_state)
@@ -59,7 +61,7 @@ def run_clanker(
         )
 
     currency_service = _build_currency_service(
-        monitor=monitor,
+        monitor=selected_monitor,
         region=region,
         state=app_state,
         debug=debug,
@@ -154,3 +156,30 @@ def _build_currency_service(
     except Exception as exc:
         state.add_error(str(exc), {"component": "currency_service"})
         return None
+
+
+def _resolve_monitor(
+    *,
+    monitor: int | None,
+    region: ScreenRegion | None,
+    settings: dict[str, object],
+) -> int:
+    if region is not None:
+        if monitor is not None:
+            return monitor
+        overlay = settings.get("overlay", {}) if isinstance(settings, dict) else {}
+        if isinstance(overlay, dict):
+            return int(overlay.get("monitor", 1) or 1)
+        return 1
+    try:
+        detection = detect_game_monitor(
+            monitor_override=monitor,
+            settings=settings,
+            monitors=list_monitors(),
+        )
+        return detection.monitor
+    except Exception:
+        overlay = settings.get("overlay", {}) if isinstance(settings, dict) else {}
+        if isinstance(overlay, dict):
+            return int(overlay.get("monitor", 1) or 1)
+        return 1
