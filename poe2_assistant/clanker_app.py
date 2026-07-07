@@ -88,6 +88,7 @@ def run_clanker(
         locked=bool(overlay_settings.get("locked", True)),
         opacity=float(overlay_settings.get("opacity", 0.9)),
         scale=float(overlay_settings.get("scale", 1.0)),
+        exclude_from_capture=bool(overlay_settings.get("exclude_from_capture", True)),
     )
     controller = OverlayController(
         app=app,
@@ -98,6 +99,7 @@ def run_clanker(
         item_scanner=item_scanner,
         settings=settings,
         assistant=assistant,
+        settings_store=settings_store,
     )
     try:
         return controller.start()

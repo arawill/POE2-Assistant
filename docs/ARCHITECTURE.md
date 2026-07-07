@@ -8,7 +8,7 @@ Clanker separa sensores, estado, interfaz, IA, voz y persistencia.
 - `poe2_assistant.item_clipboard_*`: lectura y parseo de items desde Ctrl+C.
 - `poe2_assistant.core`: `GameStateStore`, `EventBus`, settings, memoria y logs.
 - `poe2_assistant.assistant_live`: servicio vivo reusable para consola u overlay.
-- `poe2_assistant.overlay`: UI PySide6.
+- `poe2_assistant.overlay`: UI PySide6, hotkeys globales, exclusion de captura y guardias anti-solape.
 - `poe2_assistant.ai`: proveedor mock/OpenAI, prompt, herramientas y conversacion.
 - `poe2_assistant.voice`: frontera para voz y push-to-talk.
 
@@ -21,6 +21,18 @@ Clanker separa sensores, estado, interfaz, IA, voz y persistencia.
 5. Chat consulta herramientas locales cuando necesita contexto.
 
 Los JSON (`inventory_report.json`, `item_report.json`) se siguen escribiendo por compatibilidad, pero no son el canal interno principal.
+
+## Overlay y OCR
+
+El overlay mantiene separados tres estados:
+
+- `visible`
+- `locked`
+- `interactive`
+
+Cuando esta bloqueado usa click-through. Cuando esta desbloqueado recibe raton y teclado y se puede mover desde la barra superior. Los hotkeys globales se registran mediante WinAPI (`RegisterHotKey`) y emiten senales hacia el hilo principal de Qt.
+
+En Windows se intenta aplicar `SetWindowDisplayAffinity(WDA_EXCLUDEFROMCAPTURE)` para que el overlay no contamine las capturas de pantalla. Si la exclusion falla y la ventana se solapa con zonas de currency/contexto, `AssistantLive` pausa la lectura de currencies y conserva el ultimo resultado valido.
 
 ## Seguridad
 

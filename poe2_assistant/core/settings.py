@@ -14,10 +14,26 @@ DEFAULT_SETTINGS: dict[str, Any] = {
     "personality": "concise",
     "overlay": {
         "enabled": True,
+        "visible": True,
         "locked": True,
         "opacity": 0.9,
         "monitor": 1,
         "scale": 1.0,
+        "exclude_from_capture": True,
+        "position": {
+            "x": None,
+            "y": None,
+        },
+        "size": {
+            "width": 760,
+            "height": 620,
+        },
+        "hotkeys": {
+            "toggle_visibility": "shift+space",
+            "toggle_lock": "f8",
+            "toggle_chat": "f10",
+            "scan_item": "f11",
+        },
     },
     "voice": {
         "enabled": False,

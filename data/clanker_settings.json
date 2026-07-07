@@ -4,10 +4,26 @@
   "personality": "concise",
   "overlay": {
     "enabled": true,
+    "visible": false,
     "locked": true,
     "opacity": 0.9,
     "monitor": 1,
-    "scale": 1.0
+    "scale": 1.0,
+    "exclude_from_capture": true,
+    "position": {
+      "x": 1740,
+      "y": 244
+    },
+    "size": {
+      "width": 760,
+      "height": 679
+    },
+    "hotkeys": {
+      "toggle_visibility": "shift+space",
+      "toggle_lock": "f8",
+      "toggle_chat": "f10",
+      "scan_item": "f11"
+    }
   },
   "voice": {
     "enabled": false,

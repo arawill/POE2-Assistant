@@ -28,6 +28,12 @@ class GameStateStore:
             "assistant_status": "idle",
             "voice_status": "disabled",
             "conversation_status": "idle",
+            "overlay_visible": True,
+            "overlay_locked": True,
+            "overlay_interactive": False,
+            "overlay_capture_excluded": False,
+            "currency_scan_status": "sin lectura valida",
+            "currency_scan_blocked": None,
             "errors": [],
         }
 
@@ -43,6 +49,22 @@ class GameStateStore:
         with self._lock:
             self._state["currency_context_valid"] = {
                 "is_valid": bool(is_valid),
+                "updated_at": _now_iso(),
+                "details": details or {},
+            }
+            self._state["currency_scan_status"] = (
+                "leyendo" if is_valid else "currency tab no detectada"
+            )
+
+    def set_currency_scan_status(
+        self,
+        status: str,
+        details: dict[str, Any] | None = None,
+    ) -> None:
+        with self._lock:
+            self._state["currency_scan_status"] = status
+            self._state["currency_scan_blocked"] = {
+                "status": status,
                 "updated_at": _now_iso(),
                 "details": details or {},
             }
@@ -77,6 +99,21 @@ class GameStateStore:
     def set_conversation_status(self, status: str) -> None:
         with self._lock:
             self._state["conversation_status"] = status
+
+    def set_overlay_state(
+        self,
+        *,
+        visible: bool,
+        locked: bool,
+        interactive: bool,
+        capture_excluded: bool | None = None,
+    ) -> None:
+        with self._lock:
+            self._state["overlay_visible"] = bool(visible)
+            self._state["overlay_locked"] = bool(locked)
+            self._state["overlay_interactive"] = bool(interactive)
+            if capture_excluded is not None:
+                self._state["overlay_capture_excluded"] = bool(capture_excluded)
 
     def add_error(self, message: str, context: dict[str, Any] | None = None) -> None:
         with self._lock:

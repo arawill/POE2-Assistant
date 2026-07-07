@@ -65,9 +65,10 @@ python main.py clanker --debug
 
 Atajos iniciales:
 
-- `F8`: bloquear/desbloquear overlay.
-- `F9`: activar/desactivar estado de voz.
-- `F10`: mostrar/ocultar chat.
+- `Shift + Espacio`: mostrar u ocultar completamente el overlay.
+- `F8`: bloquear/desbloquear interaccion con el overlay.
+- `F9`: reservado para voz; no cambia estados mientras la voz no este activa.
+- `F10`: mostrar/ocultar solo el chat.
 - `F11`: analizar el item actualmente copiado en el portapapeles.
 - `ESC`: cerrar panel interactivo.
 
@@ -117,7 +118,23 @@ El parser conserva modifiers desconocidos, multilínea y desecrated aunque no ex
 
 ## Overlay
 
-El overlay es transparente, sin bordes y always-on-top. Al estar bloqueado intenta ser click-through para no bloquear el juego. Al desbloquearlo se puede interactuar con el chat.
+El overlay es transparente, sin bordes y always-on-top. Usa hotkeys globales de Windows, por lo que `Shift + Espacio`, `F8`, `F10` y `F11` funcionan aunque Path of Exile 2 tenga el foco.
+
+Estados:
+
+- Visible + bloqueado: el overlay es click-through y no bloquea el juego.
+- Visible + desbloqueado: se puede hacer clic, escribir en el chat y moverlo desde la barra superior.
+- Oculto: la ventana desaparece completamente, pero `Shift + Espacio` sigue funcionando para mostrarla otra vez.
+
+Al desbloquearlo aparece una barra superior:
+
+```text
+CLANKER - arrastrar para mover
+```
+
+La posicion, tamano, visibilidad y bloqueo se guardan en `data/clanker_settings.json`.
+
+En Windows, Clanker intenta aplicar `SetWindowDisplayAffinity` con `WDA_EXCLUDEFROMCAPTURE` para que el overlay no aparezca dentro de las capturas usadas por el OCR. Si la exclusion falla y el overlay se solapa con las zonas de currency/contexto de `data/zones.json`, Clanker pausa la lectura de currencies, conserva la ultima lectura valida y no sobrescribe `inventory_report.json`.
 
 Muestra:
 
@@ -205,12 +222,32 @@ El importador usa cache local y no inventa datos. Si algo no se parsea, queda en
 ## Tests
 
 ```powershell
-python -m pytest
+python -m pytest -v
+python -m compileall main.py poe2_assistant
 python main.py --help
-python main.py clanker --mock-ai
+python main.py clanker --help
 ```
 
 Las pruebas de audio, pantalla y red deben usar mocks.
+
+## Validacion Manual Del Overlay
+
+1. Abre Path of Exile 2.
+2. Abre la pestana de currency.
+3. Ejecuta:
+
+```powershell
+python main.py clanker --mock-ai --monitor 1 --debug
+```
+
+4. Comprueba que las currencies coinciden con el juego.
+5. Pulsa `Shift + Espacio` con POE2 enfocado y confirma que el overlay desaparece.
+6. Pulsa otra vez `Shift + Espacio` y confirma que reaparece en la misma posicion.
+7. Pulsa `F8`, muevelo desde la barra superior y escribe en el chat.
+8. Pulsa `F8` otra vez y confirma que los clics atraviesan la ventana.
+9. Reinicia Clanker y confirma que recuerda posicion, tamano, visibilidad y bloqueo.
+10. Coloca el overlay sobre la zona de currency. Si Windows permite excluirlo de captura, no debe alterar los valores. Si no lo permite, Clanker debe pausar el OCR y conservar la ultima lectura valida.
+11. Ocultalo con `Shift + Espacio` y confirma que la lectura vuelve a continuar correctamente.
 
 ## Documentacion
 

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import threading
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -95,6 +96,11 @@ class AssistantLive:
         self.game_state = game_state
         self.console_output = console_output
         self.running = False
+        self._control_lock = threading.RLock()
+        self.currency_paused_until = 0.0
+        self.currency_pause_reason: str | None = None
+        self.currency_blocked_reason: str | None = None
+        self.last_currency_skip_reason: str | None = None
 
         self.reader: InventoryReader | None = None
         self.currency_state = InventoryScanState()
@@ -178,6 +184,29 @@ class AssistantLive:
             self.game_state.set_assistant_status("stopped")
         self._publish("assistant_status_changed", {"status": "stopped"})
 
+    def pause_currency_scan(self, duration: float = 0.5, reason: str = "overlay_transition") -> None:
+        with self._control_lock:
+            self.currency_paused_until = max(self.currency_paused_until, time.perf_counter() + duration)
+            self.currency_pause_reason = reason
+        if self.game_state is not None:
+            self.game_state.set_currency_scan_status("pausado", {"reason": reason})
+
+    def force_next_currency_scan(self) -> None:
+        with self._control_lock:
+            self.last_currency_scan_at = 0.0
+            self.last_currency_skip_reason = None
+
+    def set_currency_scan_blocked(self, blocked: bool, reason: str | None = None) -> None:
+        with self._control_lock:
+            self.currency_blocked_reason = reason if blocked else None
+            if not blocked:
+                self.last_currency_skip_reason = None
+        if self.game_state is not None:
+            if blocked:
+                self.game_state.set_currency_scan_status("overlay interfiriendo", {"reason": reason})
+            else:
+                self.game_state.set_currency_scan_status("leyendo", {})
+
     def tick(self, image: np.ndarray | None = None) -> None:
         if image is None:
             image = self.capture.grab()
@@ -226,6 +255,19 @@ class AssistantLive:
             return
 
         now = time.perf_counter()
+        with self._control_lock:
+            paused_until = self.currency_paused_until
+            pause_reason = self.currency_pause_reason
+            blocked_reason = self.currency_blocked_reason
+
+        if blocked_reason:
+            self._skip_currency_scan(blocked_reason, now)
+            return
+
+        if paused_until and now < paused_until:
+            self._skip_currency_scan(pause_reason or "currency_paused", now, status="pausado")
+            return
+
         if self.last_currency_scan_at and now - self.last_currency_scan_at < self.currency_scan_interval:
             return
 
@@ -260,6 +302,7 @@ class AssistantLive:
         self.last_currency_result = dict(results)
         if self.game_state is not None:
             self.game_state.update_currencies(results)
+            self.game_state.set_currency_scan_status("leyendo", {})
         self._publish("currency_updated", results)
         self._console(
             format_currency_summary(
@@ -387,6 +430,15 @@ class AssistantLive:
         with self.item_history_output.open("a", encoding="utf-8") as file:
             json.dump(payload, file, ensure_ascii=False)
             file.write("\n")
+
+    def _skip_currency_scan(self, reason: str, now: float, status: str = "overlay interfiriendo") -> None:
+        self.last_currency_scan_at = now
+        if self.game_state is not None:
+            self.game_state.set_currency_scan_status(status, {"reason": reason})
+        if self.last_currency_skip_reason != reason:
+            self.last_currency_skip_reason = reason
+            self._publish("currency_scan_skipped", {"reason": reason})
+            self._print_currency_status(f"{status} | {reason}")
 
     def _set_currency_context_state(self, is_valid: bool, details: dict[str, object]) -> None:
         if self.game_state is not None:
