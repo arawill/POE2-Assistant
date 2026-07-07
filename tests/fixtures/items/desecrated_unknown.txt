@@ -1,0 +1,10 @@
+Item Class: Helmet
+Rarity: Rare
+Nameless Brow
+Iron Crown
+--------
+Item Level: 70
+--------
+{ Desecrated Modifier "Unknown Local Horror" }
+Cannot be Frozen
+10% increased Rarity of Items found

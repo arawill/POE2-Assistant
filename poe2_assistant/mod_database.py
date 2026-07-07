@@ -20,6 +20,11 @@ class ModStat:
     affix_type: str | None
     value_count: int
     tiers: list[dict[str, int]]
+    source: str = "normal"
+    is_desecrated: bool = False
+    generation_type: str | None = None
+    domain: str | None = None
+    tags: list[str] | None = None
 
 
 def _pattern_to_regex(pattern: str) -> re.Pattern[str]:
@@ -58,13 +63,27 @@ class ModDatabase:
                         affix_type=raw.get("affix_type"),
                         value_count=int(raw.get("value_count", 1)),
                         tiers=list(raw.get("tiers", [])),
+                        source=str(raw.get("source", "normal") or "normal"),
+                        is_desecrated=bool(raw.get("is_desecrated", False)),
+                        generation_type=raw.get("generation_type"),
+                        domain=raw.get("domain"),
+                        tags=list(raw.get("tags", [])),
                     )
                 )
         return cls(stats)
 
-    def match(self, normalized_text: str, item_class: str | None = None) -> tuple[ModStat, list[float]] | None:
+    def match(
+        self,
+        normalized_text: str,
+        item_class: str | None = None,
+        source: str | None = None,
+    ) -> tuple[ModStat, list[float]] | None:
         for stat, regex in self._compiled:
             if item_class and stat.item_classes and item_class not in stat.item_classes:
+                continue
+            if source == "desecrated" and not (stat.is_desecrated or stat.source == "desecrated"):
+                continue
+            if source not in {None, "unknown", "normal"} and source != "desecrated" and stat.source not in {source, "normal"}:
                 continue
             match = regex.match(normalized_text)
             if not match:

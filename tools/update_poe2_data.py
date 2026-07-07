@@ -633,6 +633,8 @@ def parse_mods(page_html: str, page: ModPage, warnings: list[str]) -> list[dict[
                 "item_classes": page.item_classes,
                 "tags": infer_tags(pattern),
                 "affix_type": infer_affix_type(pattern),
+                "source": "normal",
+                "is_desecrated": False,
                 "generation_type": "explicit",
                 "domain": "item",
                 "tiers": [],

@@ -12,6 +12,7 @@ from poe2_assistant.calibrator import (
 )
 from poe2_assistant.context_validator import build_context_templates
 from poe2_assistant.inventory_reader import InventoryReader, leer_inventario
+from poe2_assistant.item_clipboard_parser import debug_parse_clipboard_item
 from poe2_assistant.item_clipboard_reader import (
     copy_hovered_item,
     read_current_clipboard,
@@ -243,6 +244,22 @@ def build_parser() -> argparse.ArgumentParser:
     copy_hover_item.add_argument("--quiet", action="store_true", help="No imprimir resumen bonito")
     copy_hover_item.add_argument("--print-raw", action="store_true", help="Imprimir tambien el texto raw")
 
+    debug_copied_item = subparsers.add_parser(
+        "debug-copied-item",
+        help="Guardar diagnostico detallado del item copiado en el portapapeles",
+    )
+    debug_copied_item.add_argument(
+        "--output",
+        default="debug/copied_item_parse.json",
+        help="JSON de diagnostico de parser",
+    )
+    debug_copied_item.add_argument("--mods-dir", default="data/mods", help="Directorio de base local de mods")
+    debug_copied_item.add_argument(
+        "--base-types",
+        default="data/items/base_types.json",
+        help="JSON local de base types",
+    )
+
     live = subparsers.add_parser("live", help="Leer pantalla en bucle sin overlay")
     live.add_argument("--config", default="data/config_zonas.json", help="Ruta de ROIs")
     live.add_argument("--output", default="inventory_report.json", help="JSON de salida")
@@ -404,6 +421,16 @@ def build_parser() -> argparse.ArgumentParser:
         default="fast",
         help="Perfil OCR para currencies",
     )
+
+    clanker = subparsers.add_parser("clanker", help="Iniciar Clanker con sensores, overlay y chat")
+    clanker.add_argument("--overlay", dest="overlay", action="store_true", default=True)
+    clanker.add_argument("--no-overlay", dest="overlay", action="store_false")
+    clanker.add_argument("--voice", dest="voice", action="store_true", default=None)
+    clanker.add_argument("--no-voice", dest="voice", action="store_false")
+    clanker.add_argument("--mock-ai", action="store_true", help="Usar proveedor IA mock aunque haya API key")
+    clanker.add_argument("--monitor", type=int, default=1, help="Monitor MSS: 1 es el primero")
+    clanker.add_argument("--region", help="Region de captura x,y,w,h relativa al escritorio")
+    clanker.add_argument("--debug", action="store_true", help="Activar logs/debug")
 
     return parser
 
@@ -584,6 +611,20 @@ def main() -> None:
                     raw_output_path=args.raw_output,
                     include_raw=args.print_raw,
                 )
+        elif args.command == "debug-copied-item":
+            clipboard_item = read_current_clipboard()
+            scanner = ItemScanner(
+                mods_dir=args.mods_dir,
+                base_types_path=args.base_types,
+            )
+            diagnostic = debug_parse_clipboard_item(
+                clipboard_item.raw_text,
+                mod_database=scanner.mod_database,
+            )
+            output_path = _write_json_file(args.output, diagnostic)
+            print(f"Diagnostico guardado en {output_path}")
+            if not clipboard_item.valid:
+                print(f"Aviso: {clipboard_item.reason}")
         elif args.command == "live":
             scanner = LiveInventoryScanner(
                 config_path=args.config,
@@ -632,6 +673,19 @@ def main() -> None:
                 debug_dir=args.debug_dir,
             )
             assistant.run()
+        elif args.command == "clanker":
+            from poe2_assistant.clanker_app import run_clanker
+
+            raise SystemExit(
+                run_clanker(
+                    overlay=args.overlay,
+                    voice=args.voice,
+                    mock_ai=args.mock_ai,
+                    monitor=args.monitor,
+                    region=parse_region(args.region),
+                    debug=args.debug,
+                )
+            )
     except (OSError, RuntimeError, ValueError) as exc:
         parser.exit(1, f"Error: {exc}\n")
 
@@ -650,6 +704,18 @@ def _print_copy_countdown(delay: float) -> None:
     if fractional > 0:
         time.sleep(fractional)
     print("Enviando Ctrl+C...")
+
+
+def _write_json_file(path: str, payload: object) -> str:
+    from pathlib import Path
+
+    output_path = Path(path)
+    if output_path.parent != Path("."):
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+    with output_path.open("w", encoding="utf-8") as file:
+        json.dump(payload, file, indent=2, ensure_ascii=False)
+        file.write("\n")
+    return str(output_path)
 
 
 if __name__ == "__main__":

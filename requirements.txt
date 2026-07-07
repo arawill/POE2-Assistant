@@ -5,3 +5,6 @@ paddlepaddle
 mss
 pyperclip
 pyautogui
+PySide6
+openai
+pytest

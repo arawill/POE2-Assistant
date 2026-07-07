@@ -212,11 +212,12 @@ def _modifier_header(modifier: dict[str, Any]) -> str:
     tier = modifier.get("tier")
     tier_text = f"T{tier}" if tier is not None else "T?"
     name = modifier.get("modifier_name") or "Unknown"
+    source_prefix = "[DESECRATED] " if modifier.get("source") == "desecrated" else ""
     tags = modifier.get("tags")
     tag_text = ""
     if isinstance(tags, list) and tags:
         tag_text = " - " + ", ".join(str(tag) for tag in tags)
-    return f"[{affix_type}] {tier_text} {name}{tag_text}"
+    return f"{source_prefix}[{affix_type}] {tier_text} {name}{tag_text}"
 
 
 def _stat_line(stat: dict[str, Any]) -> str:

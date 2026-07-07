@@ -99,6 +99,18 @@
       "affix_type": "suffix",
       "value_count": 1,
       "tiers": []
+    },
+    {
+      "id": "desecrated.example_stat_unknown",
+      "canonical_name": "example_desecrated_unknown",
+      "trade_stat_id": null,
+      "source": "desecrated",
+      "is_desecrated": true,
+      "patterns": [],
+      "item_classes": [],
+      "affix_type": null,
+      "value_count": 0,
+      "tiers": []
     }
   ]
 }

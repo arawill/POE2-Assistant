@@ -1,0 +1,19 @@
+Item Class: Boots
+Rarity: Rare
+Empyrean League
+Sandsworn Sandals
+--------
+Quality: +20% (augmented)
+Energy Shield: 227 (augmented)
+--------
+Requires: Level 75, 101 Int
+--------
+Sockets: S
+--------
+Item Level: 82
+--------
+{ Prefix Modifier "Seraphim's" (Tier: 1) }
+42(39-42)% increased Energy Shield
++100(95-136) to Stun Threshold
+{ Suffix Modifier "of the Ice" (Tier: 2) - Elemental, Cold, Resistance }
++40(36-40)% to Cold Resistance

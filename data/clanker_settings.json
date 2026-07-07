@@ -1,0 +1,28 @@
+{
+  "assistant_name": "Clanker",
+  "language": "es-ES",
+  "personality": "concise",
+  "overlay": {
+    "enabled": true,
+    "locked": true,
+    "opacity": 0.9,
+    "monitor": 1,
+    "scale": 1.0
+  },
+  "voice": {
+    "enabled": false,
+    "mode": "push_to_talk",
+    "hotkey": "F9",
+    "voice": "cedar",
+    "interruptible": true
+  },
+  "ai": {
+    "enabled": true,
+    "provider": "openai",
+    "model": null
+  },
+  "privacy": {
+    "store_transcripts": false,
+    "store_audio": false
+  }
+}

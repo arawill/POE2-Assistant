@@ -1,0 +1,11 @@
+Item Class: Gloves
+Rarity: Rare
+Ashen Grasp
+Woven Gloves
+--------
+Item Level: 76
+--------
+{ Desecrated Prefix Modifier "Blighted Touch" (Tier: 3) - Chaos }
++17(15-20)% to Chaos Resistance
+{ Suffix Modifier "of Sparks" (Tier: 4) - Elemental, Lightning, Resistance }
++25(21-25)% to Lightning Resistance

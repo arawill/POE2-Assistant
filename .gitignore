@@ -4,6 +4,7 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 debug/
+logs/
 inventory_report.json
 item_report.json
 copied_item.txt
@@ -11,3 +12,4 @@ item_summary.txt
 item_history.jsonl
 context_status.json
 data/cache/
+data/clanker_memory.db

@@ -1,0 +1,13 @@
+Item Class: Boots
+Rarity: Rare
+Example Pace
+Rawhide Boots
+--------
+Requires: Level 12
+--------
+Item Level: 30
+--------
+5% increased Movement Speed (rune)
+--------
+{ Prefix Modifier "Runner's" (Tier: 2) - Speed }
+20% increased Movement Speed

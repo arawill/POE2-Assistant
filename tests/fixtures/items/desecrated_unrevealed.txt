@@ -1,0 +1,10 @@
+Item Class: Ring
+Rarity: Rare
+Veiled Loop
+Ruby Ring
+--------
+Item Level: 80
+--------
+Unrevealed Desecrated Modifier
+{ Suffix Modifier "of Heat" (Tier: 2) - Elemental, Fire, Resistance }
++36(36-40)% to Fire Resistance

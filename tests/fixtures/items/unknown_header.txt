@@ -1,0 +1,9 @@
+Item Class: Amulet
+Rarity: Rare
+Odd Token
+Amber Amulet
+--------
+Item Level: 64
+--------
+{ Experimental Modifier "Unmapped Shape" }
++12(10-15) to Strength

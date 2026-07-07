@@ -1,0 +1,10 @@
+Item Class: Boots
+Rarity: Rare
+Double Line
+Scholar Boots
+--------
+Item Level: 82
+--------
+{ Prefix Modifier "Seraphim's" (Tier: 1) }
+42(39-42)% increased Energy Shield
++100(95-136) to Stun Threshold

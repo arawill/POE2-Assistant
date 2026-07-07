@@ -11,6 +11,8 @@ from pathlib import Path
 import cv2
 import numpy as np
 
+from .core.event_bus import EventBus
+from .core.game_state import GameStateStore
 from .context_validator import CurrencyTabValidator
 from .currency_summary import format_currency_summary
 from .input_state import InputStateError, get_mouse_position, is_alt_pressed
@@ -71,6 +73,9 @@ class AssistantLive:
         use_gpu: bool = False,
         debug: bool = False,
         debug_dir: str | Path = "debug/assistant_live",
+        event_bus: EventBus | None = None,
+        game_state: GameStateStore | None = None,
+        console_output: bool = True,
     ) -> None:
         self.capture = ScreenCapture(monitor=monitor, region=region)
         self.interval = max(0.05, interval)
@@ -86,6 +91,10 @@ class AssistantLive:
         self.change_threshold = change_threshold
         self.debug = debug
         self.debug_dir = Path(debug_dir)
+        self.event_bus = event_bus
+        self.game_state = game_state
+        self.console_output = console_output
+        self.running = False
 
         self.reader: InventoryReader | None = None
         self.currency_state = InventoryScanState()
@@ -93,6 +102,7 @@ class AssistantLive:
         self.last_currency_scan_at = 0.0
         self.context_validator: CurrencyTabValidator | None = None
         self.was_waiting_for_currency = False
+        self.last_currency_context_valid: bool | None = None
         self.last_currency_status = ""
         self.last_currency_status_at = 0.0
 
@@ -101,7 +111,7 @@ class AssistantLive:
             currency_config = zones_path
             context_config = zones_path
             item_zones = zones_path
-            print(f"Usando zonas unificadas: {zones_path.resolve()}")
+            self._console(f"Usando zonas unificadas: {zones_path.resolve()}")
 
         if not self.disable_currency_watch:
             self.reader = InventoryReader(
@@ -111,7 +121,7 @@ class AssistantLive:
                 ocr_profile=ocr_profile,
             )
             if disable_context_validation:
-                print("Aviso: validacion de contexto de currencies desactivada.")
+                self._console("Aviso: validacion de contexto de currencies desactivada.")
             else:
                 self.context_validator = CurrencyTabValidator(
                     context_config=context_config,
@@ -133,7 +143,7 @@ class AssistantLive:
         if not self.disable_item_watch and self.allowed_item_sources:
             zones_path = Path(item_zones)
             if not zones_path.exists():
-                print(
+                self._console(
                     "Aviso: zonas de items no configuradas. Ejecuta "
                     "calibrate-item-zones. Item watch queda desactivado."
                 )
@@ -144,7 +154,7 @@ class AssistantLive:
                     allowed_sources=self.allowed_item_sources,
                 )
                 if not self.item_zone_validator.has_zones:
-                    print(
+                    self._console(
                         "Aviso: data/item_zones.json no contiene zonas validas. "
                         "Item watch queda desactivado."
                     )
@@ -156,38 +166,60 @@ class AssistantLive:
                         use_gpu=use_gpu,
                     )
 
-    def run(self) -> None:
-        print()
-        print("=" * 64)
-        print("ASSISTANT LIVE")
-        print("-" * 64)
-        print("Pulsa Ctrl+C para salir.")
+    def start(self) -> None:
+        self.running = True
+        if self.game_state is not None:
+            self.game_state.set_assistant_status("running")
+        self._publish("assistant_status_changed", {"status": "running"})
+
+    def stop(self) -> None:
+        self.running = False
+        if self.game_state is not None:
+            self.game_state.set_assistant_status("stopped")
+        self._publish("assistant_status_changed", {"status": "stopped"})
+
+    def tick(self, image: np.ndarray | None = None) -> None:
+        if image is None:
+            image = self.capture.grab()
+
         if not self.disable_currency_watch:
-            print(f"Currency: activo -> {self.inventory_output.resolve()}")
+            self._tick_currencies(image)
+
+        if not self.disable_item_watch and self.allowed_item_sources:
+            self._tick_item_hover(image)
+
+    def run(self) -> None:
+        self.run_console()
+
+    def run_console(self) -> None:
+        self._console()
+        self._console("=" * 64)
+        self._console("ASSISTANT LIVE")
+        self._console("-" * 64)
+        self._console("Pulsa Ctrl+C para salir.")
+        if not self.disable_currency_watch:
+            self._console(f"Currency: activo -> {self.inventory_output.resolve()}")
         if not self.disable_item_watch and self.allowed_item_sources:
             sources = ", ".join(sorted(self.allowed_item_sources))
-            print(f"Items ALT: activo | fuentes: {sources}")
-            print(f"Item JSON: {self.item_output.resolve()}")
-            print(f"Resumen TXT: {self.item_summary_output.resolve()}")
-            print(f"Historial JSONL: {self.item_history_output.resolve()}")
-        print("=" * 64)
+            self._console(f"Items ALT: activo | fuentes: {sources}")
+            self._console(f"Item JSON: {self.item_output.resolve()}")
+            self._console(f"Resumen TXT: {self.item_summary_output.resolve()}")
+            self._console(f"Historial JSONL: {self.item_history_output.resolve()}")
+        self._console("=" * 64)
+        self.start()
 
         try:
-            while True:
+            while self.running:
                 started = time.perf_counter()
-                image = self.capture.grab()
-
-                if not self.disable_currency_watch:
-                    self._tick_currencies(image)
-
-                if not self.disable_item_watch and self.allowed_item_sources:
-                    self._tick_item_hover(image)
+                self.tick()
 
                 elapsed = time.perf_counter() - started
                 time.sleep(max(0.0, self.interval - elapsed))
         except KeyboardInterrupt:
-            print()
-            print("Assistant live detenido.")
+            self._console()
+            self._console("Assistant live detenido.")
+        finally:
+            self.stop()
 
     def _tick_currencies(self, image: np.ndarray) -> None:
         if self.reader is None:
@@ -199,6 +231,7 @@ class AssistantLive:
 
         if self.context_validator is not None:
             validation = self.context_validator.validate(image)
+            self._set_currency_context_state(validation.is_valid, validation.to_dict())
             if not validation.is_valid:
                 self.last_currency_scan_at = now
                 self.was_waiting_for_currency = True
@@ -208,8 +241,8 @@ class AssistantLive:
                 return
 
             if self.was_waiting_for_currency:
-                print()
-                print(f"{time.strftime('[%H:%M:%S]')} pestana de currency detectada")
+                self._console()
+                self._console(f"{time.strftime('[%H:%M:%S]')} pestana de currency detectada")
                 self.was_waiting_for_currency = False
 
         results = self.reader.scan_image(
@@ -225,7 +258,10 @@ class AssistantLive:
         previous = self.last_currency_result
         self.reader.write_inventory_report(results, self.inventory_output)
         self.last_currency_result = dict(results)
-        print(
+        if self.game_state is not None:
+            self.game_state.update_currencies(results)
+        self._publish("currency_updated", results)
+        self._console(
             format_currency_summary(
                 results,
                 previous=previous,
@@ -245,8 +281,11 @@ class AssistantLive:
             mouse_screen = get_mouse_position()
         except InputStateError as exc:
             if not self.input_error_printed:
-                print()
-                print(f"Item watcher desactivado: {exc}")
+                self._console()
+                self._console(f"Item watcher desactivado: {exc}")
+                if self.game_state is not None:
+                    self.game_state.add_error(str(exc), {"component": "item_watcher"})
+                self._publish("error", {"message": str(exc), "component": "item_watcher"})
                 self.input_error_printed = True
             self.disable_item_watch = True
             return
@@ -303,18 +342,21 @@ class AssistantLive:
         )
         self.last_tooltip_hash = current_hash
         self.last_item_scan_at = now
+        if self.game_state is not None:
+            self.game_state.set_last_item(report)
+        self._publish("item_detected", report)
         self._print_item_summary(report)
 
     def _print_item_summary(self, report: dict[str, object]) -> None:
         summary = format_item_summary(report, output_path=self.item_output)
-        print(summary)
+        self._console(summary)
         write_item_summary(
             report,
             summary_path=self.item_summary_output,
             output_path=self.item_output,
         )
         self._append_item_history(report)
-        print(
+        self._console(
             "Ficheros actualizados: "
             f"{self.item_output}, {self.item_summary_output}, {self.item_history_output}"
         )
@@ -325,7 +367,7 @@ class AssistantLive:
             return
         self.last_item_status = message
         self.last_item_status_at = now
-        print(f"{time.strftime('[%H:%M:%S]')} ITEM | {message}", flush=True)
+        self._console(f"{time.strftime('[%H:%M:%S]')} ITEM | {message}", flush=True)
 
     def _print_currency_status(self, message: str) -> None:
         now = time.perf_counter()
@@ -333,7 +375,7 @@ class AssistantLive:
             return
         self.last_currency_status = message
         self.last_currency_status_at = now
-        print(f"{time.strftime('[%H:%M:%S]')} CURRENCY | {message}", flush=True)
+        self._console(f"{time.strftime('[%H:%M:%S]')} CURRENCY | {message}", flush=True)
 
     def _append_item_history(self, report: dict[str, object]) -> None:
         if self.item_history_output.parent != Path("."):
@@ -345,3 +387,24 @@ class AssistantLive:
         with self.item_history_output.open("a", encoding="utf-8") as file:
             json.dump(payload, file, ensure_ascii=False)
             file.write("\n")
+
+    def _set_currency_context_state(self, is_valid: bool, details: dict[str, object]) -> None:
+        if self.game_state is not None:
+            self.game_state.set_currency_context_valid(is_valid, details)
+        if self.last_currency_context_valid != is_valid:
+            self.last_currency_context_valid = is_valid
+            self._publish(
+                "currency_context_changed",
+                {
+                    "is_valid": is_valid,
+                    "details": details,
+                },
+            )
+
+    def _publish(self, event_name: str, payload: object) -> None:
+        if self.event_bus is not None:
+            self.event_bus.publish(event_name, payload)
+
+    def _console(self, *args: object, **kwargs: object) -> None:
+        if self.console_output:
+            print(*args, **kwargs)
