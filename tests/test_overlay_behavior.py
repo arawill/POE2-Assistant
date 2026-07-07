@@ -7,8 +7,8 @@ os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 from PySide6.QtCore import QPoint, Qt
 from PySide6.QtWidgets import QApplication
 
+from poe2_assistant.core.app_state import AppState
 from poe2_assistant.core.event_bus import EventBus
-from poe2_assistant.core.game_state import GameStateStore
 from poe2_assistant.overlay.currency_widget import CurrencyWidget
 from poe2_assistant.overlay.global_hotkeys import GlobalHotkeyManager, parse_hotkey
 from poe2_assistant.overlay.overlay_controller import OverlayController
@@ -53,13 +53,16 @@ class DummyConversation:
         self.messages.append(message)
 
 
-class DummyScanner:
-    def __init__(self) -> None:
+class DummyItemService:
+    def __init__(self, state: AppState) -> None:
+        self.state = state
         self.called = False
 
-    def scan_clipboard_text(self, *args, **kwargs):
+    def scan_current_clipboard(self):
         self.called = True
-        return {"item": {"name": "Test Item", "base_type": "Test Base"}}
+        report = {"item": {"name": "Test Item", "base_type": "Test Base"}}
+        self.state.set_last_item(report)
+        return report
 
 
 class DummySettingsStore:
@@ -75,34 +78,16 @@ class DummyCapture:
         return {"left": 0, "top": 0, "width": 1920, "height": 1080}
 
 
-class DummyAssistant:
-    interval = 0.1
-
+class DummyCurrencyService:
     def __init__(self) -> None:
-        self.capture = DummyCapture()
-        self.blocked = None
-        self.pauses = []
-        self.forced = 0
-        self.started = False
-        self.stopped = False
+        self.scans = 0
 
-    def set_currency_scan_blocked(self, blocked: bool, reason: str | None = None) -> None:
-        self.blocked = (blocked, reason)
+    def target(self) -> dict[str, int]:
+        return DummyCapture().target()
 
-    def pause_currency_scan(self, duration: float = 0.5, reason: str = "overlay_transition") -> None:
-        self.pauses.append((duration, reason))
-
-    def force_next_currency_scan(self) -> None:
-        self.forced += 1
-
-    def start(self) -> None:
-        self.started = True
-
-    def stop(self) -> None:
-        self.stopped = True
-
-    def tick(self) -> None:
-        pass
+    def scan_once(self):
+        self.scans += 1
+        return None
 
 
 def _settings() -> dict:
@@ -133,27 +118,27 @@ def _controller(monkeypatch):
         lambda widget, enabled: True,
     )
     window = OverlayWindow()
-    state = GameStateStore()
+    state = AppState()
     bus = EventBus()
-    scanner = DummyScanner()
+    item_service = DummyItemService(state)
     settings = _settings()
     store = DummySettingsStore()
-    assistant = DummyAssistant()
+    currency_service = DummyCurrencyService()
     controller = OverlayController(
         app=app,
         window=window,
-        game_state=state,
+        app_state=state,
         event_bus=bus,
         conversation=DummyConversation(),
-        item_scanner=scanner,  # type: ignore[arg-type]
+        item_service=item_service,  # type: ignore[arg-type]
         settings=settings,
-        assistant=assistant,  # type: ignore[arg-type]
+        currency_service=currency_service,  # type: ignore[arg-type]
         settings_store=store,  # type: ignore[arg-type]
         hotkey_manager=FakeHotkeys(),  # type: ignore[arg-type]
     )
     window.show_overlay()
     app.processEvents()
-    return controller, window, state, scanner, store, assistant
+    return controller, window, state, item_service, store, currency_service
 
 
 def test_shift_space_hides_and_shows_overlay(monkeypatch) -> None:
@@ -202,13 +187,11 @@ def test_f10_toggles_chat(monkeypatch) -> None:
 
 
 def test_f11_scans_clipboard(monkeypatch) -> None:
-    controller, _window, state, scanner, *_ = _controller(monkeypatch)
-    monkeypatch.setattr("poe2_assistant.overlay.overlay_controller.read_current_clipboard", lambda: object())
-    monkeypatch.setattr("poe2_assistant.overlay.overlay_controller.require_valid_clipboard_item", lambda item: item)
+    controller, _window, state, item_service, *_ = _controller(monkeypatch)
 
     controller.handle_hotkey("scan_item")
 
-    assert scanner.called is True
+    assert item_service.called is True
     assert state.snapshot()["last_item"]["item"]["name"] == "Test Item"
 
 
@@ -219,6 +202,18 @@ def test_hotkeys_released_on_stop(monkeypatch) -> None:
     controller.stop()
 
     assert fake.stopped is True
+
+
+def test_currency_worker_can_start_and_stop(monkeypatch) -> None:
+    controller, *_ = _controller(monkeypatch)
+
+    controller._start_currency_worker()
+    assert controller.currency_thread is not None
+    assert controller.currency_thread.isRunning()
+
+    controller._stop_currency_worker()
+    assert controller.currency_thread is None
+    assert controller.currency_worker is None
 
 
 def test_capture_exclusion_reapplied_when_shown(monkeypatch) -> None:
@@ -258,25 +253,50 @@ def test_invalid_position_recovers_to_screen(monkeypatch) -> None:
     assert window.y() > -999999
 
 
-def test_overlay_intersection_blocks_currency_scan(monkeypatch) -> None:
-    controller, window, _state, _scanner, _store, assistant = _controller(monkeypatch)
+def test_overlay_intersection_does_not_modify_currency_state(monkeypatch) -> None:
+    controller, window, state, _scanner, _store, _observer = _controller(monkeypatch)
+    expected = {
+        "exalted_orb": 100,
+        "chaos_orb": 200,
+        "divine_orb": 5,
+        "mirror_of_kalandra": 0,
+    }
+    state.update_currencies(expected)
     window.capture_exclusion_active = False
     controller.capture_zone_rects = [window.frameGeometry()]
 
     blocked = controller._evaluate_overlay_capture_guard()
 
     assert blocked is True
-    assert assistant.blocked == (True, "overlay_intersects_currency_zones")
+    assert state.snapshot()["currencies"] == expected
 
 
 def test_currency_widget_distinguishes_missing_and_zero() -> None:
     _app()
     widget = CurrencyWidget()
 
-    widget.update_from_state({}, {"chaos_orb": 0})
+    widget.update_currencies({"chaos_orb": 0})
 
     assert "Chaos Orb: 0" in widget.rows["chaos_orb"].text()
     assert "Divine Orb: —" in widget.rows["divine_orb"].text()
+
+
+def test_overlay_hidden_visible_and_moved_do_not_change_currencies(monkeypatch) -> None:
+    controller, window, state, *_ = _controller(monkeypatch)
+    expected = {
+        "exalted_orb": 100,
+        "chaos_orb": 200,
+        "divine_orb": 5,
+        "mirror_of_kalandra": 0,
+    }
+    state.update_currencies(expected)
+
+    controller.handle_hotkey("toggle_visibility")
+    controller.handle_hotkey("toggle_visibility")
+    window.set_locked(False)
+    window.move_clamped(QPoint(70, 80))
+
+    assert state.snapshot()["currencies"] == expected
 
 
 def test_parse_hotkey_and_mock_registration() -> None:

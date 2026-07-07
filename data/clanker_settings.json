@@ -11,12 +11,12 @@
     "scale": 1.0,
     "exclude_from_capture": true,
     "position": {
-      "x": 1740,
-      "y": 244
+      "x": 1007,
+      "y": 393
     },
     "size": {
       "width": 760,
-      "height": 679
+      "height": 914
     },
     "hotkeys": {
       "toggle_visibility": "shift+space",

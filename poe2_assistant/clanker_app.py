@@ -2,20 +2,23 @@
 
 from __future__ import annotations
 
-from typing import Any
+import time
 
 from .ai.conversation_service import ConversationService
 from .ai.provider import create_provider
 from .ai.tools import ClankerTools
-from .assistant_live import AssistantLive
+from .context_validator import CurrencyTabValidator
+from .core.app_state import AppState
 from .core.event_bus import EventBus
-from .core.game_state import GameStateStore
 from .core.logging_config import configure_logging
-from .core.memory import ClankerMemory
 from .core.settings import SettingsStore
+from .inventory_reader import InventoryReader, InventoryScanState
 from .item_scanner import ItemScanner
 from .mod_database import ModDatabase
-from .screen_capture import ScreenRegion
+from .screen_capture import ScreenCapture, ScreenRegion
+from .services.currency_service import CurrencyService
+from .services.item_service import ItemService
+from .zones_config import is_unified_zones_file
 
 
 def run_clanker(
@@ -34,43 +37,45 @@ def run_clanker(
         settings["voice"]["enabled"] = bool(voice)
 
     event_bus = EventBus()
-    game_state = GameStateStore()
-    memory_enabled = not bool(settings.get("privacy", {}).get("store_audio", False))
-    ClankerMemory(enabled=memory_enabled)
+    app_state = AppState()
     mod_database = ModDatabase.load("data/mods")
     item_scanner = ItemScanner(mods_dir="data/mods", base_types_path="data/items/base_types.json")
-    tools = ClankerTools(game_state, mod_database, settings, event_bus=event_bus)
+    item_service = ItemService(item_scanner, app_state)
+    tools = ClankerTools(app_state, mod_database, settings, event_bus=event_bus)
     provider = create_provider(settings, mock=mock_ai)
+    app_state.set_ai_status("mock" if "Mock" in type(provider).__name__ else "online")
     conversation = ConversationService(
         provider=provider,
         tools=tools,
-        game_state=game_state,
+        game_state=app_state,
         event_bus=event_bus,
         personality=str(settings.get("personality", "concise")),
     )
 
-    game_state.set_assistant_status("starting")
     if not provider.configured:
         event_bus.publish(
             "overlay_notification",
             {"title": "Clanker", "message": "IA no configurada"},
         )
 
-    assistant = _build_assistant(
+    currency_service = _build_currency_service(
         monitor=monitor,
         region=region,
-        event_bus=event_bus,
-        game_state=game_state,
+        state=app_state,
         debug=debug,
-        console_output=not overlay,
     )
 
     if not overlay:
-        if assistant is None:
-            print("Clanker iniciado sin overlay, pero los sensores no pudieron arrancar.")
+        if currency_service is None:
+            print("Clanker iniciado sin overlay, pero el lector de currencies no pudo arrancar.")
             return 1
-        assistant.run_console()
-        return 0
+        try:
+            while True:
+                currency_service.scan_once()
+                time.sleep(1.5)
+        except KeyboardInterrupt:
+            print("Clanker detenido.")
+            return 0
 
     try:
         from PySide6.QtWidgets import QApplication
@@ -93,12 +98,12 @@ def run_clanker(
     controller = OverlayController(
         app=app,
         window=window,
-        game_state=game_state,
+        app_state=app_state,
         event_bus=event_bus,
         conversation=conversation,
-        item_scanner=item_scanner,
+        item_service=item_service,
         settings=settings,
-        assistant=assistant,
+        currency_service=currency_service,
         settings_store=settings_store,
     )
     try:
@@ -107,33 +112,45 @@ def run_clanker(
         controller.stop()
 
 
-def _build_assistant(
+def _build_currency_service(
     monitor: int,
     region: ScreenRegion | None,
-    event_bus: EventBus,
-    game_state: GameStateStore,
+    state: AppState,
     debug: bool,
-    console_output: bool,
-) -> AssistantLive | None:
+) -> CurrencyService | None:
     try:
-        return AssistantLive(
-            monitor=monitor,
-            region=region,
-            interval=0.25,
-            currency_scan_interval=1.5,
-            zones_config="data/zones.json",
-            context_template_dir="data/context_templates",
-            inventory_output="inventory_report.json",
-            item_output="item_report.json",
-            disable_item_watch=True,
-            ocr_profile="fast",
-            change_threshold=8.0,
+        currency_config = "data/config_zonas.json"
+        context_config = "data/context_zones.json"
+        zones_config = "data/zones.json"
+        if is_unified_zones_file(zones_config):
+            currency_config = zones_config
+            context_config = zones_config
+
+        capture = ScreenCapture(monitor=monitor, region=region)
+        reader = InventoryReader(
+            config_path=currency_config,
             debug=debug,
-            event_bus=event_bus,
-            game_state=game_state,
-            console_output=console_output,
+            debug_dir="debug/clanker_currency",
+            use_gpu=False,
+            ocr_profile="fast",
+        )
+        context_validator = CurrencyTabValidator(
+            context_config=context_config,
+            template_dir="data/context_templates",
+            threshold=0.80,
+            debug=debug,
+            debug_dir="debug/assistant_live/context",
+        )
+        return CurrencyService(
+            reader=reader,
+            capture=capture,
+            state=state,
+            context_validator=context_validator,
+            output_path="inventory_report.json",
+            scan_state=InventoryScanState(),
+            change_threshold=8.0,
+            verbose=False,
         )
     except Exception as exc:
-        game_state.add_error(str(exc), {"component": "assistant_live"})
-        event_bus.publish("error", {"message": str(exc), "component": "assistant_live"})
+        state.add_error(str(exc), {"component": "currency_service"})
         return None

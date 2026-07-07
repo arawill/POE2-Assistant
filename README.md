@@ -1,6 +1,6 @@
 # Clanker - POE2 Assistant
 
-Clanker es un asistente local para Path of Exile 2. Combina lectura de currencies por OCR, lectura exacta de items desde el portapapeles de POE2, overlay transparente, chat de Clanker y una arquitectura preparada para voz, memoria y herramientas locales.
+Clanker es un asistente local para Path of Exile 2. Combina lectura de currencies por OCR, lectura exacta de items desde el portapapeles de POE2, overlay transparente, chat de Clanker y herramientas locales de solo lectura.
 
 Clanker no juega por ti. No pulsa botones del juego, no compra, no vende, no craftea y no toma decisiones. Observa, resume, recomienda y deja la decision final al jugador.
 
@@ -42,6 +42,17 @@ OPENAI_API_KEY=tu_clave
 ```
 
 Sin API key, Clanker arranca con proveedor mock y muestra `IA no configurada`.
+
+## Arquitectura Simple
+
+Los lectores funcionan de manera independiente y Clanker solo consume sus resultados:
+
+```text
+InventoryReader + ScreenCapture -> CurrencyService -> AppState -> Overlay / IA
+Clipboard item reader + ItemScanner -> ItemService -> AppState -> Overlay / IA
+```
+
+El overlay no ejecuta OCR, no lee el portapapeles directamente y no modifica cantidades.
 
 ## Iniciar Clanker
 
@@ -132,9 +143,9 @@ Al desbloquearlo aparece una barra superior:
 CLANKER - arrastrar para mover
 ```
 
-La posicion, tamano, visibilidad y bloqueo se guardan en `data/clanker_settings.json`.
+La posición, tamaño, visibilidad y bloqueo se guardan en `data/clanker_settings.json`.
 
-En Windows, Clanker intenta aplicar `SetWindowDisplayAffinity` con `WDA_EXCLUDEFROMCAPTURE` para que el overlay no aparezca dentro de las capturas usadas por el OCR. Si la exclusion falla y el overlay se solapa con las zonas de currency/contexto de `data/zones.json`, Clanker pausa la lectura de currencies, conserva la ultima lectura valida y no sobrescribe `inventory_report.json`.
+En Windows, Clanker intenta aplicar `SetWindowDisplayAffinity` con `WDA_EXCLUDEFROMCAPTURE` para que el overlay no aparezca dentro de las capturas usadas por el OCR. Si la exclusión falla y el overlay se solapa con las zonas de currency/contexto de `data/zones.json`, Clanker avisa. El overlay no corrige, inventa ni pone a cero las currencies: solo muestra lo que haya guardado `CurrencyService`.
 
 Muestra:
 
@@ -166,20 +177,6 @@ Herramientas iniciales:
 
 Las herramientas no automatizan POE2.
 
-## Voz
-
-La primera capa de voz existe como controlador seguro y configurable. Por defecto esta desactivada:
-
-```json
-"voice": {
-  "enabled": false,
-  "mode": "push_to_talk",
-  "voice": "cedar"
-}
-```
-
-No se guarda audio por defecto. La integracion de audio real queda aislada en `poe2_assistant/voice/`.
-
 ## Privacidad
 
 Procesamiento local:
@@ -187,9 +184,8 @@ Procesamiento local:
 - OCR de currencies.
 - Clipboard de items validos.
 - Estado local.
-- Memoria SQLite local.
 
-Se envia al proveedor de IA solo el contexto resumido que el chat necesita. No se envian capturas completas ni audio por defecto. No guardes claves reales en el repositorio.
+Se envia al proveedor de IA solo el contexto resumido que el chat necesita. No se envian capturas completas ni audio. No guardes claves reales en el repositorio.
 
 ## Comandos Legacy
 
@@ -242,23 +238,22 @@ python main.py clanker --mock-ai --monitor 1 --debug
 
 4. Comprueba que las currencies coinciden con el juego.
 5. Pulsa `Shift + Espacio` con POE2 enfocado y confirma que el overlay desaparece.
-6. Pulsa otra vez `Shift + Espacio` y confirma que reaparece en la misma posicion.
+6. Pulsa otra vez `Shift + Espacio` y confirma que reaparece en la misma posición.
 7. Pulsa `F8`, muevelo desde la barra superior y escribe en el chat.
 8. Pulsa `F8` otra vez y confirma que los clics atraviesan la ventana.
-9. Reinicia Clanker y confirma que recuerda posicion, tamano, visibilidad y bloqueo.
-10. Coloca el overlay sobre la zona de currency. Si Windows permite excluirlo de captura, no debe alterar los valores. Si no lo permite, Clanker debe pausar el OCR y conservar la ultima lectura valida.
+9. Reinicia Clanker y confirma que recuerda posición, tamaño, visibilidad y bloqueo.
+10. Coloca el overlay sobre la zona de currency. Si Windows permite excluirlo de captura, no debe alterar los valores. Si no lo permite, Clanker debe avisar sin inventar cantidades ni ponerlas a cero.
 11. Ocultalo con `Shift + Espacio` y confirma que la lectura vuelve a continuar correctamente.
 
 ## Documentacion
 
 - [Arquitectura](docs/ARCHITECTURE.md)
-- [Voz](docs/VOICE.md)
 - [Parser de items](docs/ITEM_PARSER.md)
 - [Privacidad](docs/PRIVACY.md)
 
 ## Limitaciones Actuales
 
 - El proveedor mock no consulta precios reales.
-- La voz real esta preparada por interfaces, pero el modo estable inicial es control de estado/push-to-talk.
+- Voz y memoria persistente quedan fuera del runtime actual.
 - No hay consulta directa a POE2 Trade todavia.
 - No se automatiza ninguna accion dentro del juego.

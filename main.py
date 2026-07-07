@@ -1,5 +1,9 @@
 from __future__ import annotations
 
+from poe2_assistant.runtime_flags import configure_runtime_flags
+
+configure_runtime_flags()
+
 import argparse
 import json
 import time

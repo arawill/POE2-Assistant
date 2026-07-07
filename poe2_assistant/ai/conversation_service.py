@@ -8,7 +8,7 @@ from .clanker_prompt import build_system_prompt
 from .provider import AIProvider
 from .tools import ClankerTools
 from poe2_assistant.core.event_bus import EventBus
-from poe2_assistant.core.game_state import GameStateStore
+from poe2_assistant.core.app_state import AppState
 
 
 class ConversationService:
@@ -16,7 +16,7 @@ class ConversationService:
         self,
         provider: AIProvider,
         tools: ClankerTools,
-        game_state: GameStateStore,
+        game_state: AppState,
         event_bus: EventBus | None,
         personality: str = "concise",
     ) -> None:
@@ -49,7 +49,7 @@ class ConversationService:
             "assistant_status": self.game_state.snapshot().get("assistant_status"),
         }
         if "currency" in lower or "currenc" in lower:
-            context.update(self.tools.get_current_currencies())
+            context["currencies"] = self.tools.get_current_currencies()
         if "item" in lower or "objeto" in lower or "mod" in lower:
             context.update(self.tools.get_last_scanned_item())
         return context

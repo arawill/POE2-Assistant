@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import math
+import os
 import re
+from collections.abc import Mapping
 from dataclasses import dataclass
 from numbers import Number
 from typing import Any
@@ -150,10 +152,41 @@ def extract_text_and_confidence(result: Any) -> tuple[str, float | None]:
 
     found: list[tuple[str, float | None]] = []
 
+    def append_text(text: Any, confidence: Any = None) -> None:
+        if isinstance(text, (list, tuple)) and text and isinstance(text[0], str):
+            text = text[0]
+        if not isinstance(text, str):
+            return
+        parsed_confidence = float(confidence) if _is_number(confidence) else None
+        found.append((text, parsed_confidence))
+
     def collect(node: Any) -> None:
+        if node is None:
+            return
+
+        if isinstance(node, Mapping):
+            if "rec_text" in node:
+                append_text(node.get("rec_text"), node.get("rec_score"))
+                return
+
+            if "rec_texts" in node:
+                texts = node.get("rec_texts") or []
+                scores = node.get("rec_scores") or []
+                if isinstance(scores, np.ndarray):
+                    scores = scores.tolist()
+                for index, text in enumerate(texts):
+                    confidence = scores[index] if index < len(scores) else None
+                    append_text(text, confidence)
+                return
+
+            for key in ("result", "results", "res"):
+                if key in node:
+                    collect(node[key])
+            return
+
         if isinstance(node, (list, tuple)):
             if len(node) >= 2 and isinstance(node[0], str) and _is_number(node[1]):
-                found.append((node[0], float(node[1])))
+                append_text(node[0], node[1])
                 return
 
             if (
@@ -163,7 +196,7 @@ def extract_text_and_confidence(result: Any) -> tuple[str, float | None]:
                 and isinstance(node[1][0], str)
                 and _is_number(node[1][1])
             ):
-                found.append((node[1][0], float(node[1][1])))
+                append_text(node[1][0], node[1][1])
                 return
 
             for child in node:
@@ -189,6 +222,45 @@ class PaddleOCREngine:
 
     @staticmethod
     def _create_reader(use_gpu: bool) -> Any:
+        # PaddleOCR on Windows can fail inside oneDNN/MKLDNN fused conv kernels
+        # with "OneDnnContext does not have the input Filter". Disabling this
+        # backend keeps the OCR path identical while avoiding that runtime crash.
+        os.environ.setdefault("FLAGS_use_mkldnn", "0")
+        os.environ.setdefault("FLAGS_use_onednn", "0")
+        os.environ.setdefault("FLAGS_tracer_onednn_ops_on", "")
+
+        try:
+            import paddle
+
+            paddle.set_flags(
+                {
+                    "FLAGS_use_mkldnn": False,
+                    "FLAGS_use_onednn": False,
+                    "FLAGS_tracer_onednn_ops_on": "",
+                }
+            )
+        except Exception:
+            pass
+
+        device = "gpu" if use_gpu else "cpu"
+        try:
+            import paddleocr
+
+            version = str(getattr(paddleocr, "__version__", "0"))
+            major = int(version.split(".", 1)[0])
+        except Exception:
+            major = 0
+
+        if major >= 3:
+            from paddleocr import TextRecognition
+
+            return TextRecognition(
+                model_name="en_PP-OCRv4_mobile_rec",
+                device=device,
+                enable_mkldnn=False,
+                cpu_threads=1,
+            )
+
         from paddleocr import PaddleOCR
 
         try:
@@ -196,6 +268,8 @@ class PaddleOCREngine:
                 use_angle_cls=False,
                 lang="en",
                 use_gpu=use_gpu,
+                enable_mkldnn=False,
+                cpu_threads=1,
                 show_log=False,
             )
         except TypeError:
@@ -213,13 +287,26 @@ class PaddleOCREngine:
     def recognize(self, image: np.ndarray) -> tuple[str, float | None]:
         prepared = self._prepare_image(image)
 
-        try:
-            result = self.reader.ocr(prepared, det=False, cls=False)
-            text, confidence = extract_text_and_confidence(result)
-            if text:
-                return text, confidence
-        except TypeError:
-            pass
+        last_type_error: TypeError | None = None
+        if hasattr(self.reader, "ocr"):
+            try:
+                result = self.reader.ocr(prepared, det=False, cls=False)
+                text, confidence = extract_text_and_confidence(result)
+                if text:
+                    return text, confidence
+            except TypeError as exc:
+                last_type_error = exc
 
-        result = self.reader.ocr(prepared, cls=False)
-        return extract_text_and_confidence(result)
+            try:
+                result = self.reader.ocr(prepared, cls=False)
+                return extract_text_and_confidence(result)
+            except TypeError as exc:
+                last_type_error = exc
+
+        if hasattr(self.reader, "predict"):
+            result = self.reader.predict(prepared)
+            return extract_text_and_confidence(result)
+
+        if last_type_error is not None:
+            raise last_type_error
+        raise RuntimeError("El motor OCR no expone una API compatible")

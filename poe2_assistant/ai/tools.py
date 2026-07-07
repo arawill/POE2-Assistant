@@ -5,14 +5,22 @@ from __future__ import annotations
 from typing import Any
 
 from poe2_assistant.core.event_bus import EventBus
-from poe2_assistant.core.game_state import GameStateStore
+from poe2_assistant.core.app_state import AppState
 from poe2_assistant.mod_database import ModDatabase
+
+
+WATCHED_CURRENCIES = (
+    "exalted_orb",
+    "chaos_orb",
+    "divine_orb",
+    "mirror_of_kalandra",
+)
 
 
 class ClankerTools:
     def __init__(
         self,
-        game_state: GameStateStore,
+        game_state: AppState,
         mod_database: ModDatabase,
         settings: dict[str, Any],
         event_bus: EventBus | None = None,
@@ -23,7 +31,14 @@ class ClankerTools:
         self.event_bus = event_bus
 
     def get_current_currencies(self) -> dict[str, Any]:
-        return {"currencies": self.game_state.snapshot().get("currencies", {})}
+        snapshot = self.game_state.snapshot()
+        currencies = snapshot.get("currencies", {})
+        if not isinstance(currencies, dict):
+            currencies = {}
+        return {
+            name: currencies.get(name)
+            for name in WATCHED_CURRENCIES
+        }
 
     def get_last_scanned_item(self) -> dict[str, Any]:
         return {"last_item": self.game_state.snapshot().get("last_item")}

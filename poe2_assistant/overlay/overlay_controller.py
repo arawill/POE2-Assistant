@@ -3,22 +3,17 @@
 from __future__ import annotations
 
 import logging
-import threading
-import time
-from pathlib import Path
 from typing import Any
 
-from PySide6.QtCore import QObject, QRect, QSize, QTimer, Signal
+from PySide6.QtCore import QObject, QMetaObject, QThread, QRect, QSize, QTimer, Qt, Signal, Slot
 from PySide6.QtWidgets import QApplication
 
 from poe2_assistant.ai.conversation_service import ConversationService
-from poe2_assistant.assistant_live import AssistantLive
+from poe2_assistant.core.app_state import AppState
 from poe2_assistant.core.event_bus import Event, EventBus
-from poe2_assistant.core.game_state import GameStateStore
 from poe2_assistant.core.settings import SettingsStore
-from poe2_assistant.item_clipboard_reader import read_current_clipboard, require_valid_clipboard_item
-from poe2_assistant.item_report_printer import write_clipboard_item_summary
-from poe2_assistant.item_scanner import ItemScanner
+from poe2_assistant.services.currency_service import CurrencyService
+from poe2_assistant.services.item_service import ItemService
 
 from .geometry import any_intersection, choose_safe_position, clamp_rect_to_screens, is_rect_on_any_screen, load_capture_zone_rects
 from .global_hotkeys import GlobalHotkeyManager
@@ -28,36 +23,48 @@ from .overlay_window import OverlayWindow
 LOGGER = logging.getLogger(__name__)
 
 
-class SensorThread(threading.Thread):
-    def __init__(self, assistant: AssistantLive, interval: float = 0.2) -> None:
-        super().__init__(daemon=True)
-        self.assistant = assistant
-        self.interval = interval
-        self._stop_event = threading.Event()
-
-    def run(self) -> None:
-        self.assistant.start()
-        while not self._stop_event.is_set():
-            started = time.perf_counter()
-            try:
-                self.assistant.tick()
-            except Exception as exc:
-                if self.assistant.game_state is not None:
-                    self.assistant.game_state.add_error(str(exc), {"component": "sensor_thread"})
-                self.assistant._publish("error", {"message": str(exc), "component": "sensor_thread"})
-                time.sleep(2.0)
-            elapsed = time.perf_counter() - started
-            time.sleep(max(0.0, self.interval - elapsed))
-        self.assistant.stop()
-
-    def stop(self) -> None:
-        self._stop_event.set()
-
-
 class OverlayEventBridge(QObject):
     notification = Signal(str, str)
     chat_message = Signal(str, str)
     error = Signal(str)
+
+
+class CurrencyWorker(QObject):
+    result = Signal(dict)
+    status = Signal(str)
+    error = Signal(str)
+
+    def __init__(self, service: CurrencyService, interval_ms: int = 1500) -> None:
+        super().__init__()
+        self.service = service
+        self.interval_ms = interval_ms
+        self.timer: QTimer | None = None
+
+    @Slot()
+    def start(self) -> None:
+        self.timer = QTimer(self)
+        self.timer.setInterval(self.interval_ms)
+        self.timer.timeout.connect(self.scan_once)
+        self.timer.start()
+        self.scan_once()
+
+    @Slot()
+    def stop(self) -> None:
+        if self.timer is not None:
+            self.timer.stop()
+            self.timer.deleteLater()
+            self.timer = None
+
+    @Slot()
+    def scan_once(self) -> None:
+        try:
+            result = self.service.scan_once()
+            if result is not None:
+                self.result.emit(dict(result))
+            else:
+                self.status.emit(str(self.service.state.snapshot().get("currency_status", "idle")))
+        except Exception as exc:
+            self.error.emit(str(exc))
 
 
 class OverlayController:
@@ -65,25 +72,26 @@ class OverlayController:
         self,
         app: QApplication,
         window: OverlayWindow,
-        game_state: GameStateStore,
+        app_state: AppState,
         event_bus: EventBus,
         conversation: ConversationService,
-        item_scanner: ItemScanner,
+        item_service: ItemService,
         settings: dict[str, Any],
-        assistant: AssistantLive | None = None,
+        currency_service: CurrencyService | None = None,
         settings_store: SettingsStore | None = None,
         hotkey_manager: GlobalHotkeyManager | None = None,
     ) -> None:
         self.app = app
         self.window = window
-        self.game_state = game_state
+        self.app_state = app_state
         self.event_bus = event_bus
         self.conversation = conversation
-        self.item_scanner = item_scanner
+        self.item_service = item_service
         self.settings = settings
         self.settings_store = settings_store
-        self.assistant = assistant
-        self.sensor_thread: SensorThread | None = None
+        self.currency_service = currency_service
+        self.currency_thread: QThread | None = None
+        self.currency_worker: CurrencyWorker | None = None
         self.bridge = OverlayEventBridge()
         self.capture_zone_rects: list[QRect] = []
         self._last_overlay_blocked = False
@@ -125,7 +133,6 @@ class OverlayController:
         self.event_bus.subscribe("conversation_message", self._on_event)
         self.event_bus.subscribe("item_detected", self._on_event)
         self.event_bus.subscribe("currency_context_changed", self._on_event)
-        self.event_bus.subscribe("currency_scan_skipped", self._on_event)
         self.event_bus.subscribe("error", self._on_event)
         self.app.aboutToQuit.connect(self.stop)
 
@@ -145,9 +152,7 @@ class OverlayController:
         self._evaluate_overlay_capture_guard()
         self.hotkey_manager.start()
         self.refresh_timer.start()
-        if self.assistant is not None:
-            self.sensor_thread = SensorThread(self.assistant, interval=self.assistant.interval)
-            self.sensor_thread.start()
+        self._start_currency_worker()
         return self.app.exec()
 
     def stop(self) -> None:
@@ -156,15 +161,19 @@ class OverlayController:
         self._stopped = True
         self._persist_overlay_settings()
         self.hotkey_manager.stop()
-        if self.sensor_thread is not None:
-            self.sensor_thread.stop()
-            self.sensor_thread.join(timeout=2.0)
+        self._stop_currency_worker()
         self.refresh_timer.stop()
         self.resume_timer.stop()
 
     def refresh(self) -> None:
-        self.window.update_from_state(self.game_state.snapshot())
-        self._evaluate_overlay_capture_guard()
+        try:
+            self.window.update_from_state(self.app_state.snapshot())
+            self._evaluate_overlay_capture_guard()
+        except Exception as exc:
+            LOGGER.exception("overlay_refresh_failed")
+            self.app_state.add_error(str(exc), {"component": "overlay_refresh"})
+            self.bridge.error.emit(f"Overlay refresh fallo: {exc}")
+            self.refresh_timer.stop()
 
     def handle_hotkey(self, action: str) -> None:
         if action == "toggle_visibility":
@@ -188,11 +197,7 @@ class OverlayController:
             )
             self.window.apply_capture_exclusion()
             self._evaluate_overlay_capture_guard()
-        elif not visible:
-            if self.assistant is not None:
-                self.assistant.set_currency_scan_blocked(False)
-                self.assistant.force_next_currency_scan()
-        self._pause_currency_for_transition()
+        self._schedule_overlay_transition_refresh()
 
     def toggle_lock(self) -> None:
         self.window.set_locked(not self.window.locked)
@@ -221,33 +226,21 @@ class OverlayController:
 
     def scan_copied_item(self) -> None:
         try:
-            clipboard_item = require_valid_clipboard_item(read_current_clipboard())
-            report = self.item_scanner.scan_clipboard_text(
-                clipboard_item,
-                output_path="item_report.json",
-                raw_output_path="copied_item.txt",
-            )
-            self.game_state.set_last_item(report)
-            write_clipboard_item_summary(
-                report,
-                summary_path="item_summary.txt",
-                output_path="item_report.json",
-                raw_output_path="copied_item.txt",
-            )
+            report = self.item_service.scan_current_clipboard()
             self.event_bus.publish("item_detected", report)
             self.event_bus.publish(
                 "overlay_notification",
                 {"title": "Item copiado", "message": _item_title(report)},
             )
         except Exception as exc:
-            self.game_state.add_error(str(exc), {"component": "clipboard_item"})
+            self.app_state.add_error(str(exc), {"component": "clipboard_item"})
             self.event_bus.publish("error", {"message": str(exc), "component": "clipboard_item"})
 
     def _load_capture_zones(self) -> None:
         target: dict[str, int] | None = None
-        if self.assistant is not None:
+        if self.currency_service is not None:
             try:
-                target = self.assistant.capture.target()
+                target = self.currency_service.target()
             except Exception:
                 target = None
         self.capture_zone_rects = load_capture_zone_rects("data/zones.json", capture_target=target)
@@ -286,7 +279,7 @@ class OverlayController:
         self.window.move_clamped(point)
 
     def _sync_overlay_state(self) -> None:
-        self.game_state.set_overlay_state(
+        self.app_state.set_overlay_state(
             visible=self.window.overlay_visible and self.window.isVisible(),
             locked=self.window.locked,
             interactive=self.window.interactive,
@@ -297,38 +290,69 @@ class OverlayController:
         visible = self.window.overlay_visible and self.window.isVisible()
         intersects = visible and any_intersection(self.window.frameGeometry(), self.capture_zone_rects)
         blocked = bool(intersects and not self.window.capture_exclusion_active)
-        if self.assistant is not None and blocked != self._last_overlay_blocked:
-            reason = "overlay_intersects_currency_zones" if blocked else None
-            self.assistant.set_currency_scan_blocked(blocked, reason)
-            if blocked:
-                self.event_bus.publish("currency_scan_skipped", {"reason": reason})
         self._last_overlay_blocked = blocked
-        if blocked:
-            self.game_state.set_currency_scan_status(
-                "overlay interfiriendo",
-                {"reason": "overlay_intersects_currency_zones"},
+        if blocked and self.window.overlay_visible:
+            self.event_bus.publish(
+                "overlay_notification",
+                {
+                    "title": "Overlay",
+                    "message": "Solapa zonas de currency; revisa exclusion de captura",
+                },
             )
         return blocked
 
-    def _pause_currency_for_transition(self) -> None:
-        if self.assistant is not None:
-            self.assistant.pause_currency_scan(0.45, "overlay_transition")
+    def _start_currency_worker(self) -> None:
+        if self.currency_service is None or self.currency_thread is not None:
+            return
+        self.currency_thread = QThread()
+        self.currency_worker = CurrencyWorker(self.currency_service)
+        self.currency_worker.moveToThread(self.currency_thread)
+        self.currency_thread.started.connect(self.currency_worker.start)
+        self.currency_thread.finished.connect(self.currency_worker.deleteLater)
+        self.currency_worker.result.connect(self._on_currency_result)
+        self.currency_worker.status.connect(lambda _status: self.refresh())
+        self.currency_worker.error.connect(self._on_currency_worker_error)
+        self.currency_thread.start()
+
+    def _stop_currency_worker(self) -> None:
+        if self.currency_worker is not None:
+            if self.currency_thread is not None and self.currency_thread.isRunning():
+                QMetaObject.invokeMethod(self.currency_worker, "stop", Qt.QueuedConnection)
+            else:
+                self.currency_worker.stop()
+            self.currency_worker = None
+        if self.currency_thread is not None:
+            self.currency_thread.quit()
+            self.currency_thread.wait(3000)
+            self.currency_thread = None
+
+    def _on_currency_worker_error(self, message: str) -> None:
+        LOGGER.error("currency_worker_failed: %s", message)
+        self.app_state.add_error(message, {"component": "currency_worker"})
+        self.event_bus.publish(
+            "error",
+            {"message": message, "component": "currency_worker"},
+        )
+        self._stop_currency_worker()
+
+    def _on_currency_result(self, result: dict[str, int]) -> None:
+        self.event_bus.publish("currency_updated", dict(result))
+        self.refresh()
+
+    def _schedule_overlay_transition_refresh(self) -> None:
         self.resume_timer.start()
 
     def _after_overlay_transition(self) -> None:
         self.window.apply_capture_exclusion()
         self._sync_overlay_state()
-        blocked = self._evaluate_overlay_capture_guard()
-        if self.assistant is not None and not blocked:
-            self.assistant.force_next_currency_scan()
+        self._evaluate_overlay_capture_guard()
 
     def _on_overlay_transition_started(self, reason: str) -> None:
-        if self.assistant is not None:
-            self.assistant.pause_currency_scan(0.5, f"overlay_{reason}")
+        return
 
     def _on_overlay_transition_finished(self, reason: str) -> None:
         self._persist_overlay_settings()
-        self._pause_currency_for_transition()
+        self._schedule_overlay_transition_refresh()
 
     def _persist_overlay_settings(self) -> None:
         overlay_settings = self._overlay_settings()
@@ -354,7 +378,7 @@ class OverlayController:
         return overlay_settings
 
     def _on_hotkey_registration_failed(self, action: str, message: str) -> None:
-        self.game_state.add_error(message, {"component": "hotkeys", "action": action})
+        self.app_state.add_error(message, {"component": "hotkeys", "action": action})
         self.event_bus.publish("error", {"message": message, "component": "hotkeys"})
 
     def _on_event(self, event: Event) -> None:
@@ -368,9 +392,6 @@ class OverlayController:
         elif event.name == "currency_context_changed":
             if payload.get("is_valid"):
                 self.bridge.notification.emit("Currency", "Currency tab detectada")
-        elif event.name == "currency_scan_skipped":
-            if payload.get("reason") == "overlay_intersects_currency_zones":
-                self.bridge.notification.emit("OCR pausado", "Overlay sobre zona de currency")
         elif event.name == "error":
             self.bridge.error.emit(str(payload.get("message", "Error desconocido")))
 

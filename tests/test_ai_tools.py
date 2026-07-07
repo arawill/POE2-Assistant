@@ -17,4 +17,9 @@ def test_tools_return_structured_state() -> None:
     state.update_currencies({"chaos_orb": 3})
     tools = ClankerTools(state, ModDatabase([]), settings={})
 
-    assert tools.get_current_currencies() == {"currencies": {"chaos_orb": 3}}
+    assert tools.get_current_currencies() == {
+        "exalted_orb": None,
+        "chaos_orb": 3,
+        "divine_orb": None,
+        "mirror_of_kalandra": None,
+    }

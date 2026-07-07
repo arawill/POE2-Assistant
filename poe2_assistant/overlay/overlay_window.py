@@ -206,7 +206,7 @@ class OverlayWindow(QWidget):
     def update_from_state(self, snapshot: dict[str, object]) -> None:
         self.status_widget.update_from_state(snapshot)
         currencies = snapshot.get("currencies", {})
-        self.currency_widget.update_from_state(snapshot, currencies if isinstance(currencies, dict) else {})
+        self.currency_widget.update_currencies(currencies if isinstance(currencies, dict) else {})
         last_item = snapshot.get("last_item")
         self.item_card.update_item(last_item if isinstance(last_item, dict) else None)
         self._update_overlay_labels()
